@@ -1,0 +1,132 @@
+symptom_id,name,category
+S0001,abdominal pain,General
+S0002,abnormal menstruation,General
+S0003,acidity,General
+S0004,acute liver failure,General
+S0005,altered sensorium,General
+S0006,anxiety,General
+S0007,back pain,General
+S0008,belly pain,General
+S0009,blackheads,General
+S0010,bladder discomfort,General
+S0011,blister,General
+S0012,blood in sputum,General
+S0013,bloody stool,General
+S0014,blurred and distorted vision,General
+S0015,breathlessness,General
+S0016,brittle nails,General
+S0017,bruising,General
+S0018,burning micturition,General
+S0019,chest pain,General
+S0020,chills,General
+S0021,cold hands and feets,General
+S0022,coma,General
+S0023,congestion,General
+S0024,constipation,General
+S0025,continuous feel of urine,General
+S0026,continuous sneezing,General
+S0027,cough,General
+S0028,cramps,General
+S0029,dark urine,General
+S0030,dehydration,General
+S0031,depression,General
+S0032,diarrhoea,General
+S0033,dischromic  patches,General
+S0034,distention of abdomen,General
+S0035,dizziness,General
+S0036,drying and tingling lips,General
+S0037,enlarged thyroid,General
+S0038,excessive hunger,General
+S0039,extra marital contacts,General
+S0040,family history,General
+S0041,fast heart rate,General
+S0042,fatigue,General
+S0043,fluid overload,General
+S0044,foul smell of urine,General
+S0045,headache,General
+S0046,high fever,General
+S0047,hip joint pain,General
+S0048,history of alcohol consumption,General
+S0049,increased appetite,General
+S0050,indigestion,General
+S0051,inflammatory nails,General
+S0052,internal itching,General
+S0053,irregular sugar level,General
+S0054,irritability,General
+S0055,irritation in anus,General
+S0056,itching,General
+S0057,joint pain,General
+S0058,knee pain,General
+S0059,lack of concentration,General
+S0060,lethargy,General
+S0061,loss of appetite,General
+S0062,loss of balance,General
+S0063,loss of smell,General
+S0064,malaise,General
+S0065,mild fever,General
+S0066,mood swings,General
+S0067,movement stiffness,General
+S0068,mucoid sputum,General
+S0069,muscle pain,General
+S0070,muscle wasting,General
+S0071,muscle weakness,General
+S0072,nausea,General
+S0073,neck pain,General
+S0074,nodal skin eruptions,General
+S0075,obesity,General
+S0076,pain behind the eyes,General
+S0077,pain during bowel movements,General
+S0078,pain in anal region,General
+S0079,painful walking,General
+S0080,palpitations,General
+S0081,passage of gases,General
+S0082,patches in throat,General
+S0083,phlegm,General
+S0084,polyuria,General
+S0085,prominent veins on calf,General
+S0086,puffy face and eyes,General
+S0087,pus filled pimples,General
+S0088,receiving blood transfusion,General
+S0089,receiving unsterile injections,General
+S0090,red sore around nose,General
+S0091,red spots over body,General
+S0092,redness of eyes,General
+S0093,restlessness,General
+S0094,runny nose,General
+S0095,rusty sputum,General
+S0096,scurring,General
+S0097,shivering,General
+S0098,silver like dusting,General
+S0099,sinus pressure,General
+S0100,skin peeling,General
+S0101,skin rash,General
+S0102,slurred speech,General
+S0103,small dents in nails,General
+S0104,spinning movements,General
+S0105,spotting  urination,General
+S0106,stiff neck,General
+S0107,stomach bleeding,General
+S0108,stomach pain,General
+S0109,sunken eyes,General
+S0110,sweating,General
+S0111,swelled lymph nodes,General
+S0112,swelling joints,General
+S0113,swelling of stomach,General
+S0114,swollen blood vessels,General
+S0115,swollen extremeties,General
+S0116,swollen legs,General
+S0117,throat irritation,General
+S0118,toxic look (typhos),General
+S0119,ulcers on tongue,General
+S0120,unsteadiness,General
+S0121,visual disturbances,General
+S0122,vomiting,General
+S0123,watering from eyes,General
+S0124,weakness in limbs,General
+S0125,weakness of one body side,General
+S0126,weight gain,General
+S0127,weight loss,General
+S0128,yellow crust ooze,General
+S0129,yellow urine,General
+S0130,yellowing of eyes,General
+S0131,yellowish skin,General

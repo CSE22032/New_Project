@@ -1,0 +1,4921 @@
+disease_id,name,category,severity
+D0001,Fungal infection,General,Moderate
+D0002,Fungal infection,General,Moderate
+D0003,Fungal infection,General,Moderate
+D0004,Fungal infection,General,Moderate
+D0005,Fungal infection,General,Moderate
+D0006,Fungal infection,General,Moderate
+D0007,Fungal infection,General,Moderate
+D0008,Fungal infection,General,Moderate
+D0009,Fungal infection,General,Moderate
+D0010,Fungal infection,General,Moderate
+D0011,Allergy,General,Moderate
+D0012,Allergy,General,Moderate
+D0013,Allergy,General,Moderate
+D0014,Allergy,General,Moderate
+D0015,Allergy,General,Moderate
+D0016,Allergy,General,Moderate
+D0017,Allergy,General,Moderate
+D0018,Allergy,General,Moderate
+D0019,Allergy,General,Moderate
+D0020,Allergy,General,Moderate
+D0021,GERD,General,Moderate
+D0022,GERD,General,Moderate
+D0023,GERD,General,Moderate
+D0024,GERD,General,Moderate
+D0025,GERD,General,Moderate
+D0026,GERD,General,Moderate
+D0027,GERD,General,Moderate
+D0028,GERD,General,Moderate
+D0029,GERD,General,Moderate
+D0030,GERD,General,Moderate
+D0031,Chronic cholestasis,General,Moderate
+D0032,Chronic cholestasis,General,Moderate
+D0033,Chronic cholestasis,General,Moderate
+D0034,Chronic cholestasis,General,Moderate
+D0035,Chronic cholestasis,General,Moderate
+D0036,Chronic cholestasis,General,Moderate
+D0037,Chronic cholestasis,General,Moderate
+D0038,Chronic cholestasis,General,Moderate
+D0039,Chronic cholestasis,General,Moderate
+D0040,Chronic cholestasis,General,Moderate
+D0041,Drug Reaction,General,Moderate
+D0042,Drug Reaction,General,Moderate
+D0043,Drug Reaction,General,Moderate
+D0044,Drug Reaction,General,Moderate
+D0045,Drug Reaction,General,Moderate
+D0046,Drug Reaction,General,Moderate
+D0047,Drug Reaction,General,Moderate
+D0048,Drug Reaction,General,Moderate
+D0049,Drug Reaction,General,Moderate
+D0050,Drug Reaction,General,Moderate
+D0051,Peptic ulcer diseae,General,Moderate
+D0052,Peptic ulcer diseae,General,Moderate
+D0053,Peptic ulcer diseae,General,Moderate
+D0054,Peptic ulcer diseae,General,Moderate
+D0055,Peptic ulcer diseae,General,Moderate
+D0056,Peptic ulcer diseae,General,Moderate
+D0057,Peptic ulcer diseae,General,Moderate
+D0058,Peptic ulcer diseae,General,Moderate
+D0059,Peptic ulcer diseae,General,Moderate
+D0060,Peptic ulcer diseae,General,Moderate
+D0061,AIDS,General,Moderate
+D0062,AIDS,General,Moderate
+D0063,AIDS,General,Moderate
+D0064,AIDS,General,Moderate
+D0065,AIDS,General,Moderate
+D0066,AIDS,General,Moderate
+D0067,AIDS,General,Moderate
+D0068,AIDS,General,Moderate
+D0069,AIDS,General,Moderate
+D0070,AIDS,General,Moderate
+D0071,Diabetes,General,Moderate
+D0072,Diabetes,General,Moderate
+D0073,Diabetes,General,Moderate
+D0074,Diabetes,General,Moderate
+D0075,Diabetes,General,Moderate
+D0076,Diabetes,General,Moderate
+D0077,Diabetes,General,Moderate
+D0078,Diabetes,General,Moderate
+D0079,Diabetes,General,Moderate
+D0080,Diabetes,General,Moderate
+D0081,Gastroenteritis,General,Moderate
+D0082,Gastroenteritis,General,Moderate
+D0083,Gastroenteritis,General,Moderate
+D0084,Gastroenteritis,General,Moderate
+D0085,Gastroenteritis,General,Moderate
+D0086,Gastroenteritis,General,Moderate
+D0087,Gastroenteritis,General,Moderate
+D0088,Gastroenteritis,General,Moderate
+D0089,Gastroenteritis,General,Moderate
+D0090,Gastroenteritis,General,Moderate
+D0091,Bronchial Asthma,General,Moderate
+D0092,Bronchial Asthma,General,Moderate
+D0093,Bronchial Asthma,General,Moderate
+D0094,Bronchial Asthma,General,Moderate
+D0095,Bronchial Asthma,General,Moderate
+D0096,Bronchial Asthma,General,Moderate
+D0097,Bronchial Asthma,General,Moderate
+D0098,Bronchial Asthma,General,Moderate
+D0099,Bronchial Asthma,General,Moderate
+D0100,Bronchial Asthma,General,Moderate
+D0101,Hypertension,General,Moderate
+D0102,Hypertension,General,Moderate
+D0103,Hypertension,General,Moderate
+D0104,Hypertension,General,Moderate
+D0105,Hypertension,General,Moderate
+D0106,Hypertension,General,Moderate
+D0107,Hypertension,General,Moderate
+D0108,Hypertension,General,Moderate
+D0109,Hypertension,General,Moderate
+D0110,Hypertension,General,Moderate
+D0111,Migraine,General,Moderate
+D0112,Migraine,General,Moderate
+D0113,Migraine,General,Moderate
+D0114,Migraine,General,Moderate
+D0115,Migraine,General,Moderate
+D0116,Migraine,General,Moderate
+D0117,Migraine,General,Moderate
+D0118,Migraine,General,Moderate
+D0119,Migraine,General,Moderate
+D0120,Migraine,General,Moderate
+D0121,Cervical spondylosis,General,Moderate
+D0122,Cervical spondylosis,General,Moderate
+D0123,Cervical spondylosis,General,Moderate
+D0124,Cervical spondylosis,General,Moderate
+D0125,Cervical spondylosis,General,Moderate
+D0126,Cervical spondylosis,General,Moderate
+D0127,Cervical spondylosis,General,Moderate
+D0128,Cervical spondylosis,General,Moderate
+D0129,Cervical spondylosis,General,Moderate
+D0130,Cervical spondylosis,General,Moderate
+D0131,Paralysis (brain hemorrhage),General,Moderate
+D0132,Paralysis (brain hemorrhage),General,Moderate
+D0133,Paralysis (brain hemorrhage),General,Moderate
+D0134,Paralysis (brain hemorrhage),General,Moderate
+D0135,Paralysis (brain hemorrhage),General,Moderate
+D0136,Paralysis (brain hemorrhage),General,Moderate
+D0137,Paralysis (brain hemorrhage),General,Moderate
+D0138,Paralysis (brain hemorrhage),General,Moderate
+D0139,Paralysis (brain hemorrhage),General,Moderate
+D0140,Paralysis (brain hemorrhage),General,Moderate
+D0141,Jaundice,General,Moderate
+D0142,Jaundice,General,Moderate
+D0143,Jaundice,General,Moderate
+D0144,Jaundice,General,Moderate
+D0145,Jaundice,General,Moderate
+D0146,Jaundice,General,Moderate
+D0147,Jaundice,General,Moderate
+D0148,Jaundice,General,Moderate
+D0149,Jaundice,General,Moderate
+D0150,Jaundice,General,Moderate
+D0151,Malaria,General,Moderate
+D0152,Malaria,General,Moderate
+D0153,Malaria,General,Moderate
+D0154,Malaria,General,Moderate
+D0155,Malaria,General,Moderate
+D0156,Malaria,General,Moderate
+D0157,Malaria,General,Moderate
+D0158,Malaria,General,Moderate
+D0159,Malaria,General,Moderate
+D0160,Malaria,General,Moderate
+D0161,Chicken pox,General,Moderate
+D0162,Chicken pox,General,Moderate
+D0163,Chicken pox,General,Moderate
+D0164,Chicken pox,General,Moderate
+D0165,Chicken pox,General,Moderate
+D0166,Chicken pox,General,Moderate
+D0167,Chicken pox,General,Moderate
+D0168,Chicken pox,General,Moderate
+D0169,Chicken pox,General,Moderate
+D0170,Chicken pox,General,Moderate
+D0171,Dengue,General,Moderate
+D0172,Dengue,General,Moderate
+D0173,Dengue,General,Moderate
+D0174,Dengue,General,Moderate
+D0175,Dengue,General,Moderate
+D0176,Dengue,General,Moderate
+D0177,Dengue,General,Moderate
+D0178,Dengue,General,Moderate
+D0179,Dengue,General,Moderate
+D0180,Dengue,General,Moderate
+D0181,Typhoid,General,Moderate
+D0182,Typhoid,General,Moderate
+D0183,Typhoid,General,Moderate
+D0184,Typhoid,General,Moderate
+D0185,Typhoid,General,Moderate
+D0186,Typhoid,General,Moderate
+D0187,Typhoid,General,Moderate
+D0188,Typhoid,General,Moderate
+D0189,Typhoid,General,Moderate
+D0190,Typhoid,General,Moderate
+D0191,hepatitis A,General,Moderate
+D0192,hepatitis A,General,Moderate
+D0193,hepatitis A,General,Moderate
+D0194,hepatitis A,General,Moderate
+D0195,hepatitis A,General,Moderate
+D0196,hepatitis A,General,Moderate
+D0197,hepatitis A,General,Moderate
+D0198,hepatitis A,General,Moderate
+D0199,hepatitis A,General,Moderate
+D0200,hepatitis A,General,Moderate
+D0201,Hepatitis B,General,Moderate
+D0202,Hepatitis B,General,Moderate
+D0203,Hepatitis B,General,Moderate
+D0204,Hepatitis B,General,Moderate
+D0205,Hepatitis B,General,Moderate
+D0206,Hepatitis B,General,Moderate
+D0207,Hepatitis B,General,Moderate
+D0208,Hepatitis B,General,Moderate
+D0209,Hepatitis B,General,Moderate
+D0210,Hepatitis B,General,Moderate
+D0211,Hepatitis C,General,Moderate
+D0212,Hepatitis C,General,Moderate
+D0213,Hepatitis C,General,Moderate
+D0214,Hepatitis C,General,Moderate
+D0215,Hepatitis C,General,Moderate
+D0216,Hepatitis C,General,Moderate
+D0217,Hepatitis C,General,Moderate
+D0218,Hepatitis C,General,Moderate
+D0219,Hepatitis C,General,Moderate
+D0220,Hepatitis C,General,Moderate
+D0221,Hepatitis D,General,Moderate
+D0222,Hepatitis D,General,Moderate
+D0223,Hepatitis D,General,Moderate
+D0224,Hepatitis D,General,Moderate
+D0225,Hepatitis D,General,Moderate
+D0226,Hepatitis D,General,Moderate
+D0227,Hepatitis D,General,Moderate
+D0228,Hepatitis D,General,Moderate
+D0229,Hepatitis D,General,Moderate
+D0230,Hepatitis D,General,Moderate
+D0231,Hepatitis E,General,Moderate
+D0232,Hepatitis E,General,Moderate
+D0233,Hepatitis E,General,Moderate
+D0234,Hepatitis E,General,Moderate
+D0235,Hepatitis E,General,Moderate
+D0236,Hepatitis E,General,Moderate
+D0237,Hepatitis E,General,Moderate
+D0238,Hepatitis E,General,Moderate
+D0239,Hepatitis E,General,Moderate
+D0240,Hepatitis E,General,Moderate
+D0241,Alcoholic hepatitis,General,Moderate
+D0242,Alcoholic hepatitis,General,Moderate
+D0243,Alcoholic hepatitis,General,Moderate
+D0244,Alcoholic hepatitis,General,Moderate
+D0245,Alcoholic hepatitis,General,Moderate
+D0246,Alcoholic hepatitis,General,Moderate
+D0247,Alcoholic hepatitis,General,Moderate
+D0248,Alcoholic hepatitis,General,Moderate
+D0249,Alcoholic hepatitis,General,Moderate
+D0250,Alcoholic hepatitis,General,Moderate
+D0251,Tuberculosis,General,Moderate
+D0252,Tuberculosis,General,Moderate
+D0253,Tuberculosis,General,Moderate
+D0254,Tuberculosis,General,Moderate
+D0255,Tuberculosis,General,Moderate
+D0256,Tuberculosis,General,Moderate
+D0257,Tuberculosis,General,Moderate
+D0258,Tuberculosis,General,Moderate
+D0259,Tuberculosis,General,Moderate
+D0260,Tuberculosis,General,Moderate
+D0261,Common Cold,General,Moderate
+D0262,Common Cold,General,Moderate
+D0263,Common Cold,General,Moderate
+D0264,Common Cold,General,Moderate
+D0265,Common Cold,General,Moderate
+D0266,Common Cold,General,Moderate
+D0267,Common Cold,General,Moderate
+D0268,Common Cold,General,Moderate
+D0269,Common Cold,General,Moderate
+D0270,Common Cold,General,Moderate
+D0271,Pneumonia,General,Moderate
+D0272,Pneumonia,General,Moderate
+D0273,Pneumonia,General,Moderate
+D0274,Pneumonia,General,Moderate
+D0275,Pneumonia,General,Moderate
+D0276,Pneumonia,General,Moderate
+D0277,Pneumonia,General,Moderate
+D0278,Pneumonia,General,Moderate
+D0279,Pneumonia,General,Moderate
+D0280,Pneumonia,General,Moderate
+D0281,Dimorphic hemmorhoids(piles),General,Moderate
+D0282,Dimorphic hemmorhoids(piles),General,Moderate
+D0283,Dimorphic hemmorhoids(piles),General,Moderate
+D0284,Dimorphic hemmorhoids(piles),General,Moderate
+D0285,Dimorphic hemmorhoids(piles),General,Moderate
+D0286,Dimorphic hemmorhoids(piles),General,Moderate
+D0287,Dimorphic hemmorhoids(piles),General,Moderate
+D0288,Dimorphic hemmorhoids(piles),General,Moderate
+D0289,Dimorphic hemmorhoids(piles),General,Moderate
+D0290,Dimorphic hemmorhoids(piles),General,Moderate
+D0291,Heart attack,General,Moderate
+D0292,Heart attack,General,Moderate
+D0293,Heart attack,General,Moderate
+D0294,Heart attack,General,Moderate
+D0295,Heart attack,General,Moderate
+D0296,Heart attack,General,Moderate
+D0297,Heart attack,General,Moderate
+D0298,Heart attack,General,Moderate
+D0299,Heart attack,General,Moderate
+D0300,Heart attack,General,Moderate
+D0301,Varicose veins,General,Moderate
+D0302,Varicose veins,General,Moderate
+D0303,Varicose veins,General,Moderate
+D0304,Varicose veins,General,Moderate
+D0305,Varicose veins,General,Moderate
+D0306,Varicose veins,General,Moderate
+D0307,Varicose veins,General,Moderate
+D0308,Varicose veins,General,Moderate
+D0309,Varicose veins,General,Moderate
+D0310,Varicose veins,General,Moderate
+D0311,Hypothyroidism,General,Moderate
+D0312,Hypothyroidism,General,Moderate
+D0313,Hypothyroidism,General,Moderate
+D0314,Hypothyroidism,General,Moderate
+D0315,Hypothyroidism,General,Moderate
+D0316,Hypothyroidism,General,Moderate
+D0317,Hypothyroidism,General,Moderate
+D0318,Hypothyroidism,General,Moderate
+D0319,Hypothyroidism,General,Moderate
+D0320,Hypothyroidism,General,Moderate
+D0321,Hyperthyroidism,General,Moderate
+D0322,Hyperthyroidism,General,Moderate
+D0323,Hyperthyroidism,General,Moderate
+D0324,Hyperthyroidism,General,Moderate
+D0325,Hyperthyroidism,General,Moderate
+D0326,Hyperthyroidism,General,Moderate
+D0327,Hyperthyroidism,General,Moderate
+D0328,Hyperthyroidism,General,Moderate
+D0329,Hyperthyroidism,General,Moderate
+D0330,Hyperthyroidism,General,Moderate
+D0331,Hypoglycemia,General,Moderate
+D0332,Hypoglycemia,General,Moderate
+D0333,Hypoglycemia,General,Moderate
+D0334,Hypoglycemia,General,Moderate
+D0335,Hypoglycemia,General,Moderate
+D0336,Hypoglycemia,General,Moderate
+D0337,Hypoglycemia,General,Moderate
+D0338,Hypoglycemia,General,Moderate
+D0339,Hypoglycemia,General,Moderate
+D0340,Hypoglycemia,General,Moderate
+D0341,Osteoarthristis,General,Moderate
+D0342,Osteoarthristis,General,Moderate
+D0343,Osteoarthristis,General,Moderate
+D0344,Osteoarthristis,General,Moderate
+D0345,Osteoarthristis,General,Moderate
+D0346,Osteoarthristis,General,Moderate
+D0347,Osteoarthristis,General,Moderate
+D0348,Osteoarthristis,General,Moderate
+D0349,Osteoarthristis,General,Moderate
+D0350,Osteoarthristis,General,Moderate
+D0351,Arthritis,General,Moderate
+D0352,Arthritis,General,Moderate
+D0353,Arthritis,General,Moderate
+D0354,Arthritis,General,Moderate
+D0355,Arthritis,General,Moderate
+D0356,Arthritis,General,Moderate
+D0357,Arthritis,General,Moderate
+D0358,Arthritis,General,Moderate
+D0359,Arthritis,General,Moderate
+D0360,Arthritis,General,Moderate
+D0361,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0362,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0363,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0364,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0365,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0366,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0367,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0368,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0369,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0370,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0371,Acne,General,Moderate
+D0372,Acne,General,Moderate
+D0373,Acne,General,Moderate
+D0374,Acne,General,Moderate
+D0375,Acne,General,Moderate
+D0376,Acne,General,Moderate
+D0377,Acne,General,Moderate
+D0378,Acne,General,Moderate
+D0379,Acne,General,Moderate
+D0380,Acne,General,Moderate
+D0381,Urinary tract infection,General,Moderate
+D0382,Urinary tract infection,General,Moderate
+D0383,Urinary tract infection,General,Moderate
+D0384,Urinary tract infection,General,Moderate
+D0385,Urinary tract infection,General,Moderate
+D0386,Urinary tract infection,General,Moderate
+D0387,Urinary tract infection,General,Moderate
+D0388,Urinary tract infection,General,Moderate
+D0389,Urinary tract infection,General,Moderate
+D0390,Urinary tract infection,General,Moderate
+D0391,Psoriasis,General,Moderate
+D0392,Psoriasis,General,Moderate
+D0393,Psoriasis,General,Moderate
+D0394,Psoriasis,General,Moderate
+D0395,Psoriasis,General,Moderate
+D0396,Psoriasis,General,Moderate
+D0397,Psoriasis,General,Moderate
+D0398,Psoriasis,General,Moderate
+D0399,Psoriasis,General,Moderate
+D0400,Psoriasis,General,Moderate
+D0401,Impetigo,General,Moderate
+D0402,Impetigo,General,Moderate
+D0403,Impetigo,General,Moderate
+D0404,Impetigo,General,Moderate
+D0405,Impetigo,General,Moderate
+D0406,Impetigo,General,Moderate
+D0407,Impetigo,General,Moderate
+D0408,Impetigo,General,Moderate
+D0409,Impetigo,General,Moderate
+D0410,Impetigo,General,Moderate
+D0411,Fungal infection,General,Moderate
+D0412,Fungal infection,General,Moderate
+D0413,Fungal infection,General,Moderate
+D0414,Fungal infection,General,Moderate
+D0415,Fungal infection,General,Moderate
+D0416,Fungal infection,General,Moderate
+D0417,Fungal infection,General,Moderate
+D0418,Fungal infection,General,Moderate
+D0419,Fungal infection,General,Moderate
+D0420,Fungal infection,General,Moderate
+D0421,Allergy,General,Moderate
+D0422,Allergy,General,Moderate
+D0423,Allergy,General,Moderate
+D0424,Allergy,General,Moderate
+D0425,Allergy,General,Moderate
+D0426,Allergy,General,Moderate
+D0427,Allergy,General,Moderate
+D0428,Allergy,General,Moderate
+D0429,Allergy,General,Moderate
+D0430,Allergy,General,Moderate
+D0431,GERD,General,Moderate
+D0432,GERD,General,Moderate
+D0433,GERD,General,Moderate
+D0434,GERD,General,Moderate
+D0435,GERD,General,Moderate
+D0436,GERD,General,Moderate
+D0437,GERD,General,Moderate
+D0438,GERD,General,Moderate
+D0439,GERD,General,Moderate
+D0440,GERD,General,Moderate
+D0441,Chronic cholestasis,General,Moderate
+D0442,Chronic cholestasis,General,Moderate
+D0443,Chronic cholestasis,General,Moderate
+D0444,Chronic cholestasis,General,Moderate
+D0445,Chronic cholestasis,General,Moderate
+D0446,Chronic cholestasis,General,Moderate
+D0447,Chronic cholestasis,General,Moderate
+D0448,Chronic cholestasis,General,Moderate
+D0449,Chronic cholestasis,General,Moderate
+D0450,Chronic cholestasis,General,Moderate
+D0451,Drug Reaction,General,Moderate
+D0452,Drug Reaction,General,Moderate
+D0453,Drug Reaction,General,Moderate
+D0454,Drug Reaction,General,Moderate
+D0455,Drug Reaction,General,Moderate
+D0456,Drug Reaction,General,Moderate
+D0457,Drug Reaction,General,Moderate
+D0458,Drug Reaction,General,Moderate
+D0459,Drug Reaction,General,Moderate
+D0460,Drug Reaction,General,Moderate
+D0461,Peptic ulcer diseae,General,Moderate
+D0462,Peptic ulcer diseae,General,Moderate
+D0463,Peptic ulcer diseae,General,Moderate
+D0464,Peptic ulcer diseae,General,Moderate
+D0465,Peptic ulcer diseae,General,Moderate
+D0466,Peptic ulcer diseae,General,Moderate
+D0467,Peptic ulcer diseae,General,Moderate
+D0468,Peptic ulcer diseae,General,Moderate
+D0469,Peptic ulcer diseae,General,Moderate
+D0470,Peptic ulcer diseae,General,Moderate
+D0471,AIDS,General,Moderate
+D0472,AIDS,General,Moderate
+D0473,AIDS,General,Moderate
+D0474,AIDS,General,Moderate
+D0475,AIDS,General,Moderate
+D0476,AIDS,General,Moderate
+D0477,AIDS,General,Moderate
+D0478,AIDS,General,Moderate
+D0479,AIDS,General,Moderate
+D0480,AIDS,General,Moderate
+D0481,Diabetes,General,Moderate
+D0482,Diabetes,General,Moderate
+D0483,Diabetes,General,Moderate
+D0484,Diabetes,General,Moderate
+D0485,Diabetes,General,Moderate
+D0486,Diabetes,General,Moderate
+D0487,Diabetes,General,Moderate
+D0488,Diabetes,General,Moderate
+D0489,Diabetes,General,Moderate
+D0490,Diabetes,General,Moderate
+D0491,Gastroenteritis,General,Moderate
+D0492,Gastroenteritis,General,Moderate
+D0493,Gastroenteritis,General,Moderate
+D0494,Gastroenteritis,General,Moderate
+D0495,Gastroenteritis,General,Moderate
+D0496,Gastroenteritis,General,Moderate
+D0497,Gastroenteritis,General,Moderate
+D0498,Gastroenteritis,General,Moderate
+D0499,Gastroenteritis,General,Moderate
+D0500,Gastroenteritis,General,Moderate
+D0501,Bronchial Asthma,General,Moderate
+D0502,Bronchial Asthma,General,Moderate
+D0503,Bronchial Asthma,General,Moderate
+D0504,Bronchial Asthma,General,Moderate
+D0505,Bronchial Asthma,General,Moderate
+D0506,Bronchial Asthma,General,Moderate
+D0507,Bronchial Asthma,General,Moderate
+D0508,Bronchial Asthma,General,Moderate
+D0509,Bronchial Asthma,General,Moderate
+D0510,Bronchial Asthma,General,Moderate
+D0511,Hypertension,General,Moderate
+D0512,Hypertension,General,Moderate
+D0513,Hypertension,General,Moderate
+D0514,Hypertension,General,Moderate
+D0515,Hypertension,General,Moderate
+D0516,Hypertension,General,Moderate
+D0517,Hypertension,General,Moderate
+D0518,Hypertension,General,Moderate
+D0519,Hypertension,General,Moderate
+D0520,Hypertension,General,Moderate
+D0521,Migraine,General,Moderate
+D0522,Migraine,General,Moderate
+D0523,Migraine,General,Moderate
+D0524,Migraine,General,Moderate
+D0525,Migraine,General,Moderate
+D0526,Migraine,General,Moderate
+D0527,Migraine,General,Moderate
+D0528,Migraine,General,Moderate
+D0529,Migraine,General,Moderate
+D0530,Migraine,General,Moderate
+D0531,Cervical spondylosis,General,Moderate
+D0532,Cervical spondylosis,General,Moderate
+D0533,Cervical spondylosis,General,Moderate
+D0534,Cervical spondylosis,General,Moderate
+D0535,Cervical spondylosis,General,Moderate
+D0536,Cervical spondylosis,General,Moderate
+D0537,Cervical spondylosis,General,Moderate
+D0538,Cervical spondylosis,General,Moderate
+D0539,Cervical spondylosis,General,Moderate
+D0540,Cervical spondylosis,General,Moderate
+D0541,Paralysis (brain hemorrhage),General,Moderate
+D0542,Paralysis (brain hemorrhage),General,Moderate
+D0543,Paralysis (brain hemorrhage),General,Moderate
+D0544,Paralysis (brain hemorrhage),General,Moderate
+D0545,Paralysis (brain hemorrhage),General,Moderate
+D0546,Paralysis (brain hemorrhage),General,Moderate
+D0547,Paralysis (brain hemorrhage),General,Moderate
+D0548,Paralysis (brain hemorrhage),General,Moderate
+D0549,Paralysis (brain hemorrhage),General,Moderate
+D0550,Paralysis (brain hemorrhage),General,Moderate
+D0551,Jaundice,General,Moderate
+D0552,Jaundice,General,Moderate
+D0553,Jaundice,General,Moderate
+D0554,Jaundice,General,Moderate
+D0555,Jaundice,General,Moderate
+D0556,Jaundice,General,Moderate
+D0557,Jaundice,General,Moderate
+D0558,Jaundice,General,Moderate
+D0559,Jaundice,General,Moderate
+D0560,Jaundice,General,Moderate
+D0561,Malaria,General,Moderate
+D0562,Malaria,General,Moderate
+D0563,Malaria,General,Moderate
+D0564,Malaria,General,Moderate
+D0565,Malaria,General,Moderate
+D0566,Malaria,General,Moderate
+D0567,Malaria,General,Moderate
+D0568,Malaria,General,Moderate
+D0569,Malaria,General,Moderate
+D0570,Malaria,General,Moderate
+D0571,Chicken pox,General,Moderate
+D0572,Chicken pox,General,Moderate
+D0573,Chicken pox,General,Moderate
+D0574,Chicken pox,General,Moderate
+D0575,Chicken pox,General,Moderate
+D0576,Chicken pox,General,Moderate
+D0577,Chicken pox,General,Moderate
+D0578,Chicken pox,General,Moderate
+D0579,Chicken pox,General,Moderate
+D0580,Chicken pox,General,Moderate
+D0581,Dengue,General,Moderate
+D0582,Dengue,General,Moderate
+D0583,Dengue,General,Moderate
+D0584,Dengue,General,Moderate
+D0585,Dengue,General,Moderate
+D0586,Dengue,General,Moderate
+D0587,Dengue,General,Moderate
+D0588,Dengue,General,Moderate
+D0589,Dengue,General,Moderate
+D0590,Dengue,General,Moderate
+D0591,Typhoid,General,Moderate
+D0592,Typhoid,General,Moderate
+D0593,Typhoid,General,Moderate
+D0594,Typhoid,General,Moderate
+D0595,Typhoid,General,Moderate
+D0596,Typhoid,General,Moderate
+D0597,Typhoid,General,Moderate
+D0598,Typhoid,General,Moderate
+D0599,Typhoid,General,Moderate
+D0600,Typhoid,General,Moderate
+D0601,hepatitis A,General,Moderate
+D0602,hepatitis A,General,Moderate
+D0603,hepatitis A,General,Moderate
+D0604,hepatitis A,General,Moderate
+D0605,hepatitis A,General,Moderate
+D0606,hepatitis A,General,Moderate
+D0607,hepatitis A,General,Moderate
+D0608,hepatitis A,General,Moderate
+D0609,hepatitis A,General,Moderate
+D0610,hepatitis A,General,Moderate
+D0611,Hepatitis B,General,Moderate
+D0612,Hepatitis B,General,Moderate
+D0613,Hepatitis B,General,Moderate
+D0614,Hepatitis B,General,Moderate
+D0615,Hepatitis B,General,Moderate
+D0616,Hepatitis B,General,Moderate
+D0617,Hepatitis B,General,Moderate
+D0618,Hepatitis B,General,Moderate
+D0619,Hepatitis B,General,Moderate
+D0620,Hepatitis B,General,Moderate
+D0621,Hepatitis C,General,Moderate
+D0622,Hepatitis C,General,Moderate
+D0623,Hepatitis C,General,Moderate
+D0624,Hepatitis C,General,Moderate
+D0625,Hepatitis C,General,Moderate
+D0626,Hepatitis C,General,Moderate
+D0627,Hepatitis C,General,Moderate
+D0628,Hepatitis C,General,Moderate
+D0629,Hepatitis C,General,Moderate
+D0630,Hepatitis C,General,Moderate
+D0631,Hepatitis D,General,Moderate
+D0632,Hepatitis D,General,Moderate
+D0633,Hepatitis D,General,Moderate
+D0634,Hepatitis D,General,Moderate
+D0635,Hepatitis D,General,Moderate
+D0636,Hepatitis D,General,Moderate
+D0637,Hepatitis D,General,Moderate
+D0638,Hepatitis D,General,Moderate
+D0639,Hepatitis D,General,Moderate
+D0640,Hepatitis D,General,Moderate
+D0641,Hepatitis E,General,Moderate
+D0642,Hepatitis E,General,Moderate
+D0643,Hepatitis E,General,Moderate
+D0644,Hepatitis E,General,Moderate
+D0645,Hepatitis E,General,Moderate
+D0646,Hepatitis E,General,Moderate
+D0647,Hepatitis E,General,Moderate
+D0648,Hepatitis E,General,Moderate
+D0649,Hepatitis E,General,Moderate
+D0650,Hepatitis E,General,Moderate
+D0651,Alcoholic hepatitis,General,Moderate
+D0652,Alcoholic hepatitis,General,Moderate
+D0653,Alcoholic hepatitis,General,Moderate
+D0654,Alcoholic hepatitis,General,Moderate
+D0655,Alcoholic hepatitis,General,Moderate
+D0656,Alcoholic hepatitis,General,Moderate
+D0657,Alcoholic hepatitis,General,Moderate
+D0658,Alcoholic hepatitis,General,Moderate
+D0659,Alcoholic hepatitis,General,Moderate
+D0660,Alcoholic hepatitis,General,Moderate
+D0661,Tuberculosis,General,Moderate
+D0662,Tuberculosis,General,Moderate
+D0663,Tuberculosis,General,Moderate
+D0664,Tuberculosis,General,Moderate
+D0665,Tuberculosis,General,Moderate
+D0666,Tuberculosis,General,Moderate
+D0667,Tuberculosis,General,Moderate
+D0668,Tuberculosis,General,Moderate
+D0669,Tuberculosis,General,Moderate
+D0670,Tuberculosis,General,Moderate
+D0671,Common Cold,General,Moderate
+D0672,Common Cold,General,Moderate
+D0673,Common Cold,General,Moderate
+D0674,Common Cold,General,Moderate
+D0675,Common Cold,General,Moderate
+D0676,Common Cold,General,Moderate
+D0677,Common Cold,General,Moderate
+D0678,Common Cold,General,Moderate
+D0679,Common Cold,General,Moderate
+D0680,Common Cold,General,Moderate
+D0681,Pneumonia,General,Moderate
+D0682,Pneumonia,General,Moderate
+D0683,Pneumonia,General,Moderate
+D0684,Pneumonia,General,Moderate
+D0685,Pneumonia,General,Moderate
+D0686,Pneumonia,General,Moderate
+D0687,Pneumonia,General,Moderate
+D0688,Pneumonia,General,Moderate
+D0689,Pneumonia,General,Moderate
+D0690,Pneumonia,General,Moderate
+D0691,Dimorphic hemmorhoids(piles),General,Moderate
+D0692,Dimorphic hemmorhoids(piles),General,Moderate
+D0693,Dimorphic hemmorhoids(piles),General,Moderate
+D0694,Dimorphic hemmorhoids(piles),General,Moderate
+D0695,Dimorphic hemmorhoids(piles),General,Moderate
+D0696,Dimorphic hemmorhoids(piles),General,Moderate
+D0697,Dimorphic hemmorhoids(piles),General,Moderate
+D0698,Dimorphic hemmorhoids(piles),General,Moderate
+D0699,Dimorphic hemmorhoids(piles),General,Moderate
+D0700,Dimorphic hemmorhoids(piles),General,Moderate
+D0701,Heart attack,General,Moderate
+D0702,Heart attack,General,Moderate
+D0703,Heart attack,General,Moderate
+D0704,Heart attack,General,Moderate
+D0705,Heart attack,General,Moderate
+D0706,Heart attack,General,Moderate
+D0707,Heart attack,General,Moderate
+D0708,Heart attack,General,Moderate
+D0709,Heart attack,General,Moderate
+D0710,Heart attack,General,Moderate
+D0711,Varicose veins,General,Moderate
+D0712,Varicose veins,General,Moderate
+D0713,Varicose veins,General,Moderate
+D0714,Varicose veins,General,Moderate
+D0715,Varicose veins,General,Moderate
+D0716,Varicose veins,General,Moderate
+D0717,Varicose veins,General,Moderate
+D0718,Varicose veins,General,Moderate
+D0719,Varicose veins,General,Moderate
+D0720,Varicose veins,General,Moderate
+D0721,Hypothyroidism,General,Moderate
+D0722,Hypothyroidism,General,Moderate
+D0723,Hypothyroidism,General,Moderate
+D0724,Hypothyroidism,General,Moderate
+D0725,Hypothyroidism,General,Moderate
+D0726,Hypothyroidism,General,Moderate
+D0727,Hypothyroidism,General,Moderate
+D0728,Hypothyroidism,General,Moderate
+D0729,Hypothyroidism,General,Moderate
+D0730,Hypothyroidism,General,Moderate
+D0731,Hyperthyroidism,General,Moderate
+D0732,Hyperthyroidism,General,Moderate
+D0733,Hyperthyroidism,General,Moderate
+D0734,Hyperthyroidism,General,Moderate
+D0735,Hyperthyroidism,General,Moderate
+D0736,Hyperthyroidism,General,Moderate
+D0737,Hyperthyroidism,General,Moderate
+D0738,Hyperthyroidism,General,Moderate
+D0739,Hyperthyroidism,General,Moderate
+D0740,Hyperthyroidism,General,Moderate
+D0741,Hypoglycemia,General,Moderate
+D0742,Hypoglycemia,General,Moderate
+D0743,Hypoglycemia,General,Moderate
+D0744,Hypoglycemia,General,Moderate
+D0745,Hypoglycemia,General,Moderate
+D0746,Hypoglycemia,General,Moderate
+D0747,Hypoglycemia,General,Moderate
+D0748,Hypoglycemia,General,Moderate
+D0749,Hypoglycemia,General,Moderate
+D0750,Hypoglycemia,General,Moderate
+D0751,Osteoarthristis,General,Moderate
+D0752,Osteoarthristis,General,Moderate
+D0753,Osteoarthristis,General,Moderate
+D0754,Osteoarthristis,General,Moderate
+D0755,Osteoarthristis,General,Moderate
+D0756,Osteoarthristis,General,Moderate
+D0757,Osteoarthristis,General,Moderate
+D0758,Osteoarthristis,General,Moderate
+D0759,Osteoarthristis,General,Moderate
+D0760,Osteoarthristis,General,Moderate
+D0761,Arthritis,General,Moderate
+D0762,Arthritis,General,Moderate
+D0763,Arthritis,General,Moderate
+D0764,Arthritis,General,Moderate
+D0765,Arthritis,General,Moderate
+D0766,Arthritis,General,Moderate
+D0767,Arthritis,General,Moderate
+D0768,Arthritis,General,Moderate
+D0769,Arthritis,General,Moderate
+D0770,Arthritis,General,Moderate
+D0771,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0772,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0773,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0774,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0775,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0776,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0777,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0778,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0779,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0780,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D0781,Acne,General,Moderate
+D0782,Acne,General,Moderate
+D0783,Acne,General,Moderate
+D0784,Acne,General,Moderate
+D0785,Acne,General,Moderate
+D0786,Acne,General,Moderate
+D0787,Acne,General,Moderate
+D0788,Acne,General,Moderate
+D0789,Acne,General,Moderate
+D0790,Acne,General,Moderate
+D0791,Urinary tract infection,General,Moderate
+D0792,Urinary tract infection,General,Moderate
+D0793,Urinary tract infection,General,Moderate
+D0794,Urinary tract infection,General,Moderate
+D0795,Urinary tract infection,General,Moderate
+D0796,Urinary tract infection,General,Moderate
+D0797,Urinary tract infection,General,Moderate
+D0798,Urinary tract infection,General,Moderate
+D0799,Urinary tract infection,General,Moderate
+D0800,Urinary tract infection,General,Moderate
+D0801,Psoriasis,General,Moderate
+D0802,Psoriasis,General,Moderate
+D0803,Psoriasis,General,Moderate
+D0804,Psoriasis,General,Moderate
+D0805,Psoriasis,General,Moderate
+D0806,Psoriasis,General,Moderate
+D0807,Psoriasis,General,Moderate
+D0808,Psoriasis,General,Moderate
+D0809,Psoriasis,General,Moderate
+D0810,Psoriasis,General,Moderate
+D0811,Impetigo,General,Moderate
+D0812,Impetigo,General,Moderate
+D0813,Impetigo,General,Moderate
+D0814,Impetigo,General,Moderate
+D0815,Impetigo,General,Moderate
+D0816,Impetigo,General,Moderate
+D0817,Impetigo,General,Moderate
+D0818,Impetigo,General,Moderate
+D0819,Impetigo,General,Moderate
+D0820,Impetigo,General,Moderate
+D0821,Fungal infection,General,Moderate
+D0822,Fungal infection,General,Moderate
+D0823,Fungal infection,General,Moderate
+D0824,Fungal infection,General,Moderate
+D0825,Fungal infection,General,Moderate
+D0826,Fungal infection,General,Moderate
+D0827,Fungal infection,General,Moderate
+D0828,Fungal infection,General,Moderate
+D0829,Fungal infection,General,Moderate
+D0830,Fungal infection,General,Moderate
+D0831,Allergy,General,Moderate
+D0832,Allergy,General,Moderate
+D0833,Allergy,General,Moderate
+D0834,Allergy,General,Moderate
+D0835,Allergy,General,Moderate
+D0836,Allergy,General,Moderate
+D0837,Allergy,General,Moderate
+D0838,Allergy,General,Moderate
+D0839,Allergy,General,Moderate
+D0840,Allergy,General,Moderate
+D0841,GERD,General,Moderate
+D0842,GERD,General,Moderate
+D0843,GERD,General,Moderate
+D0844,GERD,General,Moderate
+D0845,GERD,General,Moderate
+D0846,GERD,General,Moderate
+D0847,GERD,General,Moderate
+D0848,GERD,General,Moderate
+D0849,GERD,General,Moderate
+D0850,GERD,General,Moderate
+D0851,Chronic cholestasis,General,Moderate
+D0852,Chronic cholestasis,General,Moderate
+D0853,Chronic cholestasis,General,Moderate
+D0854,Chronic cholestasis,General,Moderate
+D0855,Chronic cholestasis,General,Moderate
+D0856,Chronic cholestasis,General,Moderate
+D0857,Chronic cholestasis,General,Moderate
+D0858,Chronic cholestasis,General,Moderate
+D0859,Chronic cholestasis,General,Moderate
+D0860,Chronic cholestasis,General,Moderate
+D0861,Drug Reaction,General,Moderate
+D0862,Drug Reaction,General,Moderate
+D0863,Drug Reaction,General,Moderate
+D0864,Drug Reaction,General,Moderate
+D0865,Drug Reaction,General,Moderate
+D0866,Drug Reaction,General,Moderate
+D0867,Drug Reaction,General,Moderate
+D0868,Drug Reaction,General,Moderate
+D0869,Drug Reaction,General,Moderate
+D0870,Drug Reaction,General,Moderate
+D0871,Peptic ulcer diseae,General,Moderate
+D0872,Peptic ulcer diseae,General,Moderate
+D0873,Peptic ulcer diseae,General,Moderate
+D0874,Peptic ulcer diseae,General,Moderate
+D0875,Peptic ulcer diseae,General,Moderate
+D0876,Peptic ulcer diseae,General,Moderate
+D0877,Peptic ulcer diseae,General,Moderate
+D0878,Peptic ulcer diseae,General,Moderate
+D0879,Peptic ulcer diseae,General,Moderate
+D0880,Peptic ulcer diseae,General,Moderate
+D0881,AIDS,General,Moderate
+D0882,AIDS,General,Moderate
+D0883,AIDS,General,Moderate
+D0884,AIDS,General,Moderate
+D0885,AIDS,General,Moderate
+D0886,AIDS,General,Moderate
+D0887,AIDS,General,Moderate
+D0888,AIDS,General,Moderate
+D0889,AIDS,General,Moderate
+D0890,AIDS,General,Moderate
+D0891,Diabetes,General,Moderate
+D0892,Diabetes,General,Moderate
+D0893,Diabetes,General,Moderate
+D0894,Diabetes,General,Moderate
+D0895,Diabetes,General,Moderate
+D0896,Diabetes,General,Moderate
+D0897,Diabetes,General,Moderate
+D0898,Diabetes,General,Moderate
+D0899,Diabetes,General,Moderate
+D0900,Diabetes,General,Moderate
+D0901,Gastroenteritis,General,Moderate
+D0902,Gastroenteritis,General,Moderate
+D0903,Gastroenteritis,General,Moderate
+D0904,Gastroenteritis,General,Moderate
+D0905,Gastroenteritis,General,Moderate
+D0906,Gastroenteritis,General,Moderate
+D0907,Gastroenteritis,General,Moderate
+D0908,Gastroenteritis,General,Moderate
+D0909,Gastroenteritis,General,Moderate
+D0910,Gastroenteritis,General,Moderate
+D0911,Bronchial Asthma,General,Moderate
+D0912,Bronchial Asthma,General,Moderate
+D0913,Bronchial Asthma,General,Moderate
+D0914,Bronchial Asthma,General,Moderate
+D0915,Bronchial Asthma,General,Moderate
+D0916,Bronchial Asthma,General,Moderate
+D0917,Bronchial Asthma,General,Moderate
+D0918,Bronchial Asthma,General,Moderate
+D0919,Bronchial Asthma,General,Moderate
+D0920,Bronchial Asthma,General,Moderate
+D0921,Hypertension,General,Moderate
+D0922,Hypertension,General,Moderate
+D0923,Hypertension,General,Moderate
+D0924,Hypertension,General,Moderate
+D0925,Hypertension,General,Moderate
+D0926,Hypertension,General,Moderate
+D0927,Hypertension,General,Moderate
+D0928,Hypertension,General,Moderate
+D0929,Hypertension,General,Moderate
+D0930,Hypertension,General,Moderate
+D0931,Migraine,General,Moderate
+D0932,Migraine,General,Moderate
+D0933,Migraine,General,Moderate
+D0934,Migraine,General,Moderate
+D0935,Migraine,General,Moderate
+D0936,Migraine,General,Moderate
+D0937,Migraine,General,Moderate
+D0938,Migraine,General,Moderate
+D0939,Migraine,General,Moderate
+D0940,Migraine,General,Moderate
+D0941,Cervical spondylosis,General,Moderate
+D0942,Cervical spondylosis,General,Moderate
+D0943,Cervical spondylosis,General,Moderate
+D0944,Cervical spondylosis,General,Moderate
+D0945,Cervical spondylosis,General,Moderate
+D0946,Cervical spondylosis,General,Moderate
+D0947,Cervical spondylosis,General,Moderate
+D0948,Cervical spondylosis,General,Moderate
+D0949,Cervical spondylosis,General,Moderate
+D0950,Cervical spondylosis,General,Moderate
+D0951,Paralysis (brain hemorrhage),General,Moderate
+D0952,Paralysis (brain hemorrhage),General,Moderate
+D0953,Paralysis (brain hemorrhage),General,Moderate
+D0954,Paralysis (brain hemorrhage),General,Moderate
+D0955,Paralysis (brain hemorrhage),General,Moderate
+D0956,Paralysis (brain hemorrhage),General,Moderate
+D0957,Paralysis (brain hemorrhage),General,Moderate
+D0958,Paralysis (brain hemorrhage),General,Moderate
+D0959,Paralysis (brain hemorrhage),General,Moderate
+D0960,Paralysis (brain hemorrhage),General,Moderate
+D0961,Jaundice,General,Moderate
+D0962,Jaundice,General,Moderate
+D0963,Jaundice,General,Moderate
+D0964,Jaundice,General,Moderate
+D0965,Jaundice,General,Moderate
+D0966,Jaundice,General,Moderate
+D0967,Jaundice,General,Moderate
+D0968,Jaundice,General,Moderate
+D0969,Jaundice,General,Moderate
+D0970,Jaundice,General,Moderate
+D0971,Malaria,General,Moderate
+D0972,Malaria,General,Moderate
+D0973,Malaria,General,Moderate
+D0974,Malaria,General,Moderate
+D0975,Malaria,General,Moderate
+D0976,Malaria,General,Moderate
+D0977,Malaria,General,Moderate
+D0978,Malaria,General,Moderate
+D0979,Malaria,General,Moderate
+D0980,Malaria,General,Moderate
+D0981,Chicken pox,General,Moderate
+D0982,Chicken pox,General,Moderate
+D0983,Chicken pox,General,Moderate
+D0984,Chicken pox,General,Moderate
+D0985,Chicken pox,General,Moderate
+D0986,Chicken pox,General,Moderate
+D0987,Chicken pox,General,Moderate
+D0988,Chicken pox,General,Moderate
+D0989,Chicken pox,General,Moderate
+D0990,Chicken pox,General,Moderate
+D0991,Dengue,General,Moderate
+D0992,Dengue,General,Moderate
+D0993,Dengue,General,Moderate
+D0994,Dengue,General,Moderate
+D0995,Dengue,General,Moderate
+D0996,Dengue,General,Moderate
+D0997,Dengue,General,Moderate
+D0998,Dengue,General,Moderate
+D0999,Dengue,General,Moderate
+D1000,Dengue,General,Moderate
+D1001,Typhoid,General,Moderate
+D1002,Typhoid,General,Moderate
+D1003,Typhoid,General,Moderate
+D1004,Typhoid,General,Moderate
+D1005,Typhoid,General,Moderate
+D1006,Typhoid,General,Moderate
+D1007,Typhoid,General,Moderate
+D1008,Typhoid,General,Moderate
+D1009,Typhoid,General,Moderate
+D1010,Typhoid,General,Moderate
+D1011,hepatitis A,General,Moderate
+D1012,hepatitis A,General,Moderate
+D1013,hepatitis A,General,Moderate
+D1014,hepatitis A,General,Moderate
+D1015,hepatitis A,General,Moderate
+D1016,hepatitis A,General,Moderate
+D1017,hepatitis A,General,Moderate
+D1018,hepatitis A,General,Moderate
+D1019,hepatitis A,General,Moderate
+D1020,hepatitis A,General,Moderate
+D1021,Hepatitis B,General,Moderate
+D1022,Hepatitis B,General,Moderate
+D1023,Hepatitis B,General,Moderate
+D1024,Hepatitis B,General,Moderate
+D1025,Hepatitis B,General,Moderate
+D1026,Hepatitis B,General,Moderate
+D1027,Hepatitis B,General,Moderate
+D1028,Hepatitis B,General,Moderate
+D1029,Hepatitis B,General,Moderate
+D1030,Hepatitis B,General,Moderate
+D1031,Hepatitis C,General,Moderate
+D1032,Hepatitis C,General,Moderate
+D1033,Hepatitis C,General,Moderate
+D1034,Hepatitis C,General,Moderate
+D1035,Hepatitis C,General,Moderate
+D1036,Hepatitis C,General,Moderate
+D1037,Hepatitis C,General,Moderate
+D1038,Hepatitis C,General,Moderate
+D1039,Hepatitis C,General,Moderate
+D1040,Hepatitis C,General,Moderate
+D1041,Hepatitis D,General,Moderate
+D1042,Hepatitis D,General,Moderate
+D1043,Hepatitis D,General,Moderate
+D1044,Hepatitis D,General,Moderate
+D1045,Hepatitis D,General,Moderate
+D1046,Hepatitis D,General,Moderate
+D1047,Hepatitis D,General,Moderate
+D1048,Hepatitis D,General,Moderate
+D1049,Hepatitis D,General,Moderate
+D1050,Hepatitis D,General,Moderate
+D1051,Hepatitis E,General,Moderate
+D1052,Hepatitis E,General,Moderate
+D1053,Hepatitis E,General,Moderate
+D1054,Hepatitis E,General,Moderate
+D1055,Hepatitis E,General,Moderate
+D1056,Hepatitis E,General,Moderate
+D1057,Hepatitis E,General,Moderate
+D1058,Hepatitis E,General,Moderate
+D1059,Hepatitis E,General,Moderate
+D1060,Hepatitis E,General,Moderate
+D1061,Alcoholic hepatitis,General,Moderate
+D1062,Alcoholic hepatitis,General,Moderate
+D1063,Alcoholic hepatitis,General,Moderate
+D1064,Alcoholic hepatitis,General,Moderate
+D1065,Alcoholic hepatitis,General,Moderate
+D1066,Alcoholic hepatitis,General,Moderate
+D1067,Alcoholic hepatitis,General,Moderate
+D1068,Alcoholic hepatitis,General,Moderate
+D1069,Alcoholic hepatitis,General,Moderate
+D1070,Alcoholic hepatitis,General,Moderate
+D1071,Tuberculosis,General,Moderate
+D1072,Tuberculosis,General,Moderate
+D1073,Tuberculosis,General,Moderate
+D1074,Tuberculosis,General,Moderate
+D1075,Tuberculosis,General,Moderate
+D1076,Tuberculosis,General,Moderate
+D1077,Tuberculosis,General,Moderate
+D1078,Tuberculosis,General,Moderate
+D1079,Tuberculosis,General,Moderate
+D1080,Tuberculosis,General,Moderate
+D1081,Common Cold,General,Moderate
+D1082,Common Cold,General,Moderate
+D1083,Common Cold,General,Moderate
+D1084,Common Cold,General,Moderate
+D1085,Common Cold,General,Moderate
+D1086,Common Cold,General,Moderate
+D1087,Common Cold,General,Moderate
+D1088,Common Cold,General,Moderate
+D1089,Common Cold,General,Moderate
+D1090,Common Cold,General,Moderate
+D1091,Pneumonia,General,Moderate
+D1092,Pneumonia,General,Moderate
+D1093,Pneumonia,General,Moderate
+D1094,Pneumonia,General,Moderate
+D1095,Pneumonia,General,Moderate
+D1096,Pneumonia,General,Moderate
+D1097,Pneumonia,General,Moderate
+D1098,Pneumonia,General,Moderate
+D1099,Pneumonia,General,Moderate
+D1100,Pneumonia,General,Moderate
+D1101,Dimorphic hemmorhoids(piles),General,Moderate
+D1102,Dimorphic hemmorhoids(piles),General,Moderate
+D1103,Dimorphic hemmorhoids(piles),General,Moderate
+D1104,Dimorphic hemmorhoids(piles),General,Moderate
+D1105,Dimorphic hemmorhoids(piles),General,Moderate
+D1106,Dimorphic hemmorhoids(piles),General,Moderate
+D1107,Dimorphic hemmorhoids(piles),General,Moderate
+D1108,Dimorphic hemmorhoids(piles),General,Moderate
+D1109,Dimorphic hemmorhoids(piles),General,Moderate
+D1110,Dimorphic hemmorhoids(piles),General,Moderate
+D1111,Heart attack,General,Moderate
+D1112,Heart attack,General,Moderate
+D1113,Heart attack,General,Moderate
+D1114,Heart attack,General,Moderate
+D1115,Heart attack,General,Moderate
+D1116,Heart attack,General,Moderate
+D1117,Heart attack,General,Moderate
+D1118,Heart attack,General,Moderate
+D1119,Heart attack,General,Moderate
+D1120,Heart attack,General,Moderate
+D1121,Varicose veins,General,Moderate
+D1122,Varicose veins,General,Moderate
+D1123,Varicose veins,General,Moderate
+D1124,Varicose veins,General,Moderate
+D1125,Varicose veins,General,Moderate
+D1126,Varicose veins,General,Moderate
+D1127,Varicose veins,General,Moderate
+D1128,Varicose veins,General,Moderate
+D1129,Varicose veins,General,Moderate
+D1130,Varicose veins,General,Moderate
+D1131,Hypothyroidism,General,Moderate
+D1132,Hypothyroidism,General,Moderate
+D1133,Hypothyroidism,General,Moderate
+D1134,Hypothyroidism,General,Moderate
+D1135,Hypothyroidism,General,Moderate
+D1136,Hypothyroidism,General,Moderate
+D1137,Hypothyroidism,General,Moderate
+D1138,Hypothyroidism,General,Moderate
+D1139,Hypothyroidism,General,Moderate
+D1140,Hypothyroidism,General,Moderate
+D1141,Hyperthyroidism,General,Moderate
+D1142,Hyperthyroidism,General,Moderate
+D1143,Hyperthyroidism,General,Moderate
+D1144,Hyperthyroidism,General,Moderate
+D1145,Hyperthyroidism,General,Moderate
+D1146,Hyperthyroidism,General,Moderate
+D1147,Hyperthyroidism,General,Moderate
+D1148,Hyperthyroidism,General,Moderate
+D1149,Hyperthyroidism,General,Moderate
+D1150,Hyperthyroidism,General,Moderate
+D1151,Hypoglycemia,General,Moderate
+D1152,Hypoglycemia,General,Moderate
+D1153,Hypoglycemia,General,Moderate
+D1154,Hypoglycemia,General,Moderate
+D1155,Hypoglycemia,General,Moderate
+D1156,Hypoglycemia,General,Moderate
+D1157,Hypoglycemia,General,Moderate
+D1158,Hypoglycemia,General,Moderate
+D1159,Hypoglycemia,General,Moderate
+D1160,Hypoglycemia,General,Moderate
+D1161,Osteoarthristis,General,Moderate
+D1162,Osteoarthristis,General,Moderate
+D1163,Osteoarthristis,General,Moderate
+D1164,Osteoarthristis,General,Moderate
+D1165,Osteoarthristis,General,Moderate
+D1166,Osteoarthristis,General,Moderate
+D1167,Osteoarthristis,General,Moderate
+D1168,Osteoarthristis,General,Moderate
+D1169,Osteoarthristis,General,Moderate
+D1170,Osteoarthristis,General,Moderate
+D1171,Arthritis,General,Moderate
+D1172,Arthritis,General,Moderate
+D1173,Arthritis,General,Moderate
+D1174,Arthritis,General,Moderate
+D1175,Arthritis,General,Moderate
+D1176,Arthritis,General,Moderate
+D1177,Arthritis,General,Moderate
+D1178,Arthritis,General,Moderate
+D1179,Arthritis,General,Moderate
+D1180,Arthritis,General,Moderate
+D1181,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1182,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1183,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1184,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1185,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1186,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1187,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1188,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1189,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1190,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1191,Acne,General,Moderate
+D1192,Acne,General,Moderate
+D1193,Acne,General,Moderate
+D1194,Acne,General,Moderate
+D1195,Acne,General,Moderate
+D1196,Acne,General,Moderate
+D1197,Acne,General,Moderate
+D1198,Acne,General,Moderate
+D1199,Acne,General,Moderate
+D1200,Acne,General,Moderate
+D1201,Urinary tract infection,General,Moderate
+D1202,Urinary tract infection,General,Moderate
+D1203,Urinary tract infection,General,Moderate
+D1204,Urinary tract infection,General,Moderate
+D1205,Urinary tract infection,General,Moderate
+D1206,Urinary tract infection,General,Moderate
+D1207,Urinary tract infection,General,Moderate
+D1208,Urinary tract infection,General,Moderate
+D1209,Urinary tract infection,General,Moderate
+D1210,Urinary tract infection,General,Moderate
+D1211,Psoriasis,General,Moderate
+D1212,Psoriasis,General,Moderate
+D1213,Psoriasis,General,Moderate
+D1214,Psoriasis,General,Moderate
+D1215,Psoriasis,General,Moderate
+D1216,Psoriasis,General,Moderate
+D1217,Psoriasis,General,Moderate
+D1218,Psoriasis,General,Moderate
+D1219,Psoriasis,General,Moderate
+D1220,Psoriasis,General,Moderate
+D1221,Impetigo,General,Moderate
+D1222,Impetigo,General,Moderate
+D1223,Impetigo,General,Moderate
+D1224,Impetigo,General,Moderate
+D1225,Impetigo,General,Moderate
+D1226,Impetigo,General,Moderate
+D1227,Impetigo,General,Moderate
+D1228,Impetigo,General,Moderate
+D1229,Impetigo,General,Moderate
+D1230,Impetigo,General,Moderate
+D1231,Fungal infection,General,Moderate
+D1232,Fungal infection,General,Moderate
+D1233,Fungal infection,General,Moderate
+D1234,Fungal infection,General,Moderate
+D1235,Fungal infection,General,Moderate
+D1236,Fungal infection,General,Moderate
+D1237,Fungal infection,General,Moderate
+D1238,Fungal infection,General,Moderate
+D1239,Fungal infection,General,Moderate
+D1240,Fungal infection,General,Moderate
+D1241,Allergy,General,Moderate
+D1242,Allergy,General,Moderate
+D1243,Allergy,General,Moderate
+D1244,Allergy,General,Moderate
+D1245,Allergy,General,Moderate
+D1246,Allergy,General,Moderate
+D1247,Allergy,General,Moderate
+D1248,Allergy,General,Moderate
+D1249,Allergy,General,Moderate
+D1250,Allergy,General,Moderate
+D1251,GERD,General,Moderate
+D1252,GERD,General,Moderate
+D1253,GERD,General,Moderate
+D1254,GERD,General,Moderate
+D1255,GERD,General,Moderate
+D1256,GERD,General,Moderate
+D1257,GERD,General,Moderate
+D1258,GERD,General,Moderate
+D1259,GERD,General,Moderate
+D1260,GERD,General,Moderate
+D1261,Chronic cholestasis,General,Moderate
+D1262,Chronic cholestasis,General,Moderate
+D1263,Chronic cholestasis,General,Moderate
+D1264,Chronic cholestasis,General,Moderate
+D1265,Chronic cholestasis,General,Moderate
+D1266,Chronic cholestasis,General,Moderate
+D1267,Chronic cholestasis,General,Moderate
+D1268,Chronic cholestasis,General,Moderate
+D1269,Chronic cholestasis,General,Moderate
+D1270,Chronic cholestasis,General,Moderate
+D1271,Drug Reaction,General,Moderate
+D1272,Drug Reaction,General,Moderate
+D1273,Drug Reaction,General,Moderate
+D1274,Drug Reaction,General,Moderate
+D1275,Drug Reaction,General,Moderate
+D1276,Drug Reaction,General,Moderate
+D1277,Drug Reaction,General,Moderate
+D1278,Drug Reaction,General,Moderate
+D1279,Drug Reaction,General,Moderate
+D1280,Drug Reaction,General,Moderate
+D1281,Peptic ulcer diseae,General,Moderate
+D1282,Peptic ulcer diseae,General,Moderate
+D1283,Peptic ulcer diseae,General,Moderate
+D1284,Peptic ulcer diseae,General,Moderate
+D1285,Peptic ulcer diseae,General,Moderate
+D1286,Peptic ulcer diseae,General,Moderate
+D1287,Peptic ulcer diseae,General,Moderate
+D1288,Peptic ulcer diseae,General,Moderate
+D1289,Peptic ulcer diseae,General,Moderate
+D1290,Peptic ulcer diseae,General,Moderate
+D1291,AIDS,General,Moderate
+D1292,AIDS,General,Moderate
+D1293,AIDS,General,Moderate
+D1294,AIDS,General,Moderate
+D1295,AIDS,General,Moderate
+D1296,AIDS,General,Moderate
+D1297,AIDS,General,Moderate
+D1298,AIDS,General,Moderate
+D1299,AIDS,General,Moderate
+D1300,AIDS,General,Moderate
+D1301,Diabetes,General,Moderate
+D1302,Diabetes,General,Moderate
+D1303,Diabetes,General,Moderate
+D1304,Diabetes,General,Moderate
+D1305,Diabetes,General,Moderate
+D1306,Diabetes,General,Moderate
+D1307,Diabetes,General,Moderate
+D1308,Diabetes,General,Moderate
+D1309,Diabetes,General,Moderate
+D1310,Diabetes,General,Moderate
+D1311,Gastroenteritis,General,Moderate
+D1312,Gastroenteritis,General,Moderate
+D1313,Gastroenteritis,General,Moderate
+D1314,Gastroenteritis,General,Moderate
+D1315,Gastroenteritis,General,Moderate
+D1316,Gastroenteritis,General,Moderate
+D1317,Gastroenteritis,General,Moderate
+D1318,Gastroenteritis,General,Moderate
+D1319,Gastroenteritis,General,Moderate
+D1320,Gastroenteritis,General,Moderate
+D1321,Bronchial Asthma,General,Moderate
+D1322,Bronchial Asthma,General,Moderate
+D1323,Bronchial Asthma,General,Moderate
+D1324,Bronchial Asthma,General,Moderate
+D1325,Bronchial Asthma,General,Moderate
+D1326,Bronchial Asthma,General,Moderate
+D1327,Bronchial Asthma,General,Moderate
+D1328,Bronchial Asthma,General,Moderate
+D1329,Bronchial Asthma,General,Moderate
+D1330,Bronchial Asthma,General,Moderate
+D1331,Hypertension,General,Moderate
+D1332,Hypertension,General,Moderate
+D1333,Hypertension,General,Moderate
+D1334,Hypertension,General,Moderate
+D1335,Hypertension,General,Moderate
+D1336,Hypertension,General,Moderate
+D1337,Hypertension,General,Moderate
+D1338,Hypertension,General,Moderate
+D1339,Hypertension,General,Moderate
+D1340,Hypertension,General,Moderate
+D1341,Migraine,General,Moderate
+D1342,Migraine,General,Moderate
+D1343,Migraine,General,Moderate
+D1344,Migraine,General,Moderate
+D1345,Migraine,General,Moderate
+D1346,Migraine,General,Moderate
+D1347,Migraine,General,Moderate
+D1348,Migraine,General,Moderate
+D1349,Migraine,General,Moderate
+D1350,Migraine,General,Moderate
+D1351,Cervical spondylosis,General,Moderate
+D1352,Cervical spondylosis,General,Moderate
+D1353,Cervical spondylosis,General,Moderate
+D1354,Cervical spondylosis,General,Moderate
+D1355,Cervical spondylosis,General,Moderate
+D1356,Cervical spondylosis,General,Moderate
+D1357,Cervical spondylosis,General,Moderate
+D1358,Cervical spondylosis,General,Moderate
+D1359,Cervical spondylosis,General,Moderate
+D1360,Cervical spondylosis,General,Moderate
+D1361,Paralysis (brain hemorrhage),General,Moderate
+D1362,Paralysis (brain hemorrhage),General,Moderate
+D1363,Paralysis (brain hemorrhage),General,Moderate
+D1364,Paralysis (brain hemorrhage),General,Moderate
+D1365,Paralysis (brain hemorrhage),General,Moderate
+D1366,Paralysis (brain hemorrhage),General,Moderate
+D1367,Paralysis (brain hemorrhage),General,Moderate
+D1368,Paralysis (brain hemorrhage),General,Moderate
+D1369,Paralysis (brain hemorrhage),General,Moderate
+D1370,Paralysis (brain hemorrhage),General,Moderate
+D1371,Jaundice,General,Moderate
+D1372,Jaundice,General,Moderate
+D1373,Jaundice,General,Moderate
+D1374,Jaundice,General,Moderate
+D1375,Jaundice,General,Moderate
+D1376,Jaundice,General,Moderate
+D1377,Jaundice,General,Moderate
+D1378,Jaundice,General,Moderate
+D1379,Jaundice,General,Moderate
+D1380,Jaundice,General,Moderate
+D1381,Malaria,General,Moderate
+D1382,Malaria,General,Moderate
+D1383,Malaria,General,Moderate
+D1384,Malaria,General,Moderate
+D1385,Malaria,General,Moderate
+D1386,Malaria,General,Moderate
+D1387,Malaria,General,Moderate
+D1388,Malaria,General,Moderate
+D1389,Malaria,General,Moderate
+D1390,Malaria,General,Moderate
+D1391,Chicken pox,General,Moderate
+D1392,Chicken pox,General,Moderate
+D1393,Chicken pox,General,Moderate
+D1394,Chicken pox,General,Moderate
+D1395,Chicken pox,General,Moderate
+D1396,Chicken pox,General,Moderate
+D1397,Chicken pox,General,Moderate
+D1398,Chicken pox,General,Moderate
+D1399,Chicken pox,General,Moderate
+D1400,Chicken pox,General,Moderate
+D1401,Dengue,General,Moderate
+D1402,Dengue,General,Moderate
+D1403,Dengue,General,Moderate
+D1404,Dengue,General,Moderate
+D1405,Dengue,General,Moderate
+D1406,Dengue,General,Moderate
+D1407,Dengue,General,Moderate
+D1408,Dengue,General,Moderate
+D1409,Dengue,General,Moderate
+D1410,Dengue,General,Moderate
+D1411,Typhoid,General,Moderate
+D1412,Typhoid,General,Moderate
+D1413,Typhoid,General,Moderate
+D1414,Typhoid,General,Moderate
+D1415,Typhoid,General,Moderate
+D1416,Typhoid,General,Moderate
+D1417,Typhoid,General,Moderate
+D1418,Typhoid,General,Moderate
+D1419,Typhoid,General,Moderate
+D1420,Typhoid,General,Moderate
+D1421,hepatitis A,General,Moderate
+D1422,hepatitis A,General,Moderate
+D1423,hepatitis A,General,Moderate
+D1424,hepatitis A,General,Moderate
+D1425,hepatitis A,General,Moderate
+D1426,hepatitis A,General,Moderate
+D1427,hepatitis A,General,Moderate
+D1428,hepatitis A,General,Moderate
+D1429,hepatitis A,General,Moderate
+D1430,hepatitis A,General,Moderate
+D1431,Hepatitis B,General,Moderate
+D1432,Hepatitis B,General,Moderate
+D1433,Hepatitis B,General,Moderate
+D1434,Hepatitis B,General,Moderate
+D1435,Hepatitis B,General,Moderate
+D1436,Hepatitis B,General,Moderate
+D1437,Hepatitis B,General,Moderate
+D1438,Hepatitis B,General,Moderate
+D1439,Hepatitis B,General,Moderate
+D1440,Hepatitis B,General,Moderate
+D1441,Hepatitis C,General,Moderate
+D1442,Hepatitis C,General,Moderate
+D1443,Hepatitis C,General,Moderate
+D1444,Hepatitis C,General,Moderate
+D1445,Hepatitis C,General,Moderate
+D1446,Hepatitis C,General,Moderate
+D1447,Hepatitis C,General,Moderate
+D1448,Hepatitis C,General,Moderate
+D1449,Hepatitis C,General,Moderate
+D1450,Hepatitis C,General,Moderate
+D1451,Hepatitis D,General,Moderate
+D1452,Hepatitis D,General,Moderate
+D1453,Hepatitis D,General,Moderate
+D1454,Hepatitis D,General,Moderate
+D1455,Hepatitis D,General,Moderate
+D1456,Hepatitis D,General,Moderate
+D1457,Hepatitis D,General,Moderate
+D1458,Hepatitis D,General,Moderate
+D1459,Hepatitis D,General,Moderate
+D1460,Hepatitis D,General,Moderate
+D1461,Hepatitis E,General,Moderate
+D1462,Hepatitis E,General,Moderate
+D1463,Hepatitis E,General,Moderate
+D1464,Hepatitis E,General,Moderate
+D1465,Hepatitis E,General,Moderate
+D1466,Hepatitis E,General,Moderate
+D1467,Hepatitis E,General,Moderate
+D1468,Hepatitis E,General,Moderate
+D1469,Hepatitis E,General,Moderate
+D1470,Hepatitis E,General,Moderate
+D1471,Alcoholic hepatitis,General,Moderate
+D1472,Alcoholic hepatitis,General,Moderate
+D1473,Alcoholic hepatitis,General,Moderate
+D1474,Alcoholic hepatitis,General,Moderate
+D1475,Alcoholic hepatitis,General,Moderate
+D1476,Alcoholic hepatitis,General,Moderate
+D1477,Alcoholic hepatitis,General,Moderate
+D1478,Alcoholic hepatitis,General,Moderate
+D1479,Alcoholic hepatitis,General,Moderate
+D1480,Alcoholic hepatitis,General,Moderate
+D1481,Tuberculosis,General,Moderate
+D1482,Tuberculosis,General,Moderate
+D1483,Tuberculosis,General,Moderate
+D1484,Tuberculosis,General,Moderate
+D1485,Tuberculosis,General,Moderate
+D1486,Tuberculosis,General,Moderate
+D1487,Tuberculosis,General,Moderate
+D1488,Tuberculosis,General,Moderate
+D1489,Tuberculosis,General,Moderate
+D1490,Tuberculosis,General,Moderate
+D1491,Common Cold,General,Moderate
+D1492,Common Cold,General,Moderate
+D1493,Common Cold,General,Moderate
+D1494,Common Cold,General,Moderate
+D1495,Common Cold,General,Moderate
+D1496,Common Cold,General,Moderate
+D1497,Common Cold,General,Moderate
+D1498,Common Cold,General,Moderate
+D1499,Common Cold,General,Moderate
+D1500,Common Cold,General,Moderate
+D1501,Pneumonia,General,Moderate
+D1502,Pneumonia,General,Moderate
+D1503,Pneumonia,General,Moderate
+D1504,Pneumonia,General,Moderate
+D1505,Pneumonia,General,Moderate
+D1506,Pneumonia,General,Moderate
+D1507,Pneumonia,General,Moderate
+D1508,Pneumonia,General,Moderate
+D1509,Pneumonia,General,Moderate
+D1510,Pneumonia,General,Moderate
+D1511,Dimorphic hemmorhoids(piles),General,Moderate
+D1512,Dimorphic hemmorhoids(piles),General,Moderate
+D1513,Dimorphic hemmorhoids(piles),General,Moderate
+D1514,Dimorphic hemmorhoids(piles),General,Moderate
+D1515,Dimorphic hemmorhoids(piles),General,Moderate
+D1516,Dimorphic hemmorhoids(piles),General,Moderate
+D1517,Dimorphic hemmorhoids(piles),General,Moderate
+D1518,Dimorphic hemmorhoids(piles),General,Moderate
+D1519,Dimorphic hemmorhoids(piles),General,Moderate
+D1520,Dimorphic hemmorhoids(piles),General,Moderate
+D1521,Heart attack,General,Moderate
+D1522,Heart attack,General,Moderate
+D1523,Heart attack,General,Moderate
+D1524,Heart attack,General,Moderate
+D1525,Heart attack,General,Moderate
+D1526,Heart attack,General,Moderate
+D1527,Heart attack,General,Moderate
+D1528,Heart attack,General,Moderate
+D1529,Heart attack,General,Moderate
+D1530,Heart attack,General,Moderate
+D1531,Varicose veins,General,Moderate
+D1532,Varicose veins,General,Moderate
+D1533,Varicose veins,General,Moderate
+D1534,Varicose veins,General,Moderate
+D1535,Varicose veins,General,Moderate
+D1536,Varicose veins,General,Moderate
+D1537,Varicose veins,General,Moderate
+D1538,Varicose veins,General,Moderate
+D1539,Varicose veins,General,Moderate
+D1540,Varicose veins,General,Moderate
+D1541,Hypothyroidism,General,Moderate
+D1542,Hypothyroidism,General,Moderate
+D1543,Hypothyroidism,General,Moderate
+D1544,Hypothyroidism,General,Moderate
+D1545,Hypothyroidism,General,Moderate
+D1546,Hypothyroidism,General,Moderate
+D1547,Hypothyroidism,General,Moderate
+D1548,Hypothyroidism,General,Moderate
+D1549,Hypothyroidism,General,Moderate
+D1550,Hypothyroidism,General,Moderate
+D1551,Hyperthyroidism,General,Moderate
+D1552,Hyperthyroidism,General,Moderate
+D1553,Hyperthyroidism,General,Moderate
+D1554,Hyperthyroidism,General,Moderate
+D1555,Hyperthyroidism,General,Moderate
+D1556,Hyperthyroidism,General,Moderate
+D1557,Hyperthyroidism,General,Moderate
+D1558,Hyperthyroidism,General,Moderate
+D1559,Hyperthyroidism,General,Moderate
+D1560,Hyperthyroidism,General,Moderate
+D1561,Hypoglycemia,General,Moderate
+D1562,Hypoglycemia,General,Moderate
+D1563,Hypoglycemia,General,Moderate
+D1564,Hypoglycemia,General,Moderate
+D1565,Hypoglycemia,General,Moderate
+D1566,Hypoglycemia,General,Moderate
+D1567,Hypoglycemia,General,Moderate
+D1568,Hypoglycemia,General,Moderate
+D1569,Hypoglycemia,General,Moderate
+D1570,Hypoglycemia,General,Moderate
+D1571,Osteoarthristis,General,Moderate
+D1572,Osteoarthristis,General,Moderate
+D1573,Osteoarthristis,General,Moderate
+D1574,Osteoarthristis,General,Moderate
+D1575,Osteoarthristis,General,Moderate
+D1576,Osteoarthristis,General,Moderate
+D1577,Osteoarthristis,General,Moderate
+D1578,Osteoarthristis,General,Moderate
+D1579,Osteoarthristis,General,Moderate
+D1580,Osteoarthristis,General,Moderate
+D1581,Arthritis,General,Moderate
+D1582,Arthritis,General,Moderate
+D1583,Arthritis,General,Moderate
+D1584,Arthritis,General,Moderate
+D1585,Arthritis,General,Moderate
+D1586,Arthritis,General,Moderate
+D1587,Arthritis,General,Moderate
+D1588,Arthritis,General,Moderate
+D1589,Arthritis,General,Moderate
+D1590,Arthritis,General,Moderate
+D1591,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1592,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1593,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1594,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1595,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1596,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1597,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1598,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1599,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1600,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D1601,Acne,General,Moderate
+D1602,Acne,General,Moderate
+D1603,Acne,General,Moderate
+D1604,Acne,General,Moderate
+D1605,Acne,General,Moderate
+D1606,Acne,General,Moderate
+D1607,Acne,General,Moderate
+D1608,Acne,General,Moderate
+D1609,Acne,General,Moderate
+D1610,Acne,General,Moderate
+D1611,Urinary tract infection,General,Moderate
+D1612,Urinary tract infection,General,Moderate
+D1613,Urinary tract infection,General,Moderate
+D1614,Urinary tract infection,General,Moderate
+D1615,Urinary tract infection,General,Moderate
+D1616,Urinary tract infection,General,Moderate
+D1617,Urinary tract infection,General,Moderate
+D1618,Urinary tract infection,General,Moderate
+D1619,Urinary tract infection,General,Moderate
+D1620,Urinary tract infection,General,Moderate
+D1621,Psoriasis,General,Moderate
+D1622,Psoriasis,General,Moderate
+D1623,Psoriasis,General,Moderate
+D1624,Psoriasis,General,Moderate
+D1625,Psoriasis,General,Moderate
+D1626,Psoriasis,General,Moderate
+D1627,Psoriasis,General,Moderate
+D1628,Psoriasis,General,Moderate
+D1629,Psoriasis,General,Moderate
+D1630,Psoriasis,General,Moderate
+D1631,Impetigo,General,Moderate
+D1632,Impetigo,General,Moderate
+D1633,Impetigo,General,Moderate
+D1634,Impetigo,General,Moderate
+D1635,Impetigo,General,Moderate
+D1636,Impetigo,General,Moderate
+D1637,Impetigo,General,Moderate
+D1638,Impetigo,General,Moderate
+D1639,Impetigo,General,Moderate
+D1640,Impetigo,General,Moderate
+D1641,Fungal infection,General,Moderate
+D1642,Fungal infection,General,Moderate
+D1643,Fungal infection,General,Moderate
+D1644,Fungal infection,General,Moderate
+D1645,Fungal infection,General,Moderate
+D1646,Fungal infection,General,Moderate
+D1647,Fungal infection,General,Moderate
+D1648,Fungal infection,General,Moderate
+D1649,Fungal infection,General,Moderate
+D1650,Fungal infection,General,Moderate
+D1651,Allergy,General,Moderate
+D1652,Allergy,General,Moderate
+D1653,Allergy,General,Moderate
+D1654,Allergy,General,Moderate
+D1655,Allergy,General,Moderate
+D1656,Allergy,General,Moderate
+D1657,Allergy,General,Moderate
+D1658,Allergy,General,Moderate
+D1659,Allergy,General,Moderate
+D1660,Allergy,General,Moderate
+D1661,GERD,General,Moderate
+D1662,GERD,General,Moderate
+D1663,GERD,General,Moderate
+D1664,GERD,General,Moderate
+D1665,GERD,General,Moderate
+D1666,GERD,General,Moderate
+D1667,GERD,General,Moderate
+D1668,GERD,General,Moderate
+D1669,GERD,General,Moderate
+D1670,GERD,General,Moderate
+D1671,Chronic cholestasis,General,Moderate
+D1672,Chronic cholestasis,General,Moderate
+D1673,Chronic cholestasis,General,Moderate
+D1674,Chronic cholestasis,General,Moderate
+D1675,Chronic cholestasis,General,Moderate
+D1676,Chronic cholestasis,General,Moderate
+D1677,Chronic cholestasis,General,Moderate
+D1678,Chronic cholestasis,General,Moderate
+D1679,Chronic cholestasis,General,Moderate
+D1680,Chronic cholestasis,General,Moderate
+D1681,Drug Reaction,General,Moderate
+D1682,Drug Reaction,General,Moderate
+D1683,Drug Reaction,General,Moderate
+D1684,Drug Reaction,General,Moderate
+D1685,Drug Reaction,General,Moderate
+D1686,Drug Reaction,General,Moderate
+D1687,Drug Reaction,General,Moderate
+D1688,Drug Reaction,General,Moderate
+D1689,Drug Reaction,General,Moderate
+D1690,Drug Reaction,General,Moderate
+D1691,Peptic ulcer diseae,General,Moderate
+D1692,Peptic ulcer diseae,General,Moderate
+D1693,Peptic ulcer diseae,General,Moderate
+D1694,Peptic ulcer diseae,General,Moderate
+D1695,Peptic ulcer diseae,General,Moderate
+D1696,Peptic ulcer diseae,General,Moderate
+D1697,Peptic ulcer diseae,General,Moderate
+D1698,Peptic ulcer diseae,General,Moderate
+D1699,Peptic ulcer diseae,General,Moderate
+D1700,Peptic ulcer diseae,General,Moderate
+D1701,AIDS,General,Moderate
+D1702,AIDS,General,Moderate
+D1703,AIDS,General,Moderate
+D1704,AIDS,General,Moderate
+D1705,AIDS,General,Moderate
+D1706,AIDS,General,Moderate
+D1707,AIDS,General,Moderate
+D1708,AIDS,General,Moderate
+D1709,AIDS,General,Moderate
+D1710,AIDS,General,Moderate
+D1711,Diabetes,General,Moderate
+D1712,Diabetes,General,Moderate
+D1713,Diabetes,General,Moderate
+D1714,Diabetes,General,Moderate
+D1715,Diabetes,General,Moderate
+D1716,Diabetes,General,Moderate
+D1717,Diabetes,General,Moderate
+D1718,Diabetes,General,Moderate
+D1719,Diabetes,General,Moderate
+D1720,Diabetes,General,Moderate
+D1721,Gastroenteritis,General,Moderate
+D1722,Gastroenteritis,General,Moderate
+D1723,Gastroenteritis,General,Moderate
+D1724,Gastroenteritis,General,Moderate
+D1725,Gastroenteritis,General,Moderate
+D1726,Gastroenteritis,General,Moderate
+D1727,Gastroenteritis,General,Moderate
+D1728,Gastroenteritis,General,Moderate
+D1729,Gastroenteritis,General,Moderate
+D1730,Gastroenteritis,General,Moderate
+D1731,Bronchial Asthma,General,Moderate
+D1732,Bronchial Asthma,General,Moderate
+D1733,Bronchial Asthma,General,Moderate
+D1734,Bronchial Asthma,General,Moderate
+D1735,Bronchial Asthma,General,Moderate
+D1736,Bronchial Asthma,General,Moderate
+D1737,Bronchial Asthma,General,Moderate
+D1738,Bronchial Asthma,General,Moderate
+D1739,Bronchial Asthma,General,Moderate
+D1740,Bronchial Asthma,General,Moderate
+D1741,Hypertension,General,Moderate
+D1742,Hypertension,General,Moderate
+D1743,Hypertension,General,Moderate
+D1744,Hypertension,General,Moderate
+D1745,Hypertension,General,Moderate
+D1746,Hypertension,General,Moderate
+D1747,Hypertension,General,Moderate
+D1748,Hypertension,General,Moderate
+D1749,Hypertension,General,Moderate
+D1750,Hypertension,General,Moderate
+D1751,Migraine,General,Moderate
+D1752,Migraine,General,Moderate
+D1753,Migraine,General,Moderate
+D1754,Migraine,General,Moderate
+D1755,Migraine,General,Moderate
+D1756,Migraine,General,Moderate
+D1757,Migraine,General,Moderate
+D1758,Migraine,General,Moderate
+D1759,Migraine,General,Moderate
+D1760,Migraine,General,Moderate
+D1761,Cervical spondylosis,General,Moderate
+D1762,Cervical spondylosis,General,Moderate
+D1763,Cervical spondylosis,General,Moderate
+D1764,Cervical spondylosis,General,Moderate
+D1765,Cervical spondylosis,General,Moderate
+D1766,Cervical spondylosis,General,Moderate
+D1767,Cervical spondylosis,General,Moderate
+D1768,Cervical spondylosis,General,Moderate
+D1769,Cervical spondylosis,General,Moderate
+D1770,Cervical spondylosis,General,Moderate
+D1771,Paralysis (brain hemorrhage),General,Moderate
+D1772,Paralysis (brain hemorrhage),General,Moderate
+D1773,Paralysis (brain hemorrhage),General,Moderate
+D1774,Paralysis (brain hemorrhage),General,Moderate
+D1775,Paralysis (brain hemorrhage),General,Moderate
+D1776,Paralysis (brain hemorrhage),General,Moderate
+D1777,Paralysis (brain hemorrhage),General,Moderate
+D1778,Paralysis (brain hemorrhage),General,Moderate
+D1779,Paralysis (brain hemorrhage),General,Moderate
+D1780,Paralysis (brain hemorrhage),General,Moderate
+D1781,Jaundice,General,Moderate
+D1782,Jaundice,General,Moderate
+D1783,Jaundice,General,Moderate
+D1784,Jaundice,General,Moderate
+D1785,Jaundice,General,Moderate
+D1786,Jaundice,General,Moderate
+D1787,Jaundice,General,Moderate
+D1788,Jaundice,General,Moderate
+D1789,Jaundice,General,Moderate
+D1790,Jaundice,General,Moderate
+D1791,Malaria,General,Moderate
+D1792,Malaria,General,Moderate
+D1793,Malaria,General,Moderate
+D1794,Malaria,General,Moderate
+D1795,Malaria,General,Moderate
+D1796,Malaria,General,Moderate
+D1797,Malaria,General,Moderate
+D1798,Malaria,General,Moderate
+D1799,Malaria,General,Moderate
+D1800,Malaria,General,Moderate
+D1801,Chicken pox,General,Moderate
+D1802,Chicken pox,General,Moderate
+D1803,Chicken pox,General,Moderate
+D1804,Chicken pox,General,Moderate
+D1805,Chicken pox,General,Moderate
+D1806,Chicken pox,General,Moderate
+D1807,Chicken pox,General,Moderate
+D1808,Chicken pox,General,Moderate
+D1809,Chicken pox,General,Moderate
+D1810,Chicken pox,General,Moderate
+D1811,Dengue,General,Moderate
+D1812,Dengue,General,Moderate
+D1813,Dengue,General,Moderate
+D1814,Dengue,General,Moderate
+D1815,Dengue,General,Moderate
+D1816,Dengue,General,Moderate
+D1817,Dengue,General,Moderate
+D1818,Dengue,General,Moderate
+D1819,Dengue,General,Moderate
+D1820,Dengue,General,Moderate
+D1821,Typhoid,General,Moderate
+D1822,Typhoid,General,Moderate
+D1823,Typhoid,General,Moderate
+D1824,Typhoid,General,Moderate
+D1825,Typhoid,General,Moderate
+D1826,Typhoid,General,Moderate
+D1827,Typhoid,General,Moderate
+D1828,Typhoid,General,Moderate
+D1829,Typhoid,General,Moderate
+D1830,Typhoid,General,Moderate
+D1831,hepatitis A,General,Moderate
+D1832,hepatitis A,General,Moderate
+D1833,hepatitis A,General,Moderate
+D1834,hepatitis A,General,Moderate
+D1835,hepatitis A,General,Moderate
+D1836,hepatitis A,General,Moderate
+D1837,hepatitis A,General,Moderate
+D1838,hepatitis A,General,Moderate
+D1839,hepatitis A,General,Moderate
+D1840,hepatitis A,General,Moderate
+D1841,Hepatitis B,General,Moderate
+D1842,Hepatitis B,General,Moderate
+D1843,Hepatitis B,General,Moderate
+D1844,Hepatitis B,General,Moderate
+D1845,Hepatitis B,General,Moderate
+D1846,Hepatitis B,General,Moderate
+D1847,Hepatitis B,General,Moderate
+D1848,Hepatitis B,General,Moderate
+D1849,Hepatitis B,General,Moderate
+D1850,Hepatitis B,General,Moderate
+D1851,Hepatitis C,General,Moderate
+D1852,Hepatitis C,General,Moderate
+D1853,Hepatitis C,General,Moderate
+D1854,Hepatitis C,General,Moderate
+D1855,Hepatitis C,General,Moderate
+D1856,Hepatitis C,General,Moderate
+D1857,Hepatitis C,General,Moderate
+D1858,Hepatitis C,General,Moderate
+D1859,Hepatitis C,General,Moderate
+D1860,Hepatitis C,General,Moderate
+D1861,Hepatitis D,General,Moderate
+D1862,Hepatitis D,General,Moderate
+D1863,Hepatitis D,General,Moderate
+D1864,Hepatitis D,General,Moderate
+D1865,Hepatitis D,General,Moderate
+D1866,Hepatitis D,General,Moderate
+D1867,Hepatitis D,General,Moderate
+D1868,Hepatitis D,General,Moderate
+D1869,Hepatitis D,General,Moderate
+D1870,Hepatitis D,General,Moderate
+D1871,Hepatitis E,General,Moderate
+D1872,Hepatitis E,General,Moderate
+D1873,Hepatitis E,General,Moderate
+D1874,Hepatitis E,General,Moderate
+D1875,Hepatitis E,General,Moderate
+D1876,Hepatitis E,General,Moderate
+D1877,Hepatitis E,General,Moderate
+D1878,Hepatitis E,General,Moderate
+D1879,Hepatitis E,General,Moderate
+D1880,Hepatitis E,General,Moderate
+D1881,Alcoholic hepatitis,General,Moderate
+D1882,Alcoholic hepatitis,General,Moderate
+D1883,Alcoholic hepatitis,General,Moderate
+D1884,Alcoholic hepatitis,General,Moderate
+D1885,Alcoholic hepatitis,General,Moderate
+D1886,Alcoholic hepatitis,General,Moderate
+D1887,Alcoholic hepatitis,General,Moderate
+D1888,Alcoholic hepatitis,General,Moderate
+D1889,Alcoholic hepatitis,General,Moderate
+D1890,Alcoholic hepatitis,General,Moderate
+D1891,Tuberculosis,General,Moderate
+D1892,Tuberculosis,General,Moderate
+D1893,Tuberculosis,General,Moderate
+D1894,Tuberculosis,General,Moderate
+D1895,Tuberculosis,General,Moderate
+D1896,Tuberculosis,General,Moderate
+D1897,Tuberculosis,General,Moderate
+D1898,Tuberculosis,General,Moderate
+D1899,Tuberculosis,General,Moderate
+D1900,Tuberculosis,General,Moderate
+D1901,Common Cold,General,Moderate
+D1902,Common Cold,General,Moderate
+D1903,Common Cold,General,Moderate
+D1904,Common Cold,General,Moderate
+D1905,Common Cold,General,Moderate
+D1906,Common Cold,General,Moderate
+D1907,Common Cold,General,Moderate
+D1908,Common Cold,General,Moderate
+D1909,Common Cold,General,Moderate
+D1910,Common Cold,General,Moderate
+D1911,Pneumonia,General,Moderate
+D1912,Pneumonia,General,Moderate
+D1913,Pneumonia,General,Moderate
+D1914,Pneumonia,General,Moderate
+D1915,Pneumonia,General,Moderate
+D1916,Pneumonia,General,Moderate
+D1917,Pneumonia,General,Moderate
+D1918,Pneumonia,General,Moderate
+D1919,Pneumonia,General,Moderate
+D1920,Pneumonia,General,Moderate
+D1921,Dimorphic hemmorhoids(piles),General,Moderate
+D1922,Dimorphic hemmorhoids(piles),General,Moderate
+D1923,Dimorphic hemmorhoids(piles),General,Moderate
+D1924,Dimorphic hemmorhoids(piles),General,Moderate
+D1925,Dimorphic hemmorhoids(piles),General,Moderate
+D1926,Dimorphic hemmorhoids(piles),General,Moderate
+D1927,Dimorphic hemmorhoids(piles),General,Moderate
+D1928,Dimorphic hemmorhoids(piles),General,Moderate
+D1929,Dimorphic hemmorhoids(piles),General,Moderate
+D1930,Dimorphic hemmorhoids(piles),General,Moderate
+D1931,Heart attack,General,Moderate
+D1932,Heart attack,General,Moderate
+D1933,Heart attack,General,Moderate
+D1934,Heart attack,General,Moderate
+D1935,Heart attack,General,Moderate
+D1936,Heart attack,General,Moderate
+D1937,Heart attack,General,Moderate
+D1938,Heart attack,General,Moderate
+D1939,Heart attack,General,Moderate
+D1940,Heart attack,General,Moderate
+D1941,Varicose veins,General,Moderate
+D1942,Varicose veins,General,Moderate
+D1943,Varicose veins,General,Moderate
+D1944,Varicose veins,General,Moderate
+D1945,Varicose veins,General,Moderate
+D1946,Varicose veins,General,Moderate
+D1947,Varicose veins,General,Moderate
+D1948,Varicose veins,General,Moderate
+D1949,Varicose veins,General,Moderate
+D1950,Varicose veins,General,Moderate
+D1951,Hypothyroidism,General,Moderate
+D1952,Hypothyroidism,General,Moderate
+D1953,Hypothyroidism,General,Moderate
+D1954,Hypothyroidism,General,Moderate
+D1955,Hypothyroidism,General,Moderate
+D1956,Hypothyroidism,General,Moderate
+D1957,Hypothyroidism,General,Moderate
+D1958,Hypothyroidism,General,Moderate
+D1959,Hypothyroidism,General,Moderate
+D1960,Hypothyroidism,General,Moderate
+D1961,Hyperthyroidism,General,Moderate
+D1962,Hyperthyroidism,General,Moderate
+D1963,Hyperthyroidism,General,Moderate
+D1964,Hyperthyroidism,General,Moderate
+D1965,Hyperthyroidism,General,Moderate
+D1966,Hyperthyroidism,General,Moderate
+D1967,Hyperthyroidism,General,Moderate
+D1968,Hyperthyroidism,General,Moderate
+D1969,Hyperthyroidism,General,Moderate
+D1970,Hyperthyroidism,General,Moderate
+D1971,Hypoglycemia,General,Moderate
+D1972,Hypoglycemia,General,Moderate
+D1973,Hypoglycemia,General,Moderate
+D1974,Hypoglycemia,General,Moderate
+D1975,Hypoglycemia,General,Moderate
+D1976,Hypoglycemia,General,Moderate
+D1977,Hypoglycemia,General,Moderate
+D1978,Hypoglycemia,General,Moderate
+D1979,Hypoglycemia,General,Moderate
+D1980,Hypoglycemia,General,Moderate
+D1981,Osteoarthristis,General,Moderate
+D1982,Osteoarthristis,General,Moderate
+D1983,Osteoarthristis,General,Moderate
+D1984,Osteoarthristis,General,Moderate
+D1985,Osteoarthristis,General,Moderate
+D1986,Osteoarthristis,General,Moderate
+D1987,Osteoarthristis,General,Moderate
+D1988,Osteoarthristis,General,Moderate
+D1989,Osteoarthristis,General,Moderate
+D1990,Osteoarthristis,General,Moderate
+D1991,Arthritis,General,Moderate
+D1992,Arthritis,General,Moderate
+D1993,Arthritis,General,Moderate
+D1994,Arthritis,General,Moderate
+D1995,Arthritis,General,Moderate
+D1996,Arthritis,General,Moderate
+D1997,Arthritis,General,Moderate
+D1998,Arthritis,General,Moderate
+D1999,Arthritis,General,Moderate
+D2000,Arthritis,General,Moderate
+D2001,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2002,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2003,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2004,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2005,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2006,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2007,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2008,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2009,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2010,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2011,Acne,General,Moderate
+D2012,Acne,General,Moderate
+D2013,Acne,General,Moderate
+D2014,Acne,General,Moderate
+D2015,Acne,General,Moderate
+D2016,Acne,General,Moderate
+D2017,Acne,General,Moderate
+D2018,Acne,General,Moderate
+D2019,Acne,General,Moderate
+D2020,Acne,General,Moderate
+D2021,Urinary tract infection,General,Moderate
+D2022,Urinary tract infection,General,Moderate
+D2023,Urinary tract infection,General,Moderate
+D2024,Urinary tract infection,General,Moderate
+D2025,Urinary tract infection,General,Moderate
+D2026,Urinary tract infection,General,Moderate
+D2027,Urinary tract infection,General,Moderate
+D2028,Urinary tract infection,General,Moderate
+D2029,Urinary tract infection,General,Moderate
+D2030,Urinary tract infection,General,Moderate
+D2031,Psoriasis,General,Moderate
+D2032,Psoriasis,General,Moderate
+D2033,Psoriasis,General,Moderate
+D2034,Psoriasis,General,Moderate
+D2035,Psoriasis,General,Moderate
+D2036,Psoriasis,General,Moderate
+D2037,Psoriasis,General,Moderate
+D2038,Psoriasis,General,Moderate
+D2039,Psoriasis,General,Moderate
+D2040,Psoriasis,General,Moderate
+D2041,Impetigo,General,Moderate
+D2042,Impetigo,General,Moderate
+D2043,Impetigo,General,Moderate
+D2044,Impetigo,General,Moderate
+D2045,Impetigo,General,Moderate
+D2046,Impetigo,General,Moderate
+D2047,Impetigo,General,Moderate
+D2048,Impetigo,General,Moderate
+D2049,Impetigo,General,Moderate
+D2050,Impetigo,General,Moderate
+D2051,Fungal infection,General,Moderate
+D2052,Fungal infection,General,Moderate
+D2053,Fungal infection,General,Moderate
+D2054,Fungal infection,General,Moderate
+D2055,Fungal infection,General,Moderate
+D2056,Fungal infection,General,Moderate
+D2057,Fungal infection,General,Moderate
+D2058,Fungal infection,General,Moderate
+D2059,Fungal infection,General,Moderate
+D2060,Fungal infection,General,Moderate
+D2061,Allergy,General,Moderate
+D2062,Allergy,General,Moderate
+D2063,Allergy,General,Moderate
+D2064,Allergy,General,Moderate
+D2065,Allergy,General,Moderate
+D2066,Allergy,General,Moderate
+D2067,Allergy,General,Moderate
+D2068,Allergy,General,Moderate
+D2069,Allergy,General,Moderate
+D2070,Allergy,General,Moderate
+D2071,GERD,General,Moderate
+D2072,GERD,General,Moderate
+D2073,GERD,General,Moderate
+D2074,GERD,General,Moderate
+D2075,GERD,General,Moderate
+D2076,GERD,General,Moderate
+D2077,GERD,General,Moderate
+D2078,GERD,General,Moderate
+D2079,GERD,General,Moderate
+D2080,GERD,General,Moderate
+D2081,Chronic cholestasis,General,Moderate
+D2082,Chronic cholestasis,General,Moderate
+D2083,Chronic cholestasis,General,Moderate
+D2084,Chronic cholestasis,General,Moderate
+D2085,Chronic cholestasis,General,Moderate
+D2086,Chronic cholestasis,General,Moderate
+D2087,Chronic cholestasis,General,Moderate
+D2088,Chronic cholestasis,General,Moderate
+D2089,Chronic cholestasis,General,Moderate
+D2090,Chronic cholestasis,General,Moderate
+D2091,Drug Reaction,General,Moderate
+D2092,Drug Reaction,General,Moderate
+D2093,Drug Reaction,General,Moderate
+D2094,Drug Reaction,General,Moderate
+D2095,Drug Reaction,General,Moderate
+D2096,Drug Reaction,General,Moderate
+D2097,Drug Reaction,General,Moderate
+D2098,Drug Reaction,General,Moderate
+D2099,Drug Reaction,General,Moderate
+D2100,Drug Reaction,General,Moderate
+D2101,Peptic ulcer diseae,General,Moderate
+D2102,Peptic ulcer diseae,General,Moderate
+D2103,Peptic ulcer diseae,General,Moderate
+D2104,Peptic ulcer diseae,General,Moderate
+D2105,Peptic ulcer diseae,General,Moderate
+D2106,Peptic ulcer diseae,General,Moderate
+D2107,Peptic ulcer diseae,General,Moderate
+D2108,Peptic ulcer diseae,General,Moderate
+D2109,Peptic ulcer diseae,General,Moderate
+D2110,Peptic ulcer diseae,General,Moderate
+D2111,AIDS,General,Moderate
+D2112,AIDS,General,Moderate
+D2113,AIDS,General,Moderate
+D2114,AIDS,General,Moderate
+D2115,AIDS,General,Moderate
+D2116,AIDS,General,Moderate
+D2117,AIDS,General,Moderate
+D2118,AIDS,General,Moderate
+D2119,AIDS,General,Moderate
+D2120,AIDS,General,Moderate
+D2121,Diabetes,General,Moderate
+D2122,Diabetes,General,Moderate
+D2123,Diabetes,General,Moderate
+D2124,Diabetes,General,Moderate
+D2125,Diabetes,General,Moderate
+D2126,Diabetes,General,Moderate
+D2127,Diabetes,General,Moderate
+D2128,Diabetes,General,Moderate
+D2129,Diabetes,General,Moderate
+D2130,Diabetes,General,Moderate
+D2131,Gastroenteritis,General,Moderate
+D2132,Gastroenteritis,General,Moderate
+D2133,Gastroenteritis,General,Moderate
+D2134,Gastroenteritis,General,Moderate
+D2135,Gastroenteritis,General,Moderate
+D2136,Gastroenteritis,General,Moderate
+D2137,Gastroenteritis,General,Moderate
+D2138,Gastroenteritis,General,Moderate
+D2139,Gastroenteritis,General,Moderate
+D2140,Gastroenteritis,General,Moderate
+D2141,Bronchial Asthma,General,Moderate
+D2142,Bronchial Asthma,General,Moderate
+D2143,Bronchial Asthma,General,Moderate
+D2144,Bronchial Asthma,General,Moderate
+D2145,Bronchial Asthma,General,Moderate
+D2146,Bronchial Asthma,General,Moderate
+D2147,Bronchial Asthma,General,Moderate
+D2148,Bronchial Asthma,General,Moderate
+D2149,Bronchial Asthma,General,Moderate
+D2150,Bronchial Asthma,General,Moderate
+D2151,Hypertension,General,Moderate
+D2152,Hypertension,General,Moderate
+D2153,Hypertension,General,Moderate
+D2154,Hypertension,General,Moderate
+D2155,Hypertension,General,Moderate
+D2156,Hypertension,General,Moderate
+D2157,Hypertension,General,Moderate
+D2158,Hypertension,General,Moderate
+D2159,Hypertension,General,Moderate
+D2160,Hypertension,General,Moderate
+D2161,Migraine,General,Moderate
+D2162,Migraine,General,Moderate
+D2163,Migraine,General,Moderate
+D2164,Migraine,General,Moderate
+D2165,Migraine,General,Moderate
+D2166,Migraine,General,Moderate
+D2167,Migraine,General,Moderate
+D2168,Migraine,General,Moderate
+D2169,Migraine,General,Moderate
+D2170,Migraine,General,Moderate
+D2171,Cervical spondylosis,General,Moderate
+D2172,Cervical spondylosis,General,Moderate
+D2173,Cervical spondylosis,General,Moderate
+D2174,Cervical spondylosis,General,Moderate
+D2175,Cervical spondylosis,General,Moderate
+D2176,Cervical spondylosis,General,Moderate
+D2177,Cervical spondylosis,General,Moderate
+D2178,Cervical spondylosis,General,Moderate
+D2179,Cervical spondylosis,General,Moderate
+D2180,Cervical spondylosis,General,Moderate
+D2181,Paralysis (brain hemorrhage),General,Moderate
+D2182,Paralysis (brain hemorrhage),General,Moderate
+D2183,Paralysis (brain hemorrhage),General,Moderate
+D2184,Paralysis (brain hemorrhage),General,Moderate
+D2185,Paralysis (brain hemorrhage),General,Moderate
+D2186,Paralysis (brain hemorrhage),General,Moderate
+D2187,Paralysis (brain hemorrhage),General,Moderate
+D2188,Paralysis (brain hemorrhage),General,Moderate
+D2189,Paralysis (brain hemorrhage),General,Moderate
+D2190,Paralysis (brain hemorrhage),General,Moderate
+D2191,Jaundice,General,Moderate
+D2192,Jaundice,General,Moderate
+D2193,Jaundice,General,Moderate
+D2194,Jaundice,General,Moderate
+D2195,Jaundice,General,Moderate
+D2196,Jaundice,General,Moderate
+D2197,Jaundice,General,Moderate
+D2198,Jaundice,General,Moderate
+D2199,Jaundice,General,Moderate
+D2200,Jaundice,General,Moderate
+D2201,Malaria,General,Moderate
+D2202,Malaria,General,Moderate
+D2203,Malaria,General,Moderate
+D2204,Malaria,General,Moderate
+D2205,Malaria,General,Moderate
+D2206,Malaria,General,Moderate
+D2207,Malaria,General,Moderate
+D2208,Malaria,General,Moderate
+D2209,Malaria,General,Moderate
+D2210,Malaria,General,Moderate
+D2211,Chicken pox,General,Moderate
+D2212,Chicken pox,General,Moderate
+D2213,Chicken pox,General,Moderate
+D2214,Chicken pox,General,Moderate
+D2215,Chicken pox,General,Moderate
+D2216,Chicken pox,General,Moderate
+D2217,Chicken pox,General,Moderate
+D2218,Chicken pox,General,Moderate
+D2219,Chicken pox,General,Moderate
+D2220,Chicken pox,General,Moderate
+D2221,Dengue,General,Moderate
+D2222,Dengue,General,Moderate
+D2223,Dengue,General,Moderate
+D2224,Dengue,General,Moderate
+D2225,Dengue,General,Moderate
+D2226,Dengue,General,Moderate
+D2227,Dengue,General,Moderate
+D2228,Dengue,General,Moderate
+D2229,Dengue,General,Moderate
+D2230,Dengue,General,Moderate
+D2231,Typhoid,General,Moderate
+D2232,Typhoid,General,Moderate
+D2233,Typhoid,General,Moderate
+D2234,Typhoid,General,Moderate
+D2235,Typhoid,General,Moderate
+D2236,Typhoid,General,Moderate
+D2237,Typhoid,General,Moderate
+D2238,Typhoid,General,Moderate
+D2239,Typhoid,General,Moderate
+D2240,Typhoid,General,Moderate
+D2241,hepatitis A,General,Moderate
+D2242,hepatitis A,General,Moderate
+D2243,hepatitis A,General,Moderate
+D2244,hepatitis A,General,Moderate
+D2245,hepatitis A,General,Moderate
+D2246,hepatitis A,General,Moderate
+D2247,hepatitis A,General,Moderate
+D2248,hepatitis A,General,Moderate
+D2249,hepatitis A,General,Moderate
+D2250,hepatitis A,General,Moderate
+D2251,Hepatitis B,General,Moderate
+D2252,Hepatitis B,General,Moderate
+D2253,Hepatitis B,General,Moderate
+D2254,Hepatitis B,General,Moderate
+D2255,Hepatitis B,General,Moderate
+D2256,Hepatitis B,General,Moderate
+D2257,Hepatitis B,General,Moderate
+D2258,Hepatitis B,General,Moderate
+D2259,Hepatitis B,General,Moderate
+D2260,Hepatitis B,General,Moderate
+D2261,Hepatitis C,General,Moderate
+D2262,Hepatitis C,General,Moderate
+D2263,Hepatitis C,General,Moderate
+D2264,Hepatitis C,General,Moderate
+D2265,Hepatitis C,General,Moderate
+D2266,Hepatitis C,General,Moderate
+D2267,Hepatitis C,General,Moderate
+D2268,Hepatitis C,General,Moderate
+D2269,Hepatitis C,General,Moderate
+D2270,Hepatitis C,General,Moderate
+D2271,Hepatitis D,General,Moderate
+D2272,Hepatitis D,General,Moderate
+D2273,Hepatitis D,General,Moderate
+D2274,Hepatitis D,General,Moderate
+D2275,Hepatitis D,General,Moderate
+D2276,Hepatitis D,General,Moderate
+D2277,Hepatitis D,General,Moderate
+D2278,Hepatitis D,General,Moderate
+D2279,Hepatitis D,General,Moderate
+D2280,Hepatitis D,General,Moderate
+D2281,Hepatitis E,General,Moderate
+D2282,Hepatitis E,General,Moderate
+D2283,Hepatitis E,General,Moderate
+D2284,Hepatitis E,General,Moderate
+D2285,Hepatitis E,General,Moderate
+D2286,Hepatitis E,General,Moderate
+D2287,Hepatitis E,General,Moderate
+D2288,Hepatitis E,General,Moderate
+D2289,Hepatitis E,General,Moderate
+D2290,Hepatitis E,General,Moderate
+D2291,Alcoholic hepatitis,General,Moderate
+D2292,Alcoholic hepatitis,General,Moderate
+D2293,Alcoholic hepatitis,General,Moderate
+D2294,Alcoholic hepatitis,General,Moderate
+D2295,Alcoholic hepatitis,General,Moderate
+D2296,Alcoholic hepatitis,General,Moderate
+D2297,Alcoholic hepatitis,General,Moderate
+D2298,Alcoholic hepatitis,General,Moderate
+D2299,Alcoholic hepatitis,General,Moderate
+D2300,Alcoholic hepatitis,General,Moderate
+D2301,Tuberculosis,General,Moderate
+D2302,Tuberculosis,General,Moderate
+D2303,Tuberculosis,General,Moderate
+D2304,Tuberculosis,General,Moderate
+D2305,Tuberculosis,General,Moderate
+D2306,Tuberculosis,General,Moderate
+D2307,Tuberculosis,General,Moderate
+D2308,Tuberculosis,General,Moderate
+D2309,Tuberculosis,General,Moderate
+D2310,Tuberculosis,General,Moderate
+D2311,Common Cold,General,Moderate
+D2312,Common Cold,General,Moderate
+D2313,Common Cold,General,Moderate
+D2314,Common Cold,General,Moderate
+D2315,Common Cold,General,Moderate
+D2316,Common Cold,General,Moderate
+D2317,Common Cold,General,Moderate
+D2318,Common Cold,General,Moderate
+D2319,Common Cold,General,Moderate
+D2320,Common Cold,General,Moderate
+D2321,Pneumonia,General,Moderate
+D2322,Pneumonia,General,Moderate
+D2323,Pneumonia,General,Moderate
+D2324,Pneumonia,General,Moderate
+D2325,Pneumonia,General,Moderate
+D2326,Pneumonia,General,Moderate
+D2327,Pneumonia,General,Moderate
+D2328,Pneumonia,General,Moderate
+D2329,Pneumonia,General,Moderate
+D2330,Pneumonia,General,Moderate
+D2331,Dimorphic hemmorhoids(piles),General,Moderate
+D2332,Dimorphic hemmorhoids(piles),General,Moderate
+D2333,Dimorphic hemmorhoids(piles),General,Moderate
+D2334,Dimorphic hemmorhoids(piles),General,Moderate
+D2335,Dimorphic hemmorhoids(piles),General,Moderate
+D2336,Dimorphic hemmorhoids(piles),General,Moderate
+D2337,Dimorphic hemmorhoids(piles),General,Moderate
+D2338,Dimorphic hemmorhoids(piles),General,Moderate
+D2339,Dimorphic hemmorhoids(piles),General,Moderate
+D2340,Dimorphic hemmorhoids(piles),General,Moderate
+D2341,Heart attack,General,Moderate
+D2342,Heart attack,General,Moderate
+D2343,Heart attack,General,Moderate
+D2344,Heart attack,General,Moderate
+D2345,Heart attack,General,Moderate
+D2346,Heart attack,General,Moderate
+D2347,Heart attack,General,Moderate
+D2348,Heart attack,General,Moderate
+D2349,Heart attack,General,Moderate
+D2350,Heart attack,General,Moderate
+D2351,Varicose veins,General,Moderate
+D2352,Varicose veins,General,Moderate
+D2353,Varicose veins,General,Moderate
+D2354,Varicose veins,General,Moderate
+D2355,Varicose veins,General,Moderate
+D2356,Varicose veins,General,Moderate
+D2357,Varicose veins,General,Moderate
+D2358,Varicose veins,General,Moderate
+D2359,Varicose veins,General,Moderate
+D2360,Varicose veins,General,Moderate
+D2361,Hypothyroidism,General,Moderate
+D2362,Hypothyroidism,General,Moderate
+D2363,Hypothyroidism,General,Moderate
+D2364,Hypothyroidism,General,Moderate
+D2365,Hypothyroidism,General,Moderate
+D2366,Hypothyroidism,General,Moderate
+D2367,Hypothyroidism,General,Moderate
+D2368,Hypothyroidism,General,Moderate
+D2369,Hypothyroidism,General,Moderate
+D2370,Hypothyroidism,General,Moderate
+D2371,Hyperthyroidism,General,Moderate
+D2372,Hyperthyroidism,General,Moderate
+D2373,Hyperthyroidism,General,Moderate
+D2374,Hyperthyroidism,General,Moderate
+D2375,Hyperthyroidism,General,Moderate
+D2376,Hyperthyroidism,General,Moderate
+D2377,Hyperthyroidism,General,Moderate
+D2378,Hyperthyroidism,General,Moderate
+D2379,Hyperthyroidism,General,Moderate
+D2380,Hyperthyroidism,General,Moderate
+D2381,Hypoglycemia,General,Moderate
+D2382,Hypoglycemia,General,Moderate
+D2383,Hypoglycemia,General,Moderate
+D2384,Hypoglycemia,General,Moderate
+D2385,Hypoglycemia,General,Moderate
+D2386,Hypoglycemia,General,Moderate
+D2387,Hypoglycemia,General,Moderate
+D2388,Hypoglycemia,General,Moderate
+D2389,Hypoglycemia,General,Moderate
+D2390,Hypoglycemia,General,Moderate
+D2391,Osteoarthristis,General,Moderate
+D2392,Osteoarthristis,General,Moderate
+D2393,Osteoarthristis,General,Moderate
+D2394,Osteoarthristis,General,Moderate
+D2395,Osteoarthristis,General,Moderate
+D2396,Osteoarthristis,General,Moderate
+D2397,Osteoarthristis,General,Moderate
+D2398,Osteoarthristis,General,Moderate
+D2399,Osteoarthristis,General,Moderate
+D2400,Osteoarthristis,General,Moderate
+D2401,Arthritis,General,Moderate
+D2402,Arthritis,General,Moderate
+D2403,Arthritis,General,Moderate
+D2404,Arthritis,General,Moderate
+D2405,Arthritis,General,Moderate
+D2406,Arthritis,General,Moderate
+D2407,Arthritis,General,Moderate
+D2408,Arthritis,General,Moderate
+D2409,Arthritis,General,Moderate
+D2410,Arthritis,General,Moderate
+D2411,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2412,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2413,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2414,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2415,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2416,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2417,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2418,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2419,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2420,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2421,Acne,General,Moderate
+D2422,Acne,General,Moderate
+D2423,Acne,General,Moderate
+D2424,Acne,General,Moderate
+D2425,Acne,General,Moderate
+D2426,Acne,General,Moderate
+D2427,Acne,General,Moderate
+D2428,Acne,General,Moderate
+D2429,Acne,General,Moderate
+D2430,Acne,General,Moderate
+D2431,Urinary tract infection,General,Moderate
+D2432,Urinary tract infection,General,Moderate
+D2433,Urinary tract infection,General,Moderate
+D2434,Urinary tract infection,General,Moderate
+D2435,Urinary tract infection,General,Moderate
+D2436,Urinary tract infection,General,Moderate
+D2437,Urinary tract infection,General,Moderate
+D2438,Urinary tract infection,General,Moderate
+D2439,Urinary tract infection,General,Moderate
+D2440,Urinary tract infection,General,Moderate
+D2441,Psoriasis,General,Moderate
+D2442,Psoriasis,General,Moderate
+D2443,Psoriasis,General,Moderate
+D2444,Psoriasis,General,Moderate
+D2445,Psoriasis,General,Moderate
+D2446,Psoriasis,General,Moderate
+D2447,Psoriasis,General,Moderate
+D2448,Psoriasis,General,Moderate
+D2449,Psoriasis,General,Moderate
+D2450,Psoriasis,General,Moderate
+D2451,Impetigo,General,Moderate
+D2452,Impetigo,General,Moderate
+D2453,Impetigo,General,Moderate
+D2454,Impetigo,General,Moderate
+D2455,Impetigo,General,Moderate
+D2456,Impetigo,General,Moderate
+D2457,Impetigo,General,Moderate
+D2458,Impetigo,General,Moderate
+D2459,Impetigo,General,Moderate
+D2460,Impetigo,General,Moderate
+D2461,Fungal infection,General,Moderate
+D2462,Allergy,General,Moderate
+D2463,GERD,General,Moderate
+D2464,Chronic cholestasis,General,Moderate
+D2465,Drug Reaction,General,Moderate
+D2466,Peptic ulcer diseae,General,Moderate
+D2467,AIDS,General,Moderate
+D2468,Diabetes,General,Moderate
+D2469,Gastroenteritis,General,Moderate
+D2470,Bronchial Asthma,General,Moderate
+D2471,Hypertension,General,Moderate
+D2472,Migraine,General,Moderate
+D2473,Cervical spondylosis,General,Moderate
+D2474,Paralysis (brain hemorrhage),General,Moderate
+D2475,Jaundice,General,Moderate
+D2476,Malaria,General,Moderate
+D2477,Chicken pox,General,Moderate
+D2478,Dengue,General,Moderate
+D2479,Typhoid,General,Moderate
+D2480,hepatitis A,General,Moderate
+D2481,Hepatitis B,General,Moderate
+D2482,Hepatitis C,General,Moderate
+D2483,Hepatitis D,General,Moderate
+D2484,Hepatitis E,General,Moderate
+D2485,Alcoholic hepatitis,General,Moderate
+D2486,Tuberculosis,General,Moderate
+D2487,Common Cold,General,Moderate
+D2488,Pneumonia,General,Moderate
+D2489,Dimorphic hemmorhoids(piles),General,Moderate
+D2490,Heart attack,General,Moderate
+D2491,Varicose veins,General,Moderate
+D2492,Hypothyroidism,General,Moderate
+D2493,Hyperthyroidism,General,Moderate
+D2494,Hypoglycemia,General,Moderate
+D2495,Osteoarthristis,General,Moderate
+D2496,Arthritis,General,Moderate
+D2497,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2498,Acne,General,Moderate
+D2499,Urinary tract infection,General,Moderate
+D2500,Psoriasis,General,Moderate
+D2501,Impetigo,General,Moderate
+D2502,Fungal infection,General,Moderate
+D2503,Allergy,General,Moderate
+D2504,GERD,General,Moderate
+D2505,Chronic cholestasis,General,Moderate
+D2506,Drug Reaction,General,Moderate
+D2507,Peptic ulcer diseae,General,Moderate
+D2508,AIDS,General,Moderate
+D2509,Diabetes,General,Moderate
+D2510,Gastroenteritis,General,Moderate
+D2511,Bronchial Asthma,General,Moderate
+D2512,Hypertension,General,Moderate
+D2513,Migraine,General,Moderate
+D2514,Cervical spondylosis,General,Moderate
+D2515,Paralysis (brain hemorrhage),General,Moderate
+D2516,Jaundice,General,Moderate
+D2517,Malaria,General,Moderate
+D2518,Chicken pox,General,Moderate
+D2519,Dengue,General,Moderate
+D2520,Typhoid,General,Moderate
+D2521,hepatitis A,General,Moderate
+D2522,Hepatitis B,General,Moderate
+D2523,Hepatitis C,General,Moderate
+D2524,Hepatitis D,General,Moderate
+D2525,Hepatitis E,General,Moderate
+D2526,Alcoholic hepatitis,General,Moderate
+D2527,Tuberculosis,General,Moderate
+D2528,Common Cold,General,Moderate
+D2529,Pneumonia,General,Moderate
+D2530,Dimorphic hemmorhoids(piles),General,Moderate
+D2531,Heart attack,General,Moderate
+D2532,Varicose veins,General,Moderate
+D2533,Hypothyroidism,General,Moderate
+D2534,Hyperthyroidism,General,Moderate
+D2535,Hypoglycemia,General,Moderate
+D2536,Osteoarthristis,General,Moderate
+D2537,Arthritis,General,Moderate
+D2538,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2539,Acne,General,Moderate
+D2540,Urinary tract infection,General,Moderate
+D2541,Psoriasis,General,Moderate
+D2542,Impetigo,General,Moderate
+D2543,Fungal infection,General,Moderate
+D2544,Allergy,General,Moderate
+D2545,GERD,General,Moderate
+D2546,Chronic cholestasis,General,Moderate
+D2547,Drug Reaction,General,Moderate
+D2548,Peptic ulcer diseae,General,Moderate
+D2549,AIDS,General,Moderate
+D2550,Diabetes,General,Moderate
+D2551,Gastroenteritis,General,Moderate
+D2552,Bronchial Asthma,General,Moderate
+D2553,Hypertension,General,Moderate
+D2554,Migraine,General,Moderate
+D2555,Cervical spondylosis,General,Moderate
+D2556,Paralysis (brain hemorrhage),General,Moderate
+D2557,Jaundice,General,Moderate
+D2558,Malaria,General,Moderate
+D2559,Chicken pox,General,Moderate
+D2560,Dengue,General,Moderate
+D2561,Typhoid,General,Moderate
+D2562,hepatitis A,General,Moderate
+D2563,Hepatitis B,General,Moderate
+D2564,Hepatitis C,General,Moderate
+D2565,Hepatitis D,General,Moderate
+D2566,Hepatitis E,General,Moderate
+D2567,Alcoholic hepatitis,General,Moderate
+D2568,Tuberculosis,General,Moderate
+D2569,Common Cold,General,Moderate
+D2570,Pneumonia,General,Moderate
+D2571,Dimorphic hemmorhoids(piles),General,Moderate
+D2572,Heart attack,General,Moderate
+D2573,Varicose veins,General,Moderate
+D2574,Hypothyroidism,General,Moderate
+D2575,Hyperthyroidism,General,Moderate
+D2576,Hypoglycemia,General,Moderate
+D2577,Osteoarthristis,General,Moderate
+D2578,Arthritis,General,Moderate
+D2579,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2580,Acne,General,Moderate
+D2581,Urinary tract infection,General,Moderate
+D2582,Psoriasis,General,Moderate
+D2583,Impetigo,General,Moderate
+D2584,Fungal infection,General,Moderate
+D2585,Allergy,General,Moderate
+D2586,GERD,General,Moderate
+D2587,Chronic cholestasis,General,Moderate
+D2588,Drug Reaction,General,Moderate
+D2589,Peptic ulcer diseae,General,Moderate
+D2590,AIDS,General,Moderate
+D2591,Diabetes,General,Moderate
+D2592,Gastroenteritis,General,Moderate
+D2593,Bronchial Asthma,General,Moderate
+D2594,Hypertension,General,Moderate
+D2595,Migraine,General,Moderate
+D2596,Cervical spondylosis,General,Moderate
+D2597,Paralysis (brain hemorrhage),General,Moderate
+D2598,Jaundice,General,Moderate
+D2599,Malaria,General,Moderate
+D2600,Chicken pox,General,Moderate
+D2601,Dengue,General,Moderate
+D2602,Typhoid,General,Moderate
+D2603,hepatitis A,General,Moderate
+D2604,Hepatitis B,General,Moderate
+D2605,Hepatitis C,General,Moderate
+D2606,Hepatitis D,General,Moderate
+D2607,Hepatitis E,General,Moderate
+D2608,Alcoholic hepatitis,General,Moderate
+D2609,Tuberculosis,General,Moderate
+D2610,Common Cold,General,Moderate
+D2611,Pneumonia,General,Moderate
+D2612,Dimorphic hemmorhoids(piles),General,Moderate
+D2613,Heart attack,General,Moderate
+D2614,Varicose veins,General,Moderate
+D2615,Hypothyroidism,General,Moderate
+D2616,Hyperthyroidism,General,Moderate
+D2617,Hypoglycemia,General,Moderate
+D2618,Osteoarthristis,General,Moderate
+D2619,Arthritis,General,Moderate
+D2620,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2621,Acne,General,Moderate
+D2622,Urinary tract infection,General,Moderate
+D2623,Psoriasis,General,Moderate
+D2624,Impetigo,General,Moderate
+D2625,Fungal infection,General,Moderate
+D2626,Allergy,General,Moderate
+D2627,GERD,General,Moderate
+D2628,Chronic cholestasis,General,Moderate
+D2629,Drug Reaction,General,Moderate
+D2630,Peptic ulcer diseae,General,Moderate
+D2631,AIDS,General,Moderate
+D2632,Diabetes,General,Moderate
+D2633,Gastroenteritis,General,Moderate
+D2634,Bronchial Asthma,General,Moderate
+D2635,Hypertension,General,Moderate
+D2636,Migraine,General,Moderate
+D2637,Cervical spondylosis,General,Moderate
+D2638,Paralysis (brain hemorrhage),General,Moderate
+D2639,Jaundice,General,Moderate
+D2640,Malaria,General,Moderate
+D2641,Chicken pox,General,Moderate
+D2642,Dengue,General,Moderate
+D2643,Typhoid,General,Moderate
+D2644,hepatitis A,General,Moderate
+D2645,Hepatitis B,General,Moderate
+D2646,Hepatitis C,General,Moderate
+D2647,Hepatitis D,General,Moderate
+D2648,Hepatitis E,General,Moderate
+D2649,Alcoholic hepatitis,General,Moderate
+D2650,Tuberculosis,General,Moderate
+D2651,Common Cold,General,Moderate
+D2652,Pneumonia,General,Moderate
+D2653,Dimorphic hemmorhoids(piles),General,Moderate
+D2654,Heart attack,General,Moderate
+D2655,Varicose veins,General,Moderate
+D2656,Hypothyroidism,General,Moderate
+D2657,Hyperthyroidism,General,Moderate
+D2658,Hypoglycemia,General,Moderate
+D2659,Osteoarthristis,General,Moderate
+D2660,Arthritis,General,Moderate
+D2661,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2662,Acne,General,Moderate
+D2663,Urinary tract infection,General,Moderate
+D2664,Psoriasis,General,Moderate
+D2665,Impetigo,General,Moderate
+D2666,Fungal infection,General,Moderate
+D2667,Allergy,General,Moderate
+D2668,GERD,General,Moderate
+D2669,Chronic cholestasis,General,Moderate
+D2670,Drug Reaction,General,Moderate
+D2671,Peptic ulcer diseae,General,Moderate
+D2672,AIDS,General,Moderate
+D2673,Diabetes,General,Moderate
+D2674,Gastroenteritis,General,Moderate
+D2675,Bronchial Asthma,General,Moderate
+D2676,Hypertension,General,Moderate
+D2677,Migraine,General,Moderate
+D2678,Cervical spondylosis,General,Moderate
+D2679,Paralysis (brain hemorrhage),General,Moderate
+D2680,Jaundice,General,Moderate
+D2681,Malaria,General,Moderate
+D2682,Chicken pox,General,Moderate
+D2683,Dengue,General,Moderate
+D2684,Typhoid,General,Moderate
+D2685,hepatitis A,General,Moderate
+D2686,Hepatitis B,General,Moderate
+D2687,Hepatitis C,General,Moderate
+D2688,Hepatitis D,General,Moderate
+D2689,Hepatitis E,General,Moderate
+D2690,Alcoholic hepatitis,General,Moderate
+D2691,Tuberculosis,General,Moderate
+D2692,Common Cold,General,Moderate
+D2693,Pneumonia,General,Moderate
+D2694,Dimorphic hemmorhoids(piles),General,Moderate
+D2695,Heart attack,General,Moderate
+D2696,Varicose veins,General,Moderate
+D2697,Hypothyroidism,General,Moderate
+D2698,Hyperthyroidism,General,Moderate
+D2699,Hypoglycemia,General,Moderate
+D2700,Osteoarthristis,General,Moderate
+D2701,Arthritis,General,Moderate
+D2702,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2703,Acne,General,Moderate
+D2704,Urinary tract infection,General,Moderate
+D2705,Psoriasis,General,Moderate
+D2706,Impetigo,General,Moderate
+D2707,Fungal infection,General,Moderate
+D2708,Allergy,General,Moderate
+D2709,GERD,General,Moderate
+D2710,Chronic cholestasis,General,Moderate
+D2711,Drug Reaction,General,Moderate
+D2712,Peptic ulcer diseae,General,Moderate
+D2713,AIDS,General,Moderate
+D2714,Diabetes,General,Moderate
+D2715,Gastroenteritis,General,Moderate
+D2716,Bronchial Asthma,General,Moderate
+D2717,Hypertension,General,Moderate
+D2718,Migraine,General,Moderate
+D2719,Cervical spondylosis,General,Moderate
+D2720,Paralysis (brain hemorrhage),General,Moderate
+D2721,Jaundice,General,Moderate
+D2722,Malaria,General,Moderate
+D2723,Chicken pox,General,Moderate
+D2724,Dengue,General,Moderate
+D2725,Typhoid,General,Moderate
+D2726,hepatitis A,General,Moderate
+D2727,Hepatitis B,General,Moderate
+D2728,Hepatitis C,General,Moderate
+D2729,Hepatitis D,General,Moderate
+D2730,Hepatitis E,General,Moderate
+D2731,Alcoholic hepatitis,General,Moderate
+D2732,Tuberculosis,General,Moderate
+D2733,Common Cold,General,Moderate
+D2734,Pneumonia,General,Moderate
+D2735,Dimorphic hemmorhoids(piles),General,Moderate
+D2736,Heart attack,General,Moderate
+D2737,Varicose veins,General,Moderate
+D2738,Hypothyroidism,General,Moderate
+D2739,Hyperthyroidism,General,Moderate
+D2740,Hypoglycemia,General,Moderate
+D2741,Osteoarthristis,General,Moderate
+D2742,Arthritis,General,Moderate
+D2743,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2744,Acne,General,Moderate
+D2745,Urinary tract infection,General,Moderate
+D2746,Psoriasis,General,Moderate
+D2747,Impetigo,General,Moderate
+D2748,Fungal infection,General,Moderate
+D2749,Allergy,General,Moderate
+D2750,GERD,General,Moderate
+D2751,Chronic cholestasis,General,Moderate
+D2752,Drug Reaction,General,Moderate
+D2753,Peptic ulcer diseae,General,Moderate
+D2754,AIDS,General,Moderate
+D2755,Diabetes,General,Moderate
+D2756,Gastroenteritis,General,Moderate
+D2757,Bronchial Asthma,General,Moderate
+D2758,Hypertension,General,Moderate
+D2759,Migraine,General,Moderate
+D2760,Cervical spondylosis,General,Moderate
+D2761,Paralysis (brain hemorrhage),General,Moderate
+D2762,Jaundice,General,Moderate
+D2763,Malaria,General,Moderate
+D2764,Chicken pox,General,Moderate
+D2765,Dengue,General,Moderate
+D2766,Typhoid,General,Moderate
+D2767,hepatitis A,General,Moderate
+D2768,Hepatitis B,General,Moderate
+D2769,Hepatitis C,General,Moderate
+D2770,Hepatitis D,General,Moderate
+D2771,Hepatitis E,General,Moderate
+D2772,Alcoholic hepatitis,General,Moderate
+D2773,Tuberculosis,General,Moderate
+D2774,Common Cold,General,Moderate
+D2775,Pneumonia,General,Moderate
+D2776,Dimorphic hemmorhoids(piles),General,Moderate
+D2777,Heart attack,General,Moderate
+D2778,Varicose veins,General,Moderate
+D2779,Hypothyroidism,General,Moderate
+D2780,Hyperthyroidism,General,Moderate
+D2781,Hypoglycemia,General,Moderate
+D2782,Osteoarthristis,General,Moderate
+D2783,Arthritis,General,Moderate
+D2784,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2785,Acne,General,Moderate
+D2786,Urinary tract infection,General,Moderate
+D2787,Psoriasis,General,Moderate
+D2788,Impetigo,General,Moderate
+D2789,Fungal infection,General,Moderate
+D2790,Allergy,General,Moderate
+D2791,GERD,General,Moderate
+D2792,Chronic cholestasis,General,Moderate
+D2793,Drug Reaction,General,Moderate
+D2794,Peptic ulcer diseae,General,Moderate
+D2795,AIDS,General,Moderate
+D2796,Diabetes,General,Moderate
+D2797,Gastroenteritis,General,Moderate
+D2798,Bronchial Asthma,General,Moderate
+D2799,Hypertension,General,Moderate
+D2800,Migraine,General,Moderate
+D2801,Cervical spondylosis,General,Moderate
+D2802,Paralysis (brain hemorrhage),General,Moderate
+D2803,Jaundice,General,Moderate
+D2804,Malaria,General,Moderate
+D2805,Chicken pox,General,Moderate
+D2806,Dengue,General,Moderate
+D2807,Typhoid,General,Moderate
+D2808,hepatitis A,General,Moderate
+D2809,Hepatitis B,General,Moderate
+D2810,Hepatitis C,General,Moderate
+D2811,Hepatitis D,General,Moderate
+D2812,Hepatitis E,General,Moderate
+D2813,Alcoholic hepatitis,General,Moderate
+D2814,Tuberculosis,General,Moderate
+D2815,Common Cold,General,Moderate
+D2816,Pneumonia,General,Moderate
+D2817,Dimorphic hemmorhoids(piles),General,Moderate
+D2818,Heart attack,General,Moderate
+D2819,Varicose veins,General,Moderate
+D2820,Hypothyroidism,General,Moderate
+D2821,Hyperthyroidism,General,Moderate
+D2822,Hypoglycemia,General,Moderate
+D2823,Osteoarthristis,General,Moderate
+D2824,Arthritis,General,Moderate
+D2825,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2826,Acne,General,Moderate
+D2827,Urinary tract infection,General,Moderate
+D2828,Psoriasis,General,Moderate
+D2829,Impetigo,General,Moderate
+D2830,Fungal infection,General,Moderate
+D2831,Allergy,General,Moderate
+D2832,GERD,General,Moderate
+D2833,Chronic cholestasis,General,Moderate
+D2834,Drug Reaction,General,Moderate
+D2835,Peptic ulcer diseae,General,Moderate
+D2836,AIDS,General,Moderate
+D2837,Diabetes,General,Moderate
+D2838,Gastroenteritis,General,Moderate
+D2839,Bronchial Asthma,General,Moderate
+D2840,Hypertension,General,Moderate
+D2841,Migraine,General,Moderate
+D2842,Cervical spondylosis,General,Moderate
+D2843,Paralysis (brain hemorrhage),General,Moderate
+D2844,Jaundice,General,Moderate
+D2845,Malaria,General,Moderate
+D2846,Chicken pox,General,Moderate
+D2847,Dengue,General,Moderate
+D2848,Typhoid,General,Moderate
+D2849,hepatitis A,General,Moderate
+D2850,Hepatitis B,General,Moderate
+D2851,Hepatitis C,General,Moderate
+D2852,Hepatitis D,General,Moderate
+D2853,Hepatitis E,General,Moderate
+D2854,Alcoholic hepatitis,General,Moderate
+D2855,Tuberculosis,General,Moderate
+D2856,Common Cold,General,Moderate
+D2857,Pneumonia,General,Moderate
+D2858,Dimorphic hemmorhoids(piles),General,Moderate
+D2859,Heart attack,General,Moderate
+D2860,Varicose veins,General,Moderate
+D2861,Hypothyroidism,General,Moderate
+D2862,Hyperthyroidism,General,Moderate
+D2863,Hypoglycemia,General,Moderate
+D2864,Osteoarthristis,General,Moderate
+D2865,Arthritis,General,Moderate
+D2866,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2867,Acne,General,Moderate
+D2868,Urinary tract infection,General,Moderate
+D2869,Psoriasis,General,Moderate
+D2870,Impetigo,General,Moderate
+D2871,Fungal infection,General,Moderate
+D2872,Allergy,General,Moderate
+D2873,GERD,General,Moderate
+D2874,Chronic cholestasis,General,Moderate
+D2875,Drug Reaction,General,Moderate
+D2876,Peptic ulcer diseae,General,Moderate
+D2877,AIDS,General,Moderate
+D2878,Diabetes,General,Moderate
+D2879,Gastroenteritis,General,Moderate
+D2880,Bronchial Asthma,General,Moderate
+D2881,Hypertension,General,Moderate
+D2882,Migraine,General,Moderate
+D2883,Cervical spondylosis,General,Moderate
+D2884,Paralysis (brain hemorrhage),General,Moderate
+D2885,Jaundice,General,Moderate
+D2886,Malaria,General,Moderate
+D2887,Chicken pox,General,Moderate
+D2888,Dengue,General,Moderate
+D2889,Typhoid,General,Moderate
+D2890,hepatitis A,General,Moderate
+D2891,Hepatitis B,General,Moderate
+D2892,Hepatitis C,General,Moderate
+D2893,Hepatitis D,General,Moderate
+D2894,Hepatitis E,General,Moderate
+D2895,Alcoholic hepatitis,General,Moderate
+D2896,Tuberculosis,General,Moderate
+D2897,Common Cold,General,Moderate
+D2898,Pneumonia,General,Moderate
+D2899,Dimorphic hemmorhoids(piles),General,Moderate
+D2900,Heart attack,General,Moderate
+D2901,Varicose veins,General,Moderate
+D2902,Hypothyroidism,General,Moderate
+D2903,Hyperthyroidism,General,Moderate
+D2904,Hypoglycemia,General,Moderate
+D2905,Osteoarthristis,General,Moderate
+D2906,Arthritis,General,Moderate
+D2907,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2908,Acne,General,Moderate
+D2909,Urinary tract infection,General,Moderate
+D2910,Psoriasis,General,Moderate
+D2911,Impetigo,General,Moderate
+D2912,Fungal infection,General,Moderate
+D2913,Allergy,General,Moderate
+D2914,GERD,General,Moderate
+D2915,Chronic cholestasis,General,Moderate
+D2916,Drug Reaction,General,Moderate
+D2917,Peptic ulcer diseae,General,Moderate
+D2918,AIDS,General,Moderate
+D2919,Diabetes,General,Moderate
+D2920,Gastroenteritis,General,Moderate
+D2921,Bronchial Asthma,General,Moderate
+D2922,Hypertension,General,Moderate
+D2923,Migraine,General,Moderate
+D2924,Cervical spondylosis,General,Moderate
+D2925,Paralysis (brain hemorrhage),General,Moderate
+D2926,Jaundice,General,Moderate
+D2927,Malaria,General,Moderate
+D2928,Chicken pox,General,Moderate
+D2929,Dengue,General,Moderate
+D2930,Typhoid,General,Moderate
+D2931,hepatitis A,General,Moderate
+D2932,Hepatitis B,General,Moderate
+D2933,Hepatitis C,General,Moderate
+D2934,Hepatitis D,General,Moderate
+D2935,Hepatitis E,General,Moderate
+D2936,Alcoholic hepatitis,General,Moderate
+D2937,Tuberculosis,General,Moderate
+D2938,Common Cold,General,Moderate
+D2939,Pneumonia,General,Moderate
+D2940,Dimorphic hemmorhoids(piles),General,Moderate
+D2941,Heart attack,General,Moderate
+D2942,Varicose veins,General,Moderate
+D2943,Hypothyroidism,General,Moderate
+D2944,Hyperthyroidism,General,Moderate
+D2945,Hypoglycemia,General,Moderate
+D2946,Osteoarthristis,General,Moderate
+D2947,Arthritis,General,Moderate
+D2948,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2949,Acne,General,Moderate
+D2950,Urinary tract infection,General,Moderate
+D2951,Psoriasis,General,Moderate
+D2952,Impetigo,General,Moderate
+D2953,Fungal infection,General,Moderate
+D2954,Allergy,General,Moderate
+D2955,GERD,General,Moderate
+D2956,Chronic cholestasis,General,Moderate
+D2957,Drug Reaction,General,Moderate
+D2958,Peptic ulcer diseae,General,Moderate
+D2959,AIDS,General,Moderate
+D2960,Diabetes,General,Moderate
+D2961,Gastroenteritis,General,Moderate
+D2962,Bronchial Asthma,General,Moderate
+D2963,Hypertension,General,Moderate
+D2964,Migraine,General,Moderate
+D2965,Cervical spondylosis,General,Moderate
+D2966,Paralysis (brain hemorrhage),General,Moderate
+D2967,Jaundice,General,Moderate
+D2968,Malaria,General,Moderate
+D2969,Chicken pox,General,Moderate
+D2970,Dengue,General,Moderate
+D2971,Typhoid,General,Moderate
+D2972,hepatitis A,General,Moderate
+D2973,Hepatitis B,General,Moderate
+D2974,Hepatitis C,General,Moderate
+D2975,Hepatitis D,General,Moderate
+D2976,Hepatitis E,General,Moderate
+D2977,Alcoholic hepatitis,General,Moderate
+D2978,Tuberculosis,General,Moderate
+D2979,Common Cold,General,Moderate
+D2980,Pneumonia,General,Moderate
+D2981,Dimorphic hemmorhoids(piles),General,Moderate
+D2982,Heart attack,General,Moderate
+D2983,Varicose veins,General,Moderate
+D2984,Hypothyroidism,General,Moderate
+D2985,Hyperthyroidism,General,Moderate
+D2986,Hypoglycemia,General,Moderate
+D2987,Osteoarthristis,General,Moderate
+D2988,Arthritis,General,Moderate
+D2989,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D2990,Acne,General,Moderate
+D2991,Urinary tract infection,General,Moderate
+D2992,Psoriasis,General,Moderate
+D2993,Impetigo,General,Moderate
+D2994,Fungal infection,General,Moderate
+D2995,Allergy,General,Moderate
+D2996,GERD,General,Moderate
+D2997,Chronic cholestasis,General,Moderate
+D2998,Drug Reaction,General,Moderate
+D2999,Peptic ulcer diseae,General,Moderate
+D3000,AIDS,General,Moderate
+D3001,Diabetes,General,Moderate
+D3002,Gastroenteritis,General,Moderate
+D3003,Bronchial Asthma,General,Moderate
+D3004,Hypertension,General,Moderate
+D3005,Migraine,General,Moderate
+D3006,Cervical spondylosis,General,Moderate
+D3007,Paralysis (brain hemorrhage),General,Moderate
+D3008,Jaundice,General,Moderate
+D3009,Malaria,General,Moderate
+D3010,Chicken pox,General,Moderate
+D3011,Dengue,General,Moderate
+D3012,Typhoid,General,Moderate
+D3013,hepatitis A,General,Moderate
+D3014,Hepatitis B,General,Moderate
+D3015,Hepatitis C,General,Moderate
+D3016,Hepatitis D,General,Moderate
+D3017,Hepatitis E,General,Moderate
+D3018,Alcoholic hepatitis,General,Moderate
+D3019,Tuberculosis,General,Moderate
+D3020,Common Cold,General,Moderate
+D3021,Pneumonia,General,Moderate
+D3022,Dimorphic hemmorhoids(piles),General,Moderate
+D3023,Heart attack,General,Moderate
+D3024,Varicose veins,General,Moderate
+D3025,Hypothyroidism,General,Moderate
+D3026,Hyperthyroidism,General,Moderate
+D3027,Hypoglycemia,General,Moderate
+D3028,Osteoarthristis,General,Moderate
+D3029,Arthritis,General,Moderate
+D3030,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3031,Acne,General,Moderate
+D3032,Urinary tract infection,General,Moderate
+D3033,Psoriasis,General,Moderate
+D3034,Impetigo,General,Moderate
+D3035,Fungal infection,General,Moderate
+D3036,Allergy,General,Moderate
+D3037,GERD,General,Moderate
+D3038,Chronic cholestasis,General,Moderate
+D3039,Drug Reaction,General,Moderate
+D3040,Peptic ulcer diseae,General,Moderate
+D3041,AIDS,General,Moderate
+D3042,Diabetes,General,Moderate
+D3043,Gastroenteritis,General,Moderate
+D3044,Bronchial Asthma,General,Moderate
+D3045,Hypertension,General,Moderate
+D3046,Migraine,General,Moderate
+D3047,Cervical spondylosis,General,Moderate
+D3048,Paralysis (brain hemorrhage),General,Moderate
+D3049,Jaundice,General,Moderate
+D3050,Malaria,General,Moderate
+D3051,Chicken pox,General,Moderate
+D3052,Dengue,General,Moderate
+D3053,Typhoid,General,Moderate
+D3054,hepatitis A,General,Moderate
+D3055,Hepatitis B,General,Moderate
+D3056,Hepatitis C,General,Moderate
+D3057,Hepatitis D,General,Moderate
+D3058,Hepatitis E,General,Moderate
+D3059,Alcoholic hepatitis,General,Moderate
+D3060,Tuberculosis,General,Moderate
+D3061,Common Cold,General,Moderate
+D3062,Pneumonia,General,Moderate
+D3063,Dimorphic hemmorhoids(piles),General,Moderate
+D3064,Heart attack,General,Moderate
+D3065,Varicose veins,General,Moderate
+D3066,Hypothyroidism,General,Moderate
+D3067,Hyperthyroidism,General,Moderate
+D3068,Hypoglycemia,General,Moderate
+D3069,Osteoarthristis,General,Moderate
+D3070,Arthritis,General,Moderate
+D3071,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3072,Acne,General,Moderate
+D3073,Urinary tract infection,General,Moderate
+D3074,Psoriasis,General,Moderate
+D3075,Impetigo,General,Moderate
+D3076,Fungal infection,General,Moderate
+D3077,Allergy,General,Moderate
+D3078,GERD,General,Moderate
+D3079,Chronic cholestasis,General,Moderate
+D3080,Drug Reaction,General,Moderate
+D3081,Peptic ulcer diseae,General,Moderate
+D3082,AIDS,General,Moderate
+D3083,Diabetes,General,Moderate
+D3084,Gastroenteritis,General,Moderate
+D3085,Bronchial Asthma,General,Moderate
+D3086,Hypertension,General,Moderate
+D3087,Migraine,General,Moderate
+D3088,Cervical spondylosis,General,Moderate
+D3089,Paralysis (brain hemorrhage),General,Moderate
+D3090,Jaundice,General,Moderate
+D3091,Malaria,General,Moderate
+D3092,Chicken pox,General,Moderate
+D3093,Dengue,General,Moderate
+D3094,Typhoid,General,Moderate
+D3095,hepatitis A,General,Moderate
+D3096,Hepatitis B,General,Moderate
+D3097,Hepatitis C,General,Moderate
+D3098,Hepatitis D,General,Moderate
+D3099,Hepatitis E,General,Moderate
+D3100,Alcoholic hepatitis,General,Moderate
+D3101,Tuberculosis,General,Moderate
+D3102,Common Cold,General,Moderate
+D3103,Pneumonia,General,Moderate
+D3104,Dimorphic hemmorhoids(piles),General,Moderate
+D3105,Heart attack,General,Moderate
+D3106,Varicose veins,General,Moderate
+D3107,Hypothyroidism,General,Moderate
+D3108,Hyperthyroidism,General,Moderate
+D3109,Hypoglycemia,General,Moderate
+D3110,Osteoarthristis,General,Moderate
+D3111,Arthritis,General,Moderate
+D3112,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3113,Acne,General,Moderate
+D3114,Urinary tract infection,General,Moderate
+D3115,Psoriasis,General,Moderate
+D3116,Impetigo,General,Moderate
+D3117,Fungal infection,General,Moderate
+D3118,Allergy,General,Moderate
+D3119,GERD,General,Moderate
+D3120,Chronic cholestasis,General,Moderate
+D3121,Drug Reaction,General,Moderate
+D3122,Peptic ulcer diseae,General,Moderate
+D3123,AIDS,General,Moderate
+D3124,Diabetes,General,Moderate
+D3125,Gastroenteritis,General,Moderate
+D3126,Bronchial Asthma,General,Moderate
+D3127,Hypertension,General,Moderate
+D3128,Migraine,General,Moderate
+D3129,Cervical spondylosis,General,Moderate
+D3130,Paralysis (brain hemorrhage),General,Moderate
+D3131,Jaundice,General,Moderate
+D3132,Malaria,General,Moderate
+D3133,Chicken pox,General,Moderate
+D3134,Dengue,General,Moderate
+D3135,Typhoid,General,Moderate
+D3136,hepatitis A,General,Moderate
+D3137,Hepatitis B,General,Moderate
+D3138,Hepatitis C,General,Moderate
+D3139,Hepatitis D,General,Moderate
+D3140,Hepatitis E,General,Moderate
+D3141,Alcoholic hepatitis,General,Moderate
+D3142,Tuberculosis,General,Moderate
+D3143,Common Cold,General,Moderate
+D3144,Pneumonia,General,Moderate
+D3145,Dimorphic hemmorhoids(piles),General,Moderate
+D3146,Heart attack,General,Moderate
+D3147,Varicose veins,General,Moderate
+D3148,Hypothyroidism,General,Moderate
+D3149,Hyperthyroidism,General,Moderate
+D3150,Hypoglycemia,General,Moderate
+D3151,Osteoarthristis,General,Moderate
+D3152,Arthritis,General,Moderate
+D3153,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3154,Acne,General,Moderate
+D3155,Urinary tract infection,General,Moderate
+D3156,Psoriasis,General,Moderate
+D3157,Impetigo,General,Moderate
+D3158,Fungal infection,General,Moderate
+D3159,Allergy,General,Moderate
+D3160,GERD,General,Moderate
+D3161,Chronic cholestasis,General,Moderate
+D3162,Drug Reaction,General,Moderate
+D3163,Peptic ulcer diseae,General,Moderate
+D3164,AIDS,General,Moderate
+D3165,Diabetes,General,Moderate
+D3166,Gastroenteritis,General,Moderate
+D3167,Bronchial Asthma,General,Moderate
+D3168,Hypertension,General,Moderate
+D3169,Migraine,General,Moderate
+D3170,Cervical spondylosis,General,Moderate
+D3171,Paralysis (brain hemorrhage),General,Moderate
+D3172,Jaundice,General,Moderate
+D3173,Malaria,General,Moderate
+D3174,Chicken pox,General,Moderate
+D3175,Dengue,General,Moderate
+D3176,Typhoid,General,Moderate
+D3177,hepatitis A,General,Moderate
+D3178,Hepatitis B,General,Moderate
+D3179,Hepatitis C,General,Moderate
+D3180,Hepatitis D,General,Moderate
+D3181,Hepatitis E,General,Moderate
+D3182,Alcoholic hepatitis,General,Moderate
+D3183,Tuberculosis,General,Moderate
+D3184,Common Cold,General,Moderate
+D3185,Pneumonia,General,Moderate
+D3186,Dimorphic hemmorhoids(piles),General,Moderate
+D3187,Heart attack,General,Moderate
+D3188,Varicose veins,General,Moderate
+D3189,Hypothyroidism,General,Moderate
+D3190,Hyperthyroidism,General,Moderate
+D3191,Hypoglycemia,General,Moderate
+D3192,Osteoarthristis,General,Moderate
+D3193,Arthritis,General,Moderate
+D3194,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3195,Acne,General,Moderate
+D3196,Urinary tract infection,General,Moderate
+D3197,Psoriasis,General,Moderate
+D3198,Impetigo,General,Moderate
+D3199,Fungal infection,General,Moderate
+D3200,Allergy,General,Moderate
+D3201,GERD,General,Moderate
+D3202,Chronic cholestasis,General,Moderate
+D3203,Drug Reaction,General,Moderate
+D3204,Peptic ulcer diseae,General,Moderate
+D3205,AIDS,General,Moderate
+D3206,Diabetes,General,Moderate
+D3207,Gastroenteritis,General,Moderate
+D3208,Bronchial Asthma,General,Moderate
+D3209,Hypertension,General,Moderate
+D3210,Migraine,General,Moderate
+D3211,Cervical spondylosis,General,Moderate
+D3212,Paralysis (brain hemorrhage),General,Moderate
+D3213,Jaundice,General,Moderate
+D3214,Malaria,General,Moderate
+D3215,Chicken pox,General,Moderate
+D3216,Dengue,General,Moderate
+D3217,Typhoid,General,Moderate
+D3218,hepatitis A,General,Moderate
+D3219,Hepatitis B,General,Moderate
+D3220,Hepatitis C,General,Moderate
+D3221,Hepatitis D,General,Moderate
+D3222,Hepatitis E,General,Moderate
+D3223,Alcoholic hepatitis,General,Moderate
+D3224,Tuberculosis,General,Moderate
+D3225,Common Cold,General,Moderate
+D3226,Pneumonia,General,Moderate
+D3227,Dimorphic hemmorhoids(piles),General,Moderate
+D3228,Heart attack,General,Moderate
+D3229,Varicose veins,General,Moderate
+D3230,Hypothyroidism,General,Moderate
+D3231,Hyperthyroidism,General,Moderate
+D3232,Hypoglycemia,General,Moderate
+D3233,Osteoarthristis,General,Moderate
+D3234,Arthritis,General,Moderate
+D3235,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3236,Acne,General,Moderate
+D3237,Urinary tract infection,General,Moderate
+D3238,Psoriasis,General,Moderate
+D3239,Impetigo,General,Moderate
+D3240,Fungal infection,General,Moderate
+D3241,Allergy,General,Moderate
+D3242,GERD,General,Moderate
+D3243,Chronic cholestasis,General,Moderate
+D3244,Drug Reaction,General,Moderate
+D3245,Peptic ulcer diseae,General,Moderate
+D3246,AIDS,General,Moderate
+D3247,Diabetes,General,Moderate
+D3248,Gastroenteritis,General,Moderate
+D3249,Bronchial Asthma,General,Moderate
+D3250,Hypertension,General,Moderate
+D3251,Migraine,General,Moderate
+D3252,Cervical spondylosis,General,Moderate
+D3253,Paralysis (brain hemorrhage),General,Moderate
+D3254,Jaundice,General,Moderate
+D3255,Malaria,General,Moderate
+D3256,Chicken pox,General,Moderate
+D3257,Dengue,General,Moderate
+D3258,Typhoid,General,Moderate
+D3259,hepatitis A,General,Moderate
+D3260,Hepatitis B,General,Moderate
+D3261,Hepatitis C,General,Moderate
+D3262,Hepatitis D,General,Moderate
+D3263,Hepatitis E,General,Moderate
+D3264,Alcoholic hepatitis,General,Moderate
+D3265,Tuberculosis,General,Moderate
+D3266,Common Cold,General,Moderate
+D3267,Pneumonia,General,Moderate
+D3268,Dimorphic hemmorhoids(piles),General,Moderate
+D3269,Heart attack,General,Moderate
+D3270,Varicose veins,General,Moderate
+D3271,Hypothyroidism,General,Moderate
+D3272,Hyperthyroidism,General,Moderate
+D3273,Hypoglycemia,General,Moderate
+D3274,Osteoarthristis,General,Moderate
+D3275,Arthritis,General,Moderate
+D3276,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3277,Acne,General,Moderate
+D3278,Urinary tract infection,General,Moderate
+D3279,Psoriasis,General,Moderate
+D3280,Impetigo,General,Moderate
+D3281,Fungal infection,General,Moderate
+D3282,Allergy,General,Moderate
+D3283,GERD,General,Moderate
+D3284,Chronic cholestasis,General,Moderate
+D3285,Drug Reaction,General,Moderate
+D3286,Peptic ulcer diseae,General,Moderate
+D3287,AIDS,General,Moderate
+D3288,Diabetes,General,Moderate
+D3289,Gastroenteritis,General,Moderate
+D3290,Bronchial Asthma,General,Moderate
+D3291,Hypertension,General,Moderate
+D3292,Migraine,General,Moderate
+D3293,Cervical spondylosis,General,Moderate
+D3294,Paralysis (brain hemorrhage),General,Moderate
+D3295,Jaundice,General,Moderate
+D3296,Malaria,General,Moderate
+D3297,Chicken pox,General,Moderate
+D3298,Dengue,General,Moderate
+D3299,Typhoid,General,Moderate
+D3300,hepatitis A,General,Moderate
+D3301,Hepatitis B,General,Moderate
+D3302,Hepatitis C,General,Moderate
+D3303,Hepatitis D,General,Moderate
+D3304,Hepatitis E,General,Moderate
+D3305,Alcoholic hepatitis,General,Moderate
+D3306,Tuberculosis,General,Moderate
+D3307,Common Cold,General,Moderate
+D3308,Pneumonia,General,Moderate
+D3309,Dimorphic hemmorhoids(piles),General,Moderate
+D3310,Heart attack,General,Moderate
+D3311,Varicose veins,General,Moderate
+D3312,Hypothyroidism,General,Moderate
+D3313,Hyperthyroidism,General,Moderate
+D3314,Hypoglycemia,General,Moderate
+D3315,Osteoarthristis,General,Moderate
+D3316,Arthritis,General,Moderate
+D3317,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3318,Acne,General,Moderate
+D3319,Urinary tract infection,General,Moderate
+D3320,Psoriasis,General,Moderate
+D3321,Impetigo,General,Moderate
+D3322,Fungal infection,General,Moderate
+D3323,Allergy,General,Moderate
+D3324,GERD,General,Moderate
+D3325,Chronic cholestasis,General,Moderate
+D3326,Drug Reaction,General,Moderate
+D3327,Peptic ulcer diseae,General,Moderate
+D3328,AIDS,General,Moderate
+D3329,Diabetes,General,Moderate
+D3330,Gastroenteritis,General,Moderate
+D3331,Bronchial Asthma,General,Moderate
+D3332,Hypertension,General,Moderate
+D3333,Migraine,General,Moderate
+D3334,Cervical spondylosis,General,Moderate
+D3335,Paralysis (brain hemorrhage),General,Moderate
+D3336,Jaundice,General,Moderate
+D3337,Malaria,General,Moderate
+D3338,Chicken pox,General,Moderate
+D3339,Dengue,General,Moderate
+D3340,Typhoid,General,Moderate
+D3341,hepatitis A,General,Moderate
+D3342,Hepatitis B,General,Moderate
+D3343,Hepatitis C,General,Moderate
+D3344,Hepatitis D,General,Moderate
+D3345,Hepatitis E,General,Moderate
+D3346,Alcoholic hepatitis,General,Moderate
+D3347,Tuberculosis,General,Moderate
+D3348,Common Cold,General,Moderate
+D3349,Pneumonia,General,Moderate
+D3350,Dimorphic hemmorhoids(piles),General,Moderate
+D3351,Heart attack,General,Moderate
+D3352,Varicose veins,General,Moderate
+D3353,Hypothyroidism,General,Moderate
+D3354,Hyperthyroidism,General,Moderate
+D3355,Hypoglycemia,General,Moderate
+D3356,Osteoarthristis,General,Moderate
+D3357,Arthritis,General,Moderate
+D3358,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3359,Acne,General,Moderate
+D3360,Urinary tract infection,General,Moderate
+D3361,Psoriasis,General,Moderate
+D3362,Impetigo,General,Moderate
+D3363,Fungal infection,General,Moderate
+D3364,Allergy,General,Moderate
+D3365,GERD,General,Moderate
+D3366,Chronic cholestasis,General,Moderate
+D3367,Drug Reaction,General,Moderate
+D3368,Peptic ulcer diseae,General,Moderate
+D3369,AIDS,General,Moderate
+D3370,Diabetes,General,Moderate
+D3371,Gastroenteritis,General,Moderate
+D3372,Bronchial Asthma,General,Moderate
+D3373,Hypertension,General,Moderate
+D3374,Migraine,General,Moderate
+D3375,Cervical spondylosis,General,Moderate
+D3376,Paralysis (brain hemorrhage),General,Moderate
+D3377,Jaundice,General,Moderate
+D3378,Malaria,General,Moderate
+D3379,Chicken pox,General,Moderate
+D3380,Dengue,General,Moderate
+D3381,Typhoid,General,Moderate
+D3382,hepatitis A,General,Moderate
+D3383,Hepatitis B,General,Moderate
+D3384,Hepatitis C,General,Moderate
+D3385,Hepatitis D,General,Moderate
+D3386,Hepatitis E,General,Moderate
+D3387,Alcoholic hepatitis,General,Moderate
+D3388,Tuberculosis,General,Moderate
+D3389,Common Cold,General,Moderate
+D3390,Pneumonia,General,Moderate
+D3391,Dimorphic hemmorhoids(piles),General,Moderate
+D3392,Heart attack,General,Moderate
+D3393,Varicose veins,General,Moderate
+D3394,Hypothyroidism,General,Moderate
+D3395,Hyperthyroidism,General,Moderate
+D3396,Hypoglycemia,General,Moderate
+D3397,Osteoarthristis,General,Moderate
+D3398,Arthritis,General,Moderate
+D3399,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3400,Acne,General,Moderate
+D3401,Urinary tract infection,General,Moderate
+D3402,Psoriasis,General,Moderate
+D3403,Impetigo,General,Moderate
+D3404,Fungal infection,General,Moderate
+D3405,Allergy,General,Moderate
+D3406,GERD,General,Moderate
+D3407,Chronic cholestasis,General,Moderate
+D3408,Drug Reaction,General,Moderate
+D3409,Peptic ulcer diseae,General,Moderate
+D3410,AIDS,General,Moderate
+D3411,Diabetes,General,Moderate
+D3412,Gastroenteritis,General,Moderate
+D3413,Bronchial Asthma,General,Moderate
+D3414,Hypertension,General,Moderate
+D3415,Migraine,General,Moderate
+D3416,Cervical spondylosis,General,Moderate
+D3417,Paralysis (brain hemorrhage),General,Moderate
+D3418,Jaundice,General,Moderate
+D3419,Malaria,General,Moderate
+D3420,Chicken pox,General,Moderate
+D3421,Dengue,General,Moderate
+D3422,Typhoid,General,Moderate
+D3423,hepatitis A,General,Moderate
+D3424,Hepatitis B,General,Moderate
+D3425,Hepatitis C,General,Moderate
+D3426,Hepatitis D,General,Moderate
+D3427,Hepatitis E,General,Moderate
+D3428,Alcoholic hepatitis,General,Moderate
+D3429,Tuberculosis,General,Moderate
+D3430,Common Cold,General,Moderate
+D3431,Pneumonia,General,Moderate
+D3432,Dimorphic hemmorhoids(piles),General,Moderate
+D3433,Heart attack,General,Moderate
+D3434,Varicose veins,General,Moderate
+D3435,Hypothyroidism,General,Moderate
+D3436,Hyperthyroidism,General,Moderate
+D3437,Hypoglycemia,General,Moderate
+D3438,Osteoarthristis,General,Moderate
+D3439,Arthritis,General,Moderate
+D3440,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3441,Acne,General,Moderate
+D3442,Urinary tract infection,General,Moderate
+D3443,Psoriasis,General,Moderate
+D3444,Impetigo,General,Moderate
+D3445,Fungal infection,General,Moderate
+D3446,Allergy,General,Moderate
+D3447,GERD,General,Moderate
+D3448,Chronic cholestasis,General,Moderate
+D3449,Drug Reaction,General,Moderate
+D3450,Peptic ulcer diseae,General,Moderate
+D3451,AIDS,General,Moderate
+D3452,Diabetes,General,Moderate
+D3453,Gastroenteritis,General,Moderate
+D3454,Bronchial Asthma,General,Moderate
+D3455,Hypertension,General,Moderate
+D3456,Migraine,General,Moderate
+D3457,Cervical spondylosis,General,Moderate
+D3458,Paralysis (brain hemorrhage),General,Moderate
+D3459,Jaundice,General,Moderate
+D3460,Malaria,General,Moderate
+D3461,Chicken pox,General,Moderate
+D3462,Dengue,General,Moderate
+D3463,Typhoid,General,Moderate
+D3464,hepatitis A,General,Moderate
+D3465,Hepatitis B,General,Moderate
+D3466,Hepatitis C,General,Moderate
+D3467,Hepatitis D,General,Moderate
+D3468,Hepatitis E,General,Moderate
+D3469,Alcoholic hepatitis,General,Moderate
+D3470,Tuberculosis,General,Moderate
+D3471,Common Cold,General,Moderate
+D3472,Pneumonia,General,Moderate
+D3473,Dimorphic hemmorhoids(piles),General,Moderate
+D3474,Heart attack,General,Moderate
+D3475,Varicose veins,General,Moderate
+D3476,Hypothyroidism,General,Moderate
+D3477,Hyperthyroidism,General,Moderate
+D3478,Hypoglycemia,General,Moderate
+D3479,Osteoarthristis,General,Moderate
+D3480,Arthritis,General,Moderate
+D3481,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3482,Acne,General,Moderate
+D3483,Urinary tract infection,General,Moderate
+D3484,Psoriasis,General,Moderate
+D3485,Impetigo,General,Moderate
+D3486,Fungal infection,General,Moderate
+D3487,Allergy,General,Moderate
+D3488,GERD,General,Moderate
+D3489,Chronic cholestasis,General,Moderate
+D3490,Drug Reaction,General,Moderate
+D3491,Peptic ulcer diseae,General,Moderate
+D3492,AIDS,General,Moderate
+D3493,Diabetes,General,Moderate
+D3494,Gastroenteritis,General,Moderate
+D3495,Bronchial Asthma,General,Moderate
+D3496,Hypertension,General,Moderate
+D3497,Migraine,General,Moderate
+D3498,Cervical spondylosis,General,Moderate
+D3499,Paralysis (brain hemorrhage),General,Moderate
+D3500,Jaundice,General,Moderate
+D3501,Malaria,General,Moderate
+D3502,Chicken pox,General,Moderate
+D3503,Dengue,General,Moderate
+D3504,Typhoid,General,Moderate
+D3505,hepatitis A,General,Moderate
+D3506,Hepatitis B,General,Moderate
+D3507,Hepatitis C,General,Moderate
+D3508,Hepatitis D,General,Moderate
+D3509,Hepatitis E,General,Moderate
+D3510,Alcoholic hepatitis,General,Moderate
+D3511,Tuberculosis,General,Moderate
+D3512,Common Cold,General,Moderate
+D3513,Pneumonia,General,Moderate
+D3514,Dimorphic hemmorhoids(piles),General,Moderate
+D3515,Heart attack,General,Moderate
+D3516,Varicose veins,General,Moderate
+D3517,Hypothyroidism,General,Moderate
+D3518,Hyperthyroidism,General,Moderate
+D3519,Hypoglycemia,General,Moderate
+D3520,Osteoarthristis,General,Moderate
+D3521,Arthritis,General,Moderate
+D3522,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3523,Acne,General,Moderate
+D3524,Urinary tract infection,General,Moderate
+D3525,Psoriasis,General,Moderate
+D3526,Impetigo,General,Moderate
+D3527,Fungal infection,General,Moderate
+D3528,Allergy,General,Moderate
+D3529,GERD,General,Moderate
+D3530,Chronic cholestasis,General,Moderate
+D3531,Drug Reaction,General,Moderate
+D3532,Peptic ulcer diseae,General,Moderate
+D3533,AIDS,General,Moderate
+D3534,Diabetes,General,Moderate
+D3535,Gastroenteritis,General,Moderate
+D3536,Bronchial Asthma,General,Moderate
+D3537,Hypertension,General,Moderate
+D3538,Migraine,General,Moderate
+D3539,Cervical spondylosis,General,Moderate
+D3540,Paralysis (brain hemorrhage),General,Moderate
+D3541,Jaundice,General,Moderate
+D3542,Malaria,General,Moderate
+D3543,Chicken pox,General,Moderate
+D3544,Dengue,General,Moderate
+D3545,Typhoid,General,Moderate
+D3546,hepatitis A,General,Moderate
+D3547,Hepatitis B,General,Moderate
+D3548,Hepatitis C,General,Moderate
+D3549,Hepatitis D,General,Moderate
+D3550,Hepatitis E,General,Moderate
+D3551,Alcoholic hepatitis,General,Moderate
+D3552,Tuberculosis,General,Moderate
+D3553,Common Cold,General,Moderate
+D3554,Pneumonia,General,Moderate
+D3555,Dimorphic hemmorhoids(piles),General,Moderate
+D3556,Heart attack,General,Moderate
+D3557,Varicose veins,General,Moderate
+D3558,Hypothyroidism,General,Moderate
+D3559,Hyperthyroidism,General,Moderate
+D3560,Hypoglycemia,General,Moderate
+D3561,Osteoarthristis,General,Moderate
+D3562,Arthritis,General,Moderate
+D3563,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3564,Acne,General,Moderate
+D3565,Urinary tract infection,General,Moderate
+D3566,Psoriasis,General,Moderate
+D3567,Impetigo,General,Moderate
+D3568,Fungal infection,General,Moderate
+D3569,Allergy,General,Moderate
+D3570,GERD,General,Moderate
+D3571,Chronic cholestasis,General,Moderate
+D3572,Drug Reaction,General,Moderate
+D3573,Peptic ulcer diseae,General,Moderate
+D3574,AIDS,General,Moderate
+D3575,Diabetes,General,Moderate
+D3576,Gastroenteritis,General,Moderate
+D3577,Bronchial Asthma,General,Moderate
+D3578,Hypertension,General,Moderate
+D3579,Migraine,General,Moderate
+D3580,Cervical spondylosis,General,Moderate
+D3581,Paralysis (brain hemorrhage),General,Moderate
+D3582,Jaundice,General,Moderate
+D3583,Malaria,General,Moderate
+D3584,Chicken pox,General,Moderate
+D3585,Dengue,General,Moderate
+D3586,Typhoid,General,Moderate
+D3587,hepatitis A,General,Moderate
+D3588,Hepatitis B,General,Moderate
+D3589,Hepatitis C,General,Moderate
+D3590,Hepatitis D,General,Moderate
+D3591,Hepatitis E,General,Moderate
+D3592,Alcoholic hepatitis,General,Moderate
+D3593,Tuberculosis,General,Moderate
+D3594,Common Cold,General,Moderate
+D3595,Pneumonia,General,Moderate
+D3596,Dimorphic hemmorhoids(piles),General,Moderate
+D3597,Heart attack,General,Moderate
+D3598,Varicose veins,General,Moderate
+D3599,Hypothyroidism,General,Moderate
+D3600,Hyperthyroidism,General,Moderate
+D3601,Hypoglycemia,General,Moderate
+D3602,Osteoarthristis,General,Moderate
+D3603,Arthritis,General,Moderate
+D3604,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3605,Acne,General,Moderate
+D3606,Urinary tract infection,General,Moderate
+D3607,Psoriasis,General,Moderate
+D3608,Impetigo,General,Moderate
+D3609,Fungal infection,General,Moderate
+D3610,Allergy,General,Moderate
+D3611,GERD,General,Moderate
+D3612,Chronic cholestasis,General,Moderate
+D3613,Drug Reaction,General,Moderate
+D3614,Peptic ulcer diseae,General,Moderate
+D3615,AIDS,General,Moderate
+D3616,Diabetes,General,Moderate
+D3617,Gastroenteritis,General,Moderate
+D3618,Bronchial Asthma,General,Moderate
+D3619,Hypertension,General,Moderate
+D3620,Migraine,General,Moderate
+D3621,Cervical spondylosis,General,Moderate
+D3622,Paralysis (brain hemorrhage),General,Moderate
+D3623,Jaundice,General,Moderate
+D3624,Malaria,General,Moderate
+D3625,Chicken pox,General,Moderate
+D3626,Dengue,General,Moderate
+D3627,Typhoid,General,Moderate
+D3628,hepatitis A,General,Moderate
+D3629,Hepatitis B,General,Moderate
+D3630,Hepatitis C,General,Moderate
+D3631,Hepatitis D,General,Moderate
+D3632,Hepatitis E,General,Moderate
+D3633,Alcoholic hepatitis,General,Moderate
+D3634,Tuberculosis,General,Moderate
+D3635,Common Cold,General,Moderate
+D3636,Pneumonia,General,Moderate
+D3637,Dimorphic hemmorhoids(piles),General,Moderate
+D3638,Heart attack,General,Moderate
+D3639,Varicose veins,General,Moderate
+D3640,Hypothyroidism,General,Moderate
+D3641,Hyperthyroidism,General,Moderate
+D3642,Hypoglycemia,General,Moderate
+D3643,Osteoarthristis,General,Moderate
+D3644,Arthritis,General,Moderate
+D3645,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3646,Acne,General,Moderate
+D3647,Urinary tract infection,General,Moderate
+D3648,Psoriasis,General,Moderate
+D3649,Impetigo,General,Moderate
+D3650,Fungal infection,General,Moderate
+D3651,Allergy,General,Moderate
+D3652,GERD,General,Moderate
+D3653,Chronic cholestasis,General,Moderate
+D3654,Drug Reaction,General,Moderate
+D3655,Peptic ulcer diseae,General,Moderate
+D3656,AIDS,General,Moderate
+D3657,Diabetes,General,Moderate
+D3658,Gastroenteritis,General,Moderate
+D3659,Bronchial Asthma,General,Moderate
+D3660,Hypertension,General,Moderate
+D3661,Migraine,General,Moderate
+D3662,Cervical spondylosis,General,Moderate
+D3663,Paralysis (brain hemorrhage),General,Moderate
+D3664,Jaundice,General,Moderate
+D3665,Malaria,General,Moderate
+D3666,Chicken pox,General,Moderate
+D3667,Dengue,General,Moderate
+D3668,Typhoid,General,Moderate
+D3669,hepatitis A,General,Moderate
+D3670,Hepatitis B,General,Moderate
+D3671,Hepatitis C,General,Moderate
+D3672,Hepatitis D,General,Moderate
+D3673,Hepatitis E,General,Moderate
+D3674,Alcoholic hepatitis,General,Moderate
+D3675,Tuberculosis,General,Moderate
+D3676,Common Cold,General,Moderate
+D3677,Pneumonia,General,Moderate
+D3678,Dimorphic hemmorhoids(piles),General,Moderate
+D3679,Heart attack,General,Moderate
+D3680,Varicose veins,General,Moderate
+D3681,Hypothyroidism,General,Moderate
+D3682,Hyperthyroidism,General,Moderate
+D3683,Hypoglycemia,General,Moderate
+D3684,Osteoarthristis,General,Moderate
+D3685,Arthritis,General,Moderate
+D3686,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3687,Acne,General,Moderate
+D3688,Urinary tract infection,General,Moderate
+D3689,Psoriasis,General,Moderate
+D3690,Impetigo,General,Moderate
+D3691,Fungal infection,General,Moderate
+D3692,Allergy,General,Moderate
+D3693,GERD,General,Moderate
+D3694,Chronic cholestasis,General,Moderate
+D3695,Drug Reaction,General,Moderate
+D3696,Peptic ulcer diseae,General,Moderate
+D3697,AIDS,General,Moderate
+D3698,Diabetes,General,Moderate
+D3699,Gastroenteritis,General,Moderate
+D3700,Bronchial Asthma,General,Moderate
+D3701,Hypertension,General,Moderate
+D3702,Migraine,General,Moderate
+D3703,Cervical spondylosis,General,Moderate
+D3704,Paralysis (brain hemorrhage),General,Moderate
+D3705,Jaundice,General,Moderate
+D3706,Malaria,General,Moderate
+D3707,Chicken pox,General,Moderate
+D3708,Dengue,General,Moderate
+D3709,Typhoid,General,Moderate
+D3710,hepatitis A,General,Moderate
+D3711,Hepatitis B,General,Moderate
+D3712,Hepatitis C,General,Moderate
+D3713,Hepatitis D,General,Moderate
+D3714,Hepatitis E,General,Moderate
+D3715,Alcoholic hepatitis,General,Moderate
+D3716,Tuberculosis,General,Moderate
+D3717,Common Cold,General,Moderate
+D3718,Pneumonia,General,Moderate
+D3719,Dimorphic hemmorhoids(piles),General,Moderate
+D3720,Heart attack,General,Moderate
+D3721,Varicose veins,General,Moderate
+D3722,Hypothyroidism,General,Moderate
+D3723,Hyperthyroidism,General,Moderate
+D3724,Hypoglycemia,General,Moderate
+D3725,Osteoarthristis,General,Moderate
+D3726,Arthritis,General,Moderate
+D3727,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3728,Acne,General,Moderate
+D3729,Urinary tract infection,General,Moderate
+D3730,Psoriasis,General,Moderate
+D3731,Impetigo,General,Moderate
+D3732,Fungal infection,General,Moderate
+D3733,Allergy,General,Moderate
+D3734,GERD,General,Moderate
+D3735,Chronic cholestasis,General,Moderate
+D3736,Drug Reaction,General,Moderate
+D3737,Peptic ulcer diseae,General,Moderate
+D3738,AIDS,General,Moderate
+D3739,Diabetes,General,Moderate
+D3740,Gastroenteritis,General,Moderate
+D3741,Bronchial Asthma,General,Moderate
+D3742,Hypertension,General,Moderate
+D3743,Migraine,General,Moderate
+D3744,Cervical spondylosis,General,Moderate
+D3745,Paralysis (brain hemorrhage),General,Moderate
+D3746,Jaundice,General,Moderate
+D3747,Malaria,General,Moderate
+D3748,Chicken pox,General,Moderate
+D3749,Dengue,General,Moderate
+D3750,Typhoid,General,Moderate
+D3751,hepatitis A,General,Moderate
+D3752,Hepatitis B,General,Moderate
+D3753,Hepatitis C,General,Moderate
+D3754,Hepatitis D,General,Moderate
+D3755,Hepatitis E,General,Moderate
+D3756,Alcoholic hepatitis,General,Moderate
+D3757,Tuberculosis,General,Moderate
+D3758,Common Cold,General,Moderate
+D3759,Pneumonia,General,Moderate
+D3760,Dimorphic hemmorhoids(piles),General,Moderate
+D3761,Heart attack,General,Moderate
+D3762,Varicose veins,General,Moderate
+D3763,Hypothyroidism,General,Moderate
+D3764,Hyperthyroidism,General,Moderate
+D3765,Hypoglycemia,General,Moderate
+D3766,Osteoarthristis,General,Moderate
+D3767,Arthritis,General,Moderate
+D3768,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3769,Acne,General,Moderate
+D3770,Urinary tract infection,General,Moderate
+D3771,Psoriasis,General,Moderate
+D3772,Impetigo,General,Moderate
+D3773,Fungal infection,General,Moderate
+D3774,Allergy,General,Moderate
+D3775,GERD,General,Moderate
+D3776,Chronic cholestasis,General,Moderate
+D3777,Drug Reaction,General,Moderate
+D3778,Peptic ulcer diseae,General,Moderate
+D3779,AIDS,General,Moderate
+D3780,Diabetes,General,Moderate
+D3781,Gastroenteritis,General,Moderate
+D3782,Bronchial Asthma,General,Moderate
+D3783,Hypertension,General,Moderate
+D3784,Migraine,General,Moderate
+D3785,Cervical spondylosis,General,Moderate
+D3786,Paralysis (brain hemorrhage),General,Moderate
+D3787,Jaundice,General,Moderate
+D3788,Malaria,General,Moderate
+D3789,Chicken pox,General,Moderate
+D3790,Dengue,General,Moderate
+D3791,Typhoid,General,Moderate
+D3792,hepatitis A,General,Moderate
+D3793,Hepatitis B,General,Moderate
+D3794,Hepatitis C,General,Moderate
+D3795,Hepatitis D,General,Moderate
+D3796,Hepatitis E,General,Moderate
+D3797,Alcoholic hepatitis,General,Moderate
+D3798,Tuberculosis,General,Moderate
+D3799,Common Cold,General,Moderate
+D3800,Pneumonia,General,Moderate
+D3801,Dimorphic hemmorhoids(piles),General,Moderate
+D3802,Heart attack,General,Moderate
+D3803,Varicose veins,General,Moderate
+D3804,Hypothyroidism,General,Moderate
+D3805,Hyperthyroidism,General,Moderate
+D3806,Hypoglycemia,General,Moderate
+D3807,Osteoarthristis,General,Moderate
+D3808,Arthritis,General,Moderate
+D3809,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3810,Acne,General,Moderate
+D3811,Urinary tract infection,General,Moderate
+D3812,Psoriasis,General,Moderate
+D3813,Impetigo,General,Moderate
+D3814,Fungal infection,General,Moderate
+D3815,Allergy,General,Moderate
+D3816,GERD,General,Moderate
+D3817,Chronic cholestasis,General,Moderate
+D3818,Drug Reaction,General,Moderate
+D3819,Peptic ulcer diseae,General,Moderate
+D3820,AIDS,General,Moderate
+D3821,Diabetes,General,Moderate
+D3822,Gastroenteritis,General,Moderate
+D3823,Bronchial Asthma,General,Moderate
+D3824,Hypertension,General,Moderate
+D3825,Migraine,General,Moderate
+D3826,Cervical spondylosis,General,Moderate
+D3827,Paralysis (brain hemorrhage),General,Moderate
+D3828,Jaundice,General,Moderate
+D3829,Malaria,General,Moderate
+D3830,Chicken pox,General,Moderate
+D3831,Dengue,General,Moderate
+D3832,Typhoid,General,Moderate
+D3833,hepatitis A,General,Moderate
+D3834,Hepatitis B,General,Moderate
+D3835,Hepatitis C,General,Moderate
+D3836,Hepatitis D,General,Moderate
+D3837,Hepatitis E,General,Moderate
+D3838,Alcoholic hepatitis,General,Moderate
+D3839,Tuberculosis,General,Moderate
+D3840,Common Cold,General,Moderate
+D3841,Pneumonia,General,Moderate
+D3842,Dimorphic hemmorhoids(piles),General,Moderate
+D3843,Heart attack,General,Moderate
+D3844,Varicose veins,General,Moderate
+D3845,Hypothyroidism,General,Moderate
+D3846,Hyperthyroidism,General,Moderate
+D3847,Hypoglycemia,General,Moderate
+D3848,Osteoarthristis,General,Moderate
+D3849,Arthritis,General,Moderate
+D3850,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3851,Acne,General,Moderate
+D3852,Urinary tract infection,General,Moderate
+D3853,Psoriasis,General,Moderate
+D3854,Impetigo,General,Moderate
+D3855,Fungal infection,General,Moderate
+D3856,Allergy,General,Moderate
+D3857,GERD,General,Moderate
+D3858,Chronic cholestasis,General,Moderate
+D3859,Drug Reaction,General,Moderate
+D3860,Peptic ulcer diseae,General,Moderate
+D3861,AIDS,General,Moderate
+D3862,Diabetes,General,Moderate
+D3863,Gastroenteritis,General,Moderate
+D3864,Bronchial Asthma,General,Moderate
+D3865,Hypertension,General,Moderate
+D3866,Migraine,General,Moderate
+D3867,Cervical spondylosis,General,Moderate
+D3868,Paralysis (brain hemorrhage),General,Moderate
+D3869,Jaundice,General,Moderate
+D3870,Malaria,General,Moderate
+D3871,Chicken pox,General,Moderate
+D3872,Dengue,General,Moderate
+D3873,Typhoid,General,Moderate
+D3874,hepatitis A,General,Moderate
+D3875,Hepatitis B,General,Moderate
+D3876,Hepatitis C,General,Moderate
+D3877,Hepatitis D,General,Moderate
+D3878,Hepatitis E,General,Moderate
+D3879,Alcoholic hepatitis,General,Moderate
+D3880,Tuberculosis,General,Moderate
+D3881,Common Cold,General,Moderate
+D3882,Pneumonia,General,Moderate
+D3883,Dimorphic hemmorhoids(piles),General,Moderate
+D3884,Heart attack,General,Moderate
+D3885,Varicose veins,General,Moderate
+D3886,Hypothyroidism,General,Moderate
+D3887,Hyperthyroidism,General,Moderate
+D3888,Hypoglycemia,General,Moderate
+D3889,Osteoarthristis,General,Moderate
+D3890,Arthritis,General,Moderate
+D3891,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3892,Acne,General,Moderate
+D3893,Urinary tract infection,General,Moderate
+D3894,Psoriasis,General,Moderate
+D3895,Impetigo,General,Moderate
+D3896,Fungal infection,General,Moderate
+D3897,Allergy,General,Moderate
+D3898,GERD,General,Moderate
+D3899,Chronic cholestasis,General,Moderate
+D3900,Drug Reaction,General,Moderate
+D3901,Peptic ulcer diseae,General,Moderate
+D3902,AIDS,General,Moderate
+D3903,Diabetes,General,Moderate
+D3904,Gastroenteritis,General,Moderate
+D3905,Bronchial Asthma,General,Moderate
+D3906,Hypertension,General,Moderate
+D3907,Migraine,General,Moderate
+D3908,Cervical spondylosis,General,Moderate
+D3909,Paralysis (brain hemorrhage),General,Moderate
+D3910,Jaundice,General,Moderate
+D3911,Malaria,General,Moderate
+D3912,Chicken pox,General,Moderate
+D3913,Dengue,General,Moderate
+D3914,Typhoid,General,Moderate
+D3915,hepatitis A,General,Moderate
+D3916,Hepatitis B,General,Moderate
+D3917,Hepatitis C,General,Moderate
+D3918,Hepatitis D,General,Moderate
+D3919,Hepatitis E,General,Moderate
+D3920,Alcoholic hepatitis,General,Moderate
+D3921,Tuberculosis,General,Moderate
+D3922,Common Cold,General,Moderate
+D3923,Pneumonia,General,Moderate
+D3924,Dimorphic hemmorhoids(piles),General,Moderate
+D3925,Heart attack,General,Moderate
+D3926,Varicose veins,General,Moderate
+D3927,Hypothyroidism,General,Moderate
+D3928,Hyperthyroidism,General,Moderate
+D3929,Hypoglycemia,General,Moderate
+D3930,Osteoarthristis,General,Moderate
+D3931,Arthritis,General,Moderate
+D3932,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3933,Acne,General,Moderate
+D3934,Urinary tract infection,General,Moderate
+D3935,Psoriasis,General,Moderate
+D3936,Impetigo,General,Moderate
+D3937,Fungal infection,General,Moderate
+D3938,Allergy,General,Moderate
+D3939,GERD,General,Moderate
+D3940,Chronic cholestasis,General,Moderate
+D3941,Drug Reaction,General,Moderate
+D3942,Peptic ulcer diseae,General,Moderate
+D3943,AIDS,General,Moderate
+D3944,Diabetes,General,Moderate
+D3945,Gastroenteritis,General,Moderate
+D3946,Bronchial Asthma,General,Moderate
+D3947,Hypertension,General,Moderate
+D3948,Migraine,General,Moderate
+D3949,Cervical spondylosis,General,Moderate
+D3950,Paralysis (brain hemorrhage),General,Moderate
+D3951,Jaundice,General,Moderate
+D3952,Malaria,General,Moderate
+D3953,Chicken pox,General,Moderate
+D3954,Dengue,General,Moderate
+D3955,Typhoid,General,Moderate
+D3956,hepatitis A,General,Moderate
+D3957,Hepatitis B,General,Moderate
+D3958,Hepatitis C,General,Moderate
+D3959,Hepatitis D,General,Moderate
+D3960,Hepatitis E,General,Moderate
+D3961,Alcoholic hepatitis,General,Moderate
+D3962,Tuberculosis,General,Moderate
+D3963,Common Cold,General,Moderate
+D3964,Pneumonia,General,Moderate
+D3965,Dimorphic hemmorhoids(piles),General,Moderate
+D3966,Heart attack,General,Moderate
+D3967,Varicose veins,General,Moderate
+D3968,Hypothyroidism,General,Moderate
+D3969,Hyperthyroidism,General,Moderate
+D3970,Hypoglycemia,General,Moderate
+D3971,Osteoarthristis,General,Moderate
+D3972,Arthritis,General,Moderate
+D3973,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D3974,Acne,General,Moderate
+D3975,Urinary tract infection,General,Moderate
+D3976,Psoriasis,General,Moderate
+D3977,Impetigo,General,Moderate
+D3978,Fungal infection,General,Moderate
+D3979,Allergy,General,Moderate
+D3980,GERD,General,Moderate
+D3981,Chronic cholestasis,General,Moderate
+D3982,Drug Reaction,General,Moderate
+D3983,Peptic ulcer diseae,General,Moderate
+D3984,AIDS,General,Moderate
+D3985,Diabetes,General,Moderate
+D3986,Gastroenteritis,General,Moderate
+D3987,Bronchial Asthma,General,Moderate
+D3988,Hypertension,General,Moderate
+D3989,Migraine,General,Moderate
+D3990,Cervical spondylosis,General,Moderate
+D3991,Paralysis (brain hemorrhage),General,Moderate
+D3992,Jaundice,General,Moderate
+D3993,Malaria,General,Moderate
+D3994,Chicken pox,General,Moderate
+D3995,Dengue,General,Moderate
+D3996,Typhoid,General,Moderate
+D3997,hepatitis A,General,Moderate
+D3998,Hepatitis B,General,Moderate
+D3999,Hepatitis C,General,Moderate
+D4000,Hepatitis D,General,Moderate
+D4001,Hepatitis E,General,Moderate
+D4002,Alcoholic hepatitis,General,Moderate
+D4003,Tuberculosis,General,Moderate
+D4004,Common Cold,General,Moderate
+D4005,Pneumonia,General,Moderate
+D4006,Dimorphic hemmorhoids(piles),General,Moderate
+D4007,Heart attack,General,Moderate
+D4008,Varicose veins,General,Moderate
+D4009,Hypothyroidism,General,Moderate
+D4010,Hyperthyroidism,General,Moderate
+D4011,Hypoglycemia,General,Moderate
+D4012,Osteoarthristis,General,Moderate
+D4013,Arthritis,General,Moderate
+D4014,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4015,Acne,General,Moderate
+D4016,Urinary tract infection,General,Moderate
+D4017,Psoriasis,General,Moderate
+D4018,Impetigo,General,Moderate
+D4019,Fungal infection,General,Moderate
+D4020,Allergy,General,Moderate
+D4021,GERD,General,Moderate
+D4022,Chronic cholestasis,General,Moderate
+D4023,Drug Reaction,General,Moderate
+D4024,Peptic ulcer diseae,General,Moderate
+D4025,AIDS,General,Moderate
+D4026,Diabetes,General,Moderate
+D4027,Gastroenteritis,General,Moderate
+D4028,Bronchial Asthma,General,Moderate
+D4029,Hypertension,General,Moderate
+D4030,Migraine,General,Moderate
+D4031,Cervical spondylosis,General,Moderate
+D4032,Paralysis (brain hemorrhage),General,Moderate
+D4033,Jaundice,General,Moderate
+D4034,Malaria,General,Moderate
+D4035,Chicken pox,General,Moderate
+D4036,Dengue,General,Moderate
+D4037,Typhoid,General,Moderate
+D4038,hepatitis A,General,Moderate
+D4039,Hepatitis B,General,Moderate
+D4040,Hepatitis C,General,Moderate
+D4041,Hepatitis D,General,Moderate
+D4042,Hepatitis E,General,Moderate
+D4043,Alcoholic hepatitis,General,Moderate
+D4044,Tuberculosis,General,Moderate
+D4045,Common Cold,General,Moderate
+D4046,Pneumonia,General,Moderate
+D4047,Dimorphic hemmorhoids(piles),General,Moderate
+D4048,Heart attack,General,Moderate
+D4049,Varicose veins,General,Moderate
+D4050,Hypothyroidism,General,Moderate
+D4051,Hyperthyroidism,General,Moderate
+D4052,Hypoglycemia,General,Moderate
+D4053,Osteoarthristis,General,Moderate
+D4054,Arthritis,General,Moderate
+D4055,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4056,Acne,General,Moderate
+D4057,Urinary tract infection,General,Moderate
+D4058,Psoriasis,General,Moderate
+D4059,Impetigo,General,Moderate
+D4060,Fungal infection,General,Moderate
+D4061,Allergy,General,Moderate
+D4062,GERD,General,Moderate
+D4063,Chronic cholestasis,General,Moderate
+D4064,Drug Reaction,General,Moderate
+D4065,Peptic ulcer diseae,General,Moderate
+D4066,AIDS,General,Moderate
+D4067,Diabetes,General,Moderate
+D4068,Gastroenteritis,General,Moderate
+D4069,Bronchial Asthma,General,Moderate
+D4070,Hypertension,General,Moderate
+D4071,Migraine,General,Moderate
+D4072,Cervical spondylosis,General,Moderate
+D4073,Paralysis (brain hemorrhage),General,Moderate
+D4074,Jaundice,General,Moderate
+D4075,Malaria,General,Moderate
+D4076,Chicken pox,General,Moderate
+D4077,Dengue,General,Moderate
+D4078,Typhoid,General,Moderate
+D4079,hepatitis A,General,Moderate
+D4080,Hepatitis B,General,Moderate
+D4081,Hepatitis C,General,Moderate
+D4082,Hepatitis D,General,Moderate
+D4083,Hepatitis E,General,Moderate
+D4084,Alcoholic hepatitis,General,Moderate
+D4085,Tuberculosis,General,Moderate
+D4086,Common Cold,General,Moderate
+D4087,Pneumonia,General,Moderate
+D4088,Dimorphic hemmorhoids(piles),General,Moderate
+D4089,Heart attack,General,Moderate
+D4090,Varicose veins,General,Moderate
+D4091,Hypothyroidism,General,Moderate
+D4092,Hyperthyroidism,General,Moderate
+D4093,Hypoglycemia,General,Moderate
+D4094,Osteoarthristis,General,Moderate
+D4095,Arthritis,General,Moderate
+D4096,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4097,Acne,General,Moderate
+D4098,Urinary tract infection,General,Moderate
+D4099,Psoriasis,General,Moderate
+D4100,Impetigo,General,Moderate
+D4101,Fungal infection,General,Moderate
+D4102,Allergy,General,Moderate
+D4103,GERD,General,Moderate
+D4104,Chronic cholestasis,General,Moderate
+D4105,Drug Reaction,General,Moderate
+D4106,Peptic ulcer diseae,General,Moderate
+D4107,AIDS,General,Moderate
+D4108,Diabetes,General,Moderate
+D4109,Gastroenteritis,General,Moderate
+D4110,Bronchial Asthma,General,Moderate
+D4111,Hypertension,General,Moderate
+D4112,Migraine,General,Moderate
+D4113,Cervical spondylosis,General,Moderate
+D4114,Paralysis (brain hemorrhage),General,Moderate
+D4115,Jaundice,General,Moderate
+D4116,Malaria,General,Moderate
+D4117,Chicken pox,General,Moderate
+D4118,Dengue,General,Moderate
+D4119,Typhoid,General,Moderate
+D4120,hepatitis A,General,Moderate
+D4121,Hepatitis B,General,Moderate
+D4122,Hepatitis C,General,Moderate
+D4123,Hepatitis D,General,Moderate
+D4124,Hepatitis E,General,Moderate
+D4125,Alcoholic hepatitis,General,Moderate
+D4126,Tuberculosis,General,Moderate
+D4127,Common Cold,General,Moderate
+D4128,Pneumonia,General,Moderate
+D4129,Dimorphic hemmorhoids(piles),General,Moderate
+D4130,Heart attack,General,Moderate
+D4131,Varicose veins,General,Moderate
+D4132,Hypothyroidism,General,Moderate
+D4133,Hyperthyroidism,General,Moderate
+D4134,Hypoglycemia,General,Moderate
+D4135,Osteoarthristis,General,Moderate
+D4136,Arthritis,General,Moderate
+D4137,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4138,Acne,General,Moderate
+D4139,Urinary tract infection,General,Moderate
+D4140,Psoriasis,General,Moderate
+D4141,Impetigo,General,Moderate
+D4142,Fungal infection,General,Moderate
+D4143,Allergy,General,Moderate
+D4144,GERD,General,Moderate
+D4145,Chronic cholestasis,General,Moderate
+D4146,Drug Reaction,General,Moderate
+D4147,Peptic ulcer diseae,General,Moderate
+D4148,AIDS,General,Moderate
+D4149,Diabetes,General,Moderate
+D4150,Gastroenteritis,General,Moderate
+D4151,Bronchial Asthma,General,Moderate
+D4152,Hypertension,General,Moderate
+D4153,Migraine,General,Moderate
+D4154,Cervical spondylosis,General,Moderate
+D4155,Paralysis (brain hemorrhage),General,Moderate
+D4156,Jaundice,General,Moderate
+D4157,Malaria,General,Moderate
+D4158,Chicken pox,General,Moderate
+D4159,Dengue,General,Moderate
+D4160,Typhoid,General,Moderate
+D4161,hepatitis A,General,Moderate
+D4162,Hepatitis B,General,Moderate
+D4163,Hepatitis C,General,Moderate
+D4164,Hepatitis D,General,Moderate
+D4165,Hepatitis E,General,Moderate
+D4166,Alcoholic hepatitis,General,Moderate
+D4167,Tuberculosis,General,Moderate
+D4168,Common Cold,General,Moderate
+D4169,Pneumonia,General,Moderate
+D4170,Dimorphic hemmorhoids(piles),General,Moderate
+D4171,Heart attack,General,Moderate
+D4172,Varicose veins,General,Moderate
+D4173,Hypothyroidism,General,Moderate
+D4174,Hyperthyroidism,General,Moderate
+D4175,Hypoglycemia,General,Moderate
+D4176,Osteoarthristis,General,Moderate
+D4177,Arthritis,General,Moderate
+D4178,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4179,Acne,General,Moderate
+D4180,Urinary tract infection,General,Moderate
+D4181,Psoriasis,General,Moderate
+D4182,Impetigo,General,Moderate
+D4183,Fungal infection,General,Moderate
+D4184,Allergy,General,Moderate
+D4185,GERD,General,Moderate
+D4186,Chronic cholestasis,General,Moderate
+D4187,Drug Reaction,General,Moderate
+D4188,Peptic ulcer diseae,General,Moderate
+D4189,AIDS,General,Moderate
+D4190,Diabetes,General,Moderate
+D4191,Gastroenteritis,General,Moderate
+D4192,Bronchial Asthma,General,Moderate
+D4193,Hypertension,General,Moderate
+D4194,Migraine,General,Moderate
+D4195,Cervical spondylosis,General,Moderate
+D4196,Paralysis (brain hemorrhage),General,Moderate
+D4197,Jaundice,General,Moderate
+D4198,Malaria,General,Moderate
+D4199,Chicken pox,General,Moderate
+D4200,Dengue,General,Moderate
+D4201,Typhoid,General,Moderate
+D4202,hepatitis A,General,Moderate
+D4203,Hepatitis B,General,Moderate
+D4204,Hepatitis C,General,Moderate
+D4205,Hepatitis D,General,Moderate
+D4206,Hepatitis E,General,Moderate
+D4207,Alcoholic hepatitis,General,Moderate
+D4208,Tuberculosis,General,Moderate
+D4209,Common Cold,General,Moderate
+D4210,Pneumonia,General,Moderate
+D4211,Dimorphic hemmorhoids(piles),General,Moderate
+D4212,Heart attack,General,Moderate
+D4213,Varicose veins,General,Moderate
+D4214,Hypothyroidism,General,Moderate
+D4215,Hyperthyroidism,General,Moderate
+D4216,Hypoglycemia,General,Moderate
+D4217,Osteoarthristis,General,Moderate
+D4218,Arthritis,General,Moderate
+D4219,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4220,Acne,General,Moderate
+D4221,Urinary tract infection,General,Moderate
+D4222,Psoriasis,General,Moderate
+D4223,Impetigo,General,Moderate
+D4224,Fungal infection,General,Moderate
+D4225,Allergy,General,Moderate
+D4226,GERD,General,Moderate
+D4227,Chronic cholestasis,General,Moderate
+D4228,Drug Reaction,General,Moderate
+D4229,Peptic ulcer diseae,General,Moderate
+D4230,AIDS,General,Moderate
+D4231,Diabetes,General,Moderate
+D4232,Gastroenteritis,General,Moderate
+D4233,Bronchial Asthma,General,Moderate
+D4234,Hypertension,General,Moderate
+D4235,Migraine,General,Moderate
+D4236,Cervical spondylosis,General,Moderate
+D4237,Paralysis (brain hemorrhage),General,Moderate
+D4238,Jaundice,General,Moderate
+D4239,Malaria,General,Moderate
+D4240,Chicken pox,General,Moderate
+D4241,Dengue,General,Moderate
+D4242,Typhoid,General,Moderate
+D4243,hepatitis A,General,Moderate
+D4244,Hepatitis B,General,Moderate
+D4245,Hepatitis C,General,Moderate
+D4246,Hepatitis D,General,Moderate
+D4247,Hepatitis E,General,Moderate
+D4248,Alcoholic hepatitis,General,Moderate
+D4249,Tuberculosis,General,Moderate
+D4250,Common Cold,General,Moderate
+D4251,Pneumonia,General,Moderate
+D4252,Dimorphic hemmorhoids(piles),General,Moderate
+D4253,Heart attack,General,Moderate
+D4254,Varicose veins,General,Moderate
+D4255,Hypothyroidism,General,Moderate
+D4256,Hyperthyroidism,General,Moderate
+D4257,Hypoglycemia,General,Moderate
+D4258,Osteoarthristis,General,Moderate
+D4259,Arthritis,General,Moderate
+D4260,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4261,Acne,General,Moderate
+D4262,Urinary tract infection,General,Moderate
+D4263,Psoriasis,General,Moderate
+D4264,Impetigo,General,Moderate
+D4265,Fungal infection,General,Moderate
+D4266,Allergy,General,Moderate
+D4267,GERD,General,Moderate
+D4268,Chronic cholestasis,General,Moderate
+D4269,Drug Reaction,General,Moderate
+D4270,Peptic ulcer diseae,General,Moderate
+D4271,AIDS,General,Moderate
+D4272,Diabetes,General,Moderate
+D4273,Gastroenteritis,General,Moderate
+D4274,Bronchial Asthma,General,Moderate
+D4275,Hypertension,General,Moderate
+D4276,Migraine,General,Moderate
+D4277,Cervical spondylosis,General,Moderate
+D4278,Paralysis (brain hemorrhage),General,Moderate
+D4279,Jaundice,General,Moderate
+D4280,Malaria,General,Moderate
+D4281,Chicken pox,General,Moderate
+D4282,Dengue,General,Moderate
+D4283,Typhoid,General,Moderate
+D4284,hepatitis A,General,Moderate
+D4285,Hepatitis B,General,Moderate
+D4286,Hepatitis C,General,Moderate
+D4287,Hepatitis D,General,Moderate
+D4288,Hepatitis E,General,Moderate
+D4289,Alcoholic hepatitis,General,Moderate
+D4290,Tuberculosis,General,Moderate
+D4291,Common Cold,General,Moderate
+D4292,Pneumonia,General,Moderate
+D4293,Dimorphic hemmorhoids(piles),General,Moderate
+D4294,Heart attack,General,Moderate
+D4295,Varicose veins,General,Moderate
+D4296,Hypothyroidism,General,Moderate
+D4297,Hyperthyroidism,General,Moderate
+D4298,Hypoglycemia,General,Moderate
+D4299,Osteoarthristis,General,Moderate
+D4300,Arthritis,General,Moderate
+D4301,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4302,Acne,General,Moderate
+D4303,Urinary tract infection,General,Moderate
+D4304,Psoriasis,General,Moderate
+D4305,Impetigo,General,Moderate
+D4306,Fungal infection,General,Moderate
+D4307,Allergy,General,Moderate
+D4308,GERD,General,Moderate
+D4309,Chronic cholestasis,General,Moderate
+D4310,Drug Reaction,General,Moderate
+D4311,Peptic ulcer diseae,General,Moderate
+D4312,AIDS,General,Moderate
+D4313,Diabetes,General,Moderate
+D4314,Gastroenteritis,General,Moderate
+D4315,Bronchial Asthma,General,Moderate
+D4316,Hypertension,General,Moderate
+D4317,Migraine,General,Moderate
+D4318,Cervical spondylosis,General,Moderate
+D4319,Paralysis (brain hemorrhage),General,Moderate
+D4320,Jaundice,General,Moderate
+D4321,Malaria,General,Moderate
+D4322,Chicken pox,General,Moderate
+D4323,Dengue,General,Moderate
+D4324,Typhoid,General,Moderate
+D4325,hepatitis A,General,Moderate
+D4326,Hepatitis B,General,Moderate
+D4327,Hepatitis C,General,Moderate
+D4328,Hepatitis D,General,Moderate
+D4329,Hepatitis E,General,Moderate
+D4330,Alcoholic hepatitis,General,Moderate
+D4331,Tuberculosis,General,Moderate
+D4332,Common Cold,General,Moderate
+D4333,Pneumonia,General,Moderate
+D4334,Dimorphic hemmorhoids(piles),General,Moderate
+D4335,Heart attack,General,Moderate
+D4336,Varicose veins,General,Moderate
+D4337,Hypothyroidism,General,Moderate
+D4338,Hyperthyroidism,General,Moderate
+D4339,Hypoglycemia,General,Moderate
+D4340,Osteoarthristis,General,Moderate
+D4341,Arthritis,General,Moderate
+D4342,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4343,Acne,General,Moderate
+D4344,Urinary tract infection,General,Moderate
+D4345,Psoriasis,General,Moderate
+D4346,Impetigo,General,Moderate
+D4347,Fungal infection,General,Moderate
+D4348,Allergy,General,Moderate
+D4349,GERD,General,Moderate
+D4350,Chronic cholestasis,General,Moderate
+D4351,Drug Reaction,General,Moderate
+D4352,Peptic ulcer diseae,General,Moderate
+D4353,AIDS,General,Moderate
+D4354,Diabetes,General,Moderate
+D4355,Gastroenteritis,General,Moderate
+D4356,Bronchial Asthma,General,Moderate
+D4357,Hypertension,General,Moderate
+D4358,Migraine,General,Moderate
+D4359,Cervical spondylosis,General,Moderate
+D4360,Paralysis (brain hemorrhage),General,Moderate
+D4361,Jaundice,General,Moderate
+D4362,Malaria,General,Moderate
+D4363,Chicken pox,General,Moderate
+D4364,Dengue,General,Moderate
+D4365,Typhoid,General,Moderate
+D4366,hepatitis A,General,Moderate
+D4367,Hepatitis B,General,Moderate
+D4368,Hepatitis C,General,Moderate
+D4369,Hepatitis D,General,Moderate
+D4370,Hepatitis E,General,Moderate
+D4371,Alcoholic hepatitis,General,Moderate
+D4372,Tuberculosis,General,Moderate
+D4373,Common Cold,General,Moderate
+D4374,Pneumonia,General,Moderate
+D4375,Dimorphic hemmorhoids(piles),General,Moderate
+D4376,Heart attack,General,Moderate
+D4377,Varicose veins,General,Moderate
+D4378,Hypothyroidism,General,Moderate
+D4379,Hyperthyroidism,General,Moderate
+D4380,Hypoglycemia,General,Moderate
+D4381,Osteoarthristis,General,Moderate
+D4382,Arthritis,General,Moderate
+D4383,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4384,Acne,General,Moderate
+D4385,Urinary tract infection,General,Moderate
+D4386,Psoriasis,General,Moderate
+D4387,Impetigo,General,Moderate
+D4388,Fungal infection,General,Moderate
+D4389,Allergy,General,Moderate
+D4390,GERD,General,Moderate
+D4391,Chronic cholestasis,General,Moderate
+D4392,Drug Reaction,General,Moderate
+D4393,Peptic ulcer diseae,General,Moderate
+D4394,AIDS,General,Moderate
+D4395,Diabetes,General,Moderate
+D4396,Gastroenteritis,General,Moderate
+D4397,Bronchial Asthma,General,Moderate
+D4398,Hypertension,General,Moderate
+D4399,Migraine,General,Moderate
+D4400,Cervical spondylosis,General,Moderate
+D4401,Paralysis (brain hemorrhage),General,Moderate
+D4402,Jaundice,General,Moderate
+D4403,Malaria,General,Moderate
+D4404,Chicken pox,General,Moderate
+D4405,Dengue,General,Moderate
+D4406,Typhoid,General,Moderate
+D4407,hepatitis A,General,Moderate
+D4408,Hepatitis B,General,Moderate
+D4409,Hepatitis C,General,Moderate
+D4410,Hepatitis D,General,Moderate
+D4411,Hepatitis E,General,Moderate
+D4412,Alcoholic hepatitis,General,Moderate
+D4413,Tuberculosis,General,Moderate
+D4414,Common Cold,General,Moderate
+D4415,Pneumonia,General,Moderate
+D4416,Dimorphic hemmorhoids(piles),General,Moderate
+D4417,Heart attack,General,Moderate
+D4418,Varicose veins,General,Moderate
+D4419,Hypothyroidism,General,Moderate
+D4420,Hyperthyroidism,General,Moderate
+D4421,Hypoglycemia,General,Moderate
+D4422,Osteoarthristis,General,Moderate
+D4423,Arthritis,General,Moderate
+D4424,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4425,Acne,General,Moderate
+D4426,Urinary tract infection,General,Moderate
+D4427,Psoriasis,General,Moderate
+D4428,Impetigo,General,Moderate
+D4429,Fungal infection,General,Moderate
+D4430,Allergy,General,Moderate
+D4431,GERD,General,Moderate
+D4432,Chronic cholestasis,General,Moderate
+D4433,Drug Reaction,General,Moderate
+D4434,Peptic ulcer diseae,General,Moderate
+D4435,AIDS,General,Moderate
+D4436,Diabetes,General,Moderate
+D4437,Gastroenteritis,General,Moderate
+D4438,Bronchial Asthma,General,Moderate
+D4439,Hypertension,General,Moderate
+D4440,Migraine,General,Moderate
+D4441,Cervical spondylosis,General,Moderate
+D4442,Paralysis (brain hemorrhage),General,Moderate
+D4443,Jaundice,General,Moderate
+D4444,Malaria,General,Moderate
+D4445,Chicken pox,General,Moderate
+D4446,Dengue,General,Moderate
+D4447,Typhoid,General,Moderate
+D4448,hepatitis A,General,Moderate
+D4449,Hepatitis B,General,Moderate
+D4450,Hepatitis C,General,Moderate
+D4451,Hepatitis D,General,Moderate
+D4452,Hepatitis E,General,Moderate
+D4453,Alcoholic hepatitis,General,Moderate
+D4454,Tuberculosis,General,Moderate
+D4455,Common Cold,General,Moderate
+D4456,Pneumonia,General,Moderate
+D4457,Dimorphic hemmorhoids(piles),General,Moderate
+D4458,Heart attack,General,Moderate
+D4459,Varicose veins,General,Moderate
+D4460,Hypothyroidism,General,Moderate
+D4461,Hyperthyroidism,General,Moderate
+D4462,Hypoglycemia,General,Moderate
+D4463,Osteoarthristis,General,Moderate
+D4464,Arthritis,General,Moderate
+D4465,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4466,Acne,General,Moderate
+D4467,Urinary tract infection,General,Moderate
+D4468,Psoriasis,General,Moderate
+D4469,Impetigo,General,Moderate
+D4470,Fungal infection,General,Moderate
+D4471,Allergy,General,Moderate
+D4472,GERD,General,Moderate
+D4473,Chronic cholestasis,General,Moderate
+D4474,Drug Reaction,General,Moderate
+D4475,Peptic ulcer diseae,General,Moderate
+D4476,AIDS,General,Moderate
+D4477,Diabetes,General,Moderate
+D4478,Gastroenteritis,General,Moderate
+D4479,Bronchial Asthma,General,Moderate
+D4480,Hypertension,General,Moderate
+D4481,Migraine,General,Moderate
+D4482,Cervical spondylosis,General,Moderate
+D4483,Paralysis (brain hemorrhage),General,Moderate
+D4484,Jaundice,General,Moderate
+D4485,Malaria,General,Moderate
+D4486,Chicken pox,General,Moderate
+D4487,Dengue,General,Moderate
+D4488,Typhoid,General,Moderate
+D4489,hepatitis A,General,Moderate
+D4490,Hepatitis B,General,Moderate
+D4491,Hepatitis C,General,Moderate
+D4492,Hepatitis D,General,Moderate
+D4493,Hepatitis E,General,Moderate
+D4494,Alcoholic hepatitis,General,Moderate
+D4495,Tuberculosis,General,Moderate
+D4496,Common Cold,General,Moderate
+D4497,Pneumonia,General,Moderate
+D4498,Dimorphic hemmorhoids(piles),General,Moderate
+D4499,Heart attack,General,Moderate
+D4500,Varicose veins,General,Moderate
+D4501,Hypothyroidism,General,Moderate
+D4502,Hyperthyroidism,General,Moderate
+D4503,Hypoglycemia,General,Moderate
+D4504,Osteoarthristis,General,Moderate
+D4505,Arthritis,General,Moderate
+D4506,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4507,Acne,General,Moderate
+D4508,Urinary tract infection,General,Moderate
+D4509,Psoriasis,General,Moderate
+D4510,Impetigo,General,Moderate
+D4511,Fungal infection,General,Moderate
+D4512,Allergy,General,Moderate
+D4513,GERD,General,Moderate
+D4514,Chronic cholestasis,General,Moderate
+D4515,Drug Reaction,General,Moderate
+D4516,Peptic ulcer diseae,General,Moderate
+D4517,AIDS,General,Moderate
+D4518,Diabetes,General,Moderate
+D4519,Gastroenteritis,General,Moderate
+D4520,Bronchial Asthma,General,Moderate
+D4521,Hypertension,General,Moderate
+D4522,Migraine,General,Moderate
+D4523,Cervical spondylosis,General,Moderate
+D4524,Paralysis (brain hemorrhage),General,Moderate
+D4525,Jaundice,General,Moderate
+D4526,Malaria,General,Moderate
+D4527,Chicken pox,General,Moderate
+D4528,Dengue,General,Moderate
+D4529,Typhoid,General,Moderate
+D4530,hepatitis A,General,Moderate
+D4531,Hepatitis B,General,Moderate
+D4532,Hepatitis C,General,Moderate
+D4533,Hepatitis D,General,Moderate
+D4534,Hepatitis E,General,Moderate
+D4535,Alcoholic hepatitis,General,Moderate
+D4536,Tuberculosis,General,Moderate
+D4537,Common Cold,General,Moderate
+D4538,Pneumonia,General,Moderate
+D4539,Dimorphic hemmorhoids(piles),General,Moderate
+D4540,Heart attack,General,Moderate
+D4541,Varicose veins,General,Moderate
+D4542,Hypothyroidism,General,Moderate
+D4543,Hyperthyroidism,General,Moderate
+D4544,Hypoglycemia,General,Moderate
+D4545,Osteoarthristis,General,Moderate
+D4546,Arthritis,General,Moderate
+D4547,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4548,Acne,General,Moderate
+D4549,Urinary tract infection,General,Moderate
+D4550,Psoriasis,General,Moderate
+D4551,Impetigo,General,Moderate
+D4552,Fungal infection,General,Moderate
+D4553,Allergy,General,Moderate
+D4554,GERD,General,Moderate
+D4555,Chronic cholestasis,General,Moderate
+D4556,Drug Reaction,General,Moderate
+D4557,Peptic ulcer diseae,General,Moderate
+D4558,AIDS,General,Moderate
+D4559,Diabetes,General,Moderate
+D4560,Gastroenteritis,General,Moderate
+D4561,Bronchial Asthma,General,Moderate
+D4562,Hypertension,General,Moderate
+D4563,Migraine,General,Moderate
+D4564,Cervical spondylosis,General,Moderate
+D4565,Paralysis (brain hemorrhage),General,Moderate
+D4566,Jaundice,General,Moderate
+D4567,Malaria,General,Moderate
+D4568,Chicken pox,General,Moderate
+D4569,Dengue,General,Moderate
+D4570,Typhoid,General,Moderate
+D4571,hepatitis A,General,Moderate
+D4572,Hepatitis B,General,Moderate
+D4573,Hepatitis C,General,Moderate
+D4574,Hepatitis D,General,Moderate
+D4575,Hepatitis E,General,Moderate
+D4576,Alcoholic hepatitis,General,Moderate
+D4577,Tuberculosis,General,Moderate
+D4578,Common Cold,General,Moderate
+D4579,Pneumonia,General,Moderate
+D4580,Dimorphic hemmorhoids(piles),General,Moderate
+D4581,Heart attack,General,Moderate
+D4582,Varicose veins,General,Moderate
+D4583,Hypothyroidism,General,Moderate
+D4584,Hyperthyroidism,General,Moderate
+D4585,Hypoglycemia,General,Moderate
+D4586,Osteoarthristis,General,Moderate
+D4587,Arthritis,General,Moderate
+D4588,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4589,Acne,General,Moderate
+D4590,Urinary tract infection,General,Moderate
+D4591,Psoriasis,General,Moderate
+D4592,Impetigo,General,Moderate
+D4593,Fungal infection,General,Moderate
+D4594,Allergy,General,Moderate
+D4595,GERD,General,Moderate
+D4596,Chronic cholestasis,General,Moderate
+D4597,Drug Reaction,General,Moderate
+D4598,Peptic ulcer diseae,General,Moderate
+D4599,AIDS,General,Moderate
+D4600,Diabetes,General,Moderate
+D4601,Gastroenteritis,General,Moderate
+D4602,Bronchial Asthma,General,Moderate
+D4603,Hypertension,General,Moderate
+D4604,Migraine,General,Moderate
+D4605,Cervical spondylosis,General,Moderate
+D4606,Paralysis (brain hemorrhage),General,Moderate
+D4607,Jaundice,General,Moderate
+D4608,Malaria,General,Moderate
+D4609,Chicken pox,General,Moderate
+D4610,Dengue,General,Moderate
+D4611,Typhoid,General,Moderate
+D4612,hepatitis A,General,Moderate
+D4613,Hepatitis B,General,Moderate
+D4614,Hepatitis C,General,Moderate
+D4615,Hepatitis D,General,Moderate
+D4616,Hepatitis E,General,Moderate
+D4617,Alcoholic hepatitis,General,Moderate
+D4618,Tuberculosis,General,Moderate
+D4619,Common Cold,General,Moderate
+D4620,Pneumonia,General,Moderate
+D4621,Dimorphic hemmorhoids(piles),General,Moderate
+D4622,Heart attack,General,Moderate
+D4623,Varicose veins,General,Moderate
+D4624,Hypothyroidism,General,Moderate
+D4625,Hyperthyroidism,General,Moderate
+D4626,Hypoglycemia,General,Moderate
+D4627,Osteoarthristis,General,Moderate
+D4628,Arthritis,General,Moderate
+D4629,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4630,Acne,General,Moderate
+D4631,Urinary tract infection,General,Moderate
+D4632,Psoriasis,General,Moderate
+D4633,Impetigo,General,Moderate
+D4634,Fungal infection,General,Moderate
+D4635,Allergy,General,Moderate
+D4636,GERD,General,Moderate
+D4637,Chronic cholestasis,General,Moderate
+D4638,Drug Reaction,General,Moderate
+D4639,Peptic ulcer diseae,General,Moderate
+D4640,AIDS,General,Moderate
+D4641,Diabetes,General,Moderate
+D4642,Gastroenteritis,General,Moderate
+D4643,Bronchial Asthma,General,Moderate
+D4644,Hypertension,General,Moderate
+D4645,Migraine,General,Moderate
+D4646,Cervical spondylosis,General,Moderate
+D4647,Paralysis (brain hemorrhage),General,Moderate
+D4648,Jaundice,General,Moderate
+D4649,Malaria,General,Moderate
+D4650,Chicken pox,General,Moderate
+D4651,Dengue,General,Moderate
+D4652,Typhoid,General,Moderate
+D4653,hepatitis A,General,Moderate
+D4654,Hepatitis B,General,Moderate
+D4655,Hepatitis C,General,Moderate
+D4656,Hepatitis D,General,Moderate
+D4657,Hepatitis E,General,Moderate
+D4658,Alcoholic hepatitis,General,Moderate
+D4659,Tuberculosis,General,Moderate
+D4660,Common Cold,General,Moderate
+D4661,Pneumonia,General,Moderate
+D4662,Dimorphic hemmorhoids(piles),General,Moderate
+D4663,Heart attack,General,Moderate
+D4664,Varicose veins,General,Moderate
+D4665,Hypothyroidism,General,Moderate
+D4666,Hyperthyroidism,General,Moderate
+D4667,Hypoglycemia,General,Moderate
+D4668,Osteoarthristis,General,Moderate
+D4669,Arthritis,General,Moderate
+D4670,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4671,Acne,General,Moderate
+D4672,Urinary tract infection,General,Moderate
+D4673,Psoriasis,General,Moderate
+D4674,Impetigo,General,Moderate
+D4675,Fungal infection,General,Moderate
+D4676,Allergy,General,Moderate
+D4677,GERD,General,Moderate
+D4678,Chronic cholestasis,General,Moderate
+D4679,Drug Reaction,General,Moderate
+D4680,Peptic ulcer diseae,General,Moderate
+D4681,AIDS,General,Moderate
+D4682,Diabetes,General,Moderate
+D4683,Gastroenteritis,General,Moderate
+D4684,Bronchial Asthma,General,Moderate
+D4685,Hypertension,General,Moderate
+D4686,Migraine,General,Moderate
+D4687,Cervical spondylosis,General,Moderate
+D4688,Paralysis (brain hemorrhage),General,Moderate
+D4689,Jaundice,General,Moderate
+D4690,Malaria,General,Moderate
+D4691,Chicken pox,General,Moderate
+D4692,Dengue,General,Moderate
+D4693,Typhoid,General,Moderate
+D4694,hepatitis A,General,Moderate
+D4695,Hepatitis B,General,Moderate
+D4696,Hepatitis C,General,Moderate
+D4697,Hepatitis D,General,Moderate
+D4698,Hepatitis E,General,Moderate
+D4699,Alcoholic hepatitis,General,Moderate
+D4700,Tuberculosis,General,Moderate
+D4701,Common Cold,General,Moderate
+D4702,Pneumonia,General,Moderate
+D4703,Dimorphic hemmorhoids(piles),General,Moderate
+D4704,Heart attack,General,Moderate
+D4705,Varicose veins,General,Moderate
+D4706,Hypothyroidism,General,Moderate
+D4707,Hyperthyroidism,General,Moderate
+D4708,Hypoglycemia,General,Moderate
+D4709,Osteoarthristis,General,Moderate
+D4710,Arthritis,General,Moderate
+D4711,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4712,Acne,General,Moderate
+D4713,Urinary tract infection,General,Moderate
+D4714,Psoriasis,General,Moderate
+D4715,Impetigo,General,Moderate
+D4716,Fungal infection,General,Moderate
+D4717,Allergy,General,Moderate
+D4718,GERD,General,Moderate
+D4719,Chronic cholestasis,General,Moderate
+D4720,Drug Reaction,General,Moderate
+D4721,Peptic ulcer diseae,General,Moderate
+D4722,AIDS,General,Moderate
+D4723,Diabetes,General,Moderate
+D4724,Gastroenteritis,General,Moderate
+D4725,Bronchial Asthma,General,Moderate
+D4726,Hypertension,General,Moderate
+D4727,Migraine,General,Moderate
+D4728,Cervical spondylosis,General,Moderate
+D4729,Paralysis (brain hemorrhage),General,Moderate
+D4730,Jaundice,General,Moderate
+D4731,Malaria,General,Moderate
+D4732,Chicken pox,General,Moderate
+D4733,Dengue,General,Moderate
+D4734,Typhoid,General,Moderate
+D4735,hepatitis A,General,Moderate
+D4736,Hepatitis B,General,Moderate
+D4737,Hepatitis C,General,Moderate
+D4738,Hepatitis D,General,Moderate
+D4739,Hepatitis E,General,Moderate
+D4740,Alcoholic hepatitis,General,Moderate
+D4741,Tuberculosis,General,Moderate
+D4742,Common Cold,General,Moderate
+D4743,Pneumonia,General,Moderate
+D4744,Dimorphic hemmorhoids(piles),General,Moderate
+D4745,Heart attack,General,Moderate
+D4746,Varicose veins,General,Moderate
+D4747,Hypothyroidism,General,Moderate
+D4748,Hyperthyroidism,General,Moderate
+D4749,Hypoglycemia,General,Moderate
+D4750,Osteoarthristis,General,Moderate
+D4751,Arthritis,General,Moderate
+D4752,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4753,Acne,General,Moderate
+D4754,Urinary tract infection,General,Moderate
+D4755,Psoriasis,General,Moderate
+D4756,Impetigo,General,Moderate
+D4757,Fungal infection,General,Moderate
+D4758,Allergy,General,Moderate
+D4759,GERD,General,Moderate
+D4760,Chronic cholestasis,General,Moderate
+D4761,Drug Reaction,General,Moderate
+D4762,Peptic ulcer diseae,General,Moderate
+D4763,AIDS,General,Moderate
+D4764,Diabetes,General,Moderate
+D4765,Gastroenteritis,General,Moderate
+D4766,Bronchial Asthma,General,Moderate
+D4767,Hypertension,General,Moderate
+D4768,Migraine,General,Moderate
+D4769,Cervical spondylosis,General,Moderate
+D4770,Paralysis (brain hemorrhage),General,Moderate
+D4771,Jaundice,General,Moderate
+D4772,Malaria,General,Moderate
+D4773,Chicken pox,General,Moderate
+D4774,Dengue,General,Moderate
+D4775,Typhoid,General,Moderate
+D4776,hepatitis A,General,Moderate
+D4777,Hepatitis B,General,Moderate
+D4778,Hepatitis C,General,Moderate
+D4779,Hepatitis D,General,Moderate
+D4780,Hepatitis E,General,Moderate
+D4781,Alcoholic hepatitis,General,Moderate
+D4782,Tuberculosis,General,Moderate
+D4783,Common Cold,General,Moderate
+D4784,Pneumonia,General,Moderate
+D4785,Dimorphic hemmorhoids(piles),General,Moderate
+D4786,Heart attack,General,Moderate
+D4787,Varicose veins,General,Moderate
+D4788,Hypothyroidism,General,Moderate
+D4789,Hyperthyroidism,General,Moderate
+D4790,Hypoglycemia,General,Moderate
+D4791,Osteoarthristis,General,Moderate
+D4792,Arthritis,General,Moderate
+D4793,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4794,Acne,General,Moderate
+D4795,Urinary tract infection,General,Moderate
+D4796,Psoriasis,General,Moderate
+D4797,Impetigo,General,Moderate
+D4798,Fungal infection,General,Moderate
+D4799,Allergy,General,Moderate
+D4800,GERD,General,Moderate
+D4801,Chronic cholestasis,General,Moderate
+D4802,Drug Reaction,General,Moderate
+D4803,Peptic ulcer diseae,General,Moderate
+D4804,AIDS,General,Moderate
+D4805,Diabetes,General,Moderate
+D4806,Gastroenteritis,General,Moderate
+D4807,Bronchial Asthma,General,Moderate
+D4808,Hypertension,General,Moderate
+D4809,Migraine,General,Moderate
+D4810,Cervical spondylosis,General,Moderate
+D4811,Paralysis (brain hemorrhage),General,Moderate
+D4812,Jaundice,General,Moderate
+D4813,Malaria,General,Moderate
+D4814,Chicken pox,General,Moderate
+D4815,Dengue,General,Moderate
+D4816,Typhoid,General,Moderate
+D4817,hepatitis A,General,Moderate
+D4818,Hepatitis B,General,Moderate
+D4819,Hepatitis C,General,Moderate
+D4820,Hepatitis D,General,Moderate
+D4821,Hepatitis E,General,Moderate
+D4822,Alcoholic hepatitis,General,Moderate
+D4823,Tuberculosis,General,Moderate
+D4824,Common Cold,General,Moderate
+D4825,Pneumonia,General,Moderate
+D4826,Dimorphic hemmorhoids(piles),General,Moderate
+D4827,Heart attack,General,Moderate
+D4828,Varicose veins,General,Moderate
+D4829,Hypothyroidism,General,Moderate
+D4830,Hyperthyroidism,General,Moderate
+D4831,Hypoglycemia,General,Moderate
+D4832,Osteoarthristis,General,Moderate
+D4833,Arthritis,General,Moderate
+D4834,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4835,Acne,General,Moderate
+D4836,Urinary tract infection,General,Moderate
+D4837,Psoriasis,General,Moderate
+D4838,Impetigo,General,Moderate
+D4839,Fungal infection,General,Moderate
+D4840,Allergy,General,Moderate
+D4841,GERD,General,Moderate
+D4842,Chronic cholestasis,General,Moderate
+D4843,Drug Reaction,General,Moderate
+D4844,Peptic ulcer diseae,General,Moderate
+D4845,AIDS,General,Moderate
+D4846,Diabetes,General,Moderate
+D4847,Gastroenteritis,General,Moderate
+D4848,Bronchial Asthma,General,Moderate
+D4849,Hypertension,General,Moderate
+D4850,Migraine,General,Moderate
+D4851,Cervical spondylosis,General,Moderate
+D4852,Paralysis (brain hemorrhage),General,Moderate
+D4853,Jaundice,General,Moderate
+D4854,Malaria,General,Moderate
+D4855,Chicken pox,General,Moderate
+D4856,Dengue,General,Moderate
+D4857,Typhoid,General,Moderate
+D4858,hepatitis A,General,Moderate
+D4859,Hepatitis B,General,Moderate
+D4860,Hepatitis C,General,Moderate
+D4861,Hepatitis D,General,Moderate
+D4862,Hepatitis E,General,Moderate
+D4863,Alcoholic hepatitis,General,Moderate
+D4864,Tuberculosis,General,Moderate
+D4865,Common Cold,General,Moderate
+D4866,Pneumonia,General,Moderate
+D4867,Dimorphic hemmorhoids(piles),General,Moderate
+D4868,Heart attack,General,Moderate
+D4869,Varicose veins,General,Moderate
+D4870,Hypothyroidism,General,Moderate
+D4871,Hyperthyroidism,General,Moderate
+D4872,Hypoglycemia,General,Moderate
+D4873,Osteoarthristis,General,Moderate
+D4874,Arthritis,General,Moderate
+D4875,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4876,Acne,General,Moderate
+D4877,Urinary tract infection,General,Moderate
+D4878,Psoriasis,General,Moderate
+D4879,Impetigo,General,Moderate
+D4880,Fungal infection,General,Moderate
+D4881,Allergy,General,Moderate
+D4882,GERD,General,Moderate
+D4883,Chronic cholestasis,General,Moderate
+D4884,Drug Reaction,General,Moderate
+D4885,Peptic ulcer diseae,General,Moderate
+D4886,AIDS,General,Moderate
+D4887,Diabetes,General,Moderate
+D4888,Gastroenteritis,General,Moderate
+D4889,Bronchial Asthma,General,Moderate
+D4890,Hypertension,General,Moderate
+D4891,Migraine,General,Moderate
+D4892,Cervical spondylosis,General,Moderate
+D4893,Paralysis (brain hemorrhage),General,Moderate
+D4894,Jaundice,General,Moderate
+D4895,Malaria,General,Moderate
+D4896,Chicken pox,General,Moderate
+D4897,Dengue,General,Moderate
+D4898,Typhoid,General,Moderate
+D4899,hepatitis A,General,Moderate
+D4900,Hepatitis B,General,Moderate
+D4901,Hepatitis C,General,Moderate
+D4902,Hepatitis D,General,Moderate
+D4903,Hepatitis E,General,Moderate
+D4904,Alcoholic hepatitis,General,Moderate
+D4905,Tuberculosis,General,Moderate
+D4906,Common Cold,General,Moderate
+D4907,Pneumonia,General,Moderate
+D4908,Dimorphic hemmorhoids(piles),General,Moderate
+D4909,Heart attack,General,Moderate
+D4910,Varicose veins,General,Moderate
+D4911,Hypothyroidism,General,Moderate
+D4912,Hyperthyroidism,General,Moderate
+D4913,Hypoglycemia,General,Moderate
+D4914,Osteoarthristis,General,Moderate
+D4915,Arthritis,General,Moderate
+D4916,(vertigo) Paroymsal  Positional Vertigo,General,Moderate
+D4917,Acne,General,Moderate
+D4918,Urinary tract infection,General,Moderate
+D4919,Psoriasis,General,Moderate
+D4920,Impetigo,General,Moderate

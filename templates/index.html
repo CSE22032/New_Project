@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical AI Diagnosis</title>
+</head>
+<body>
+
+<h2>Medical Diagnosis System</h2>
+
+<form action="/predict" method="POST">
+
+    <label>Age:</label><br>
+    <input type="number" name="age"><br><br>
+
+    <label>Gender:</label><br>
+    <select name="gender">
+        <option value="">Select</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select><br><br>
+
+    <label>Prediction Mode:</label><br>
+    <select name="mode">
+        <option value="rule">Rule-Based</option>
+        <option value="ml">Machine Learning</option>
+    </select><br><br>
+
+    <!-- Symptom Selector -->
+    <label>Select Symptom:</label><br>
+    <select id="symptom_select">
+        {% for s in symptoms %}
+            <option value="{{ s }}">{{ s }}</option>
+        {% endfor %}
+    </select>
+
+    <label>Severity:</label>
+    <select id="severity">
+        <option value="1">1 (Mild)</option>
+        <option value="2">2 (Moderate)</option>
+        <option value="3">3 (Severe)</option>
+    </select>
+
+    <label>Days:</label>
+    <input type="number" id="days" value="1" min="1">
+
+    <button type="button" onclick="addSymptom()">Add</button>
+
+    <br><br>
+
+    <label>Selected Symptoms:</label><br>
+    <textarea name="symptoms" id="symptom_list" rows="6" cols="60" readonly></textarea>
+
+    <br><br>
+    <button type="submit">Diagnose</button>
+
+</form>
+
+<script>
+function addSymptom() {
+    var symptom = document.getElementById("symptom_select").value;
+    var severity = document.getElementById("severity").value;
+    var days = document.getElementById("days").value;
+
+    var textarea = document.getElementById("symptom_list");
+    textarea.value += symptom + ":" + severity + ":" + days + "\n";
+}
+</script>
+
+</body>
+</html>

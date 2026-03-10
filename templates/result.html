@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diagnosis Result</title>
+</head>
+<body>
+
+<h2>Diagnosis Results</h2>
+
+<a href="/">← Back to Home</a>
+<br><br>
+
+{% if emergency %}
+<p style="color:red; font-weight:bold; font-size:18px;">
+🚨 Emergency symptoms detected. Seek medical help immediately.
+</p>
+{% endif %}
+
+{% if results %}
+<h3>Top Possible Conditions</h3>
+
+<p><strong>Mode:</strong> {{ mode }}</p>
+
+{% for disease, score in results %}
+<div style="margin-bottom:20px;">
+    <strong>{{ disease }} : {{ score }}%</strong>
+
+    {% if explanations and explanations[disease] %}
+    <ul>
+        {% for item in explanations[disease] %}
+        <li>
+            {{ item.symptom }}
+            (weight {{ item.weight }} × severity {{ item.severity }} × days {{ item.days }})
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+</div>
+{% endfor %}
+
+{% else %}
+<p>No matching diseases found.</p>
+{% endif %}
+
+</body>
+</html>

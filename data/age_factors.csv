@@ -1,0 +1,4 @@
+disease_id,min_age,max_age,factor
+D01,5,60,1.0
+D02,5,60,1.0
+D03,40,90,2.5
